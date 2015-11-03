@@ -1,3 +1,5 @@
+![](zzz MEDIA/Logo/logo.png)
+
 Welcome to **Chicago Booth Analytics Club**, the voice for data-driven business at Chicago Booth.
 
 We are a rapidly-growing, fully cross-program student club with members spanning Chicago Booth's Full-Time, Evening and Weekend MBA programs.
