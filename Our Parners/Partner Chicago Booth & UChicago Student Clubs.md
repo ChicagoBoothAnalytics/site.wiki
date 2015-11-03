@@ -1,3 +1,6 @@
+![](zzz MEDIA/Logo/logo.png)
+
+
 Speaking of student clubs we have a _favorable bias_ for, we love collaborating with the following folks:
 
 
