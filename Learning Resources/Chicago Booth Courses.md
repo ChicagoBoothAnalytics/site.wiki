@@ -1,8 +1,8 @@
-Here we list out Analytics courses offered within Chicago Booth's MBA curriculum, classified into the following areas:
+Here we list out Analytics courses offered within Chicago Booth's MBA curriculum, classified into the following categories:
 
-- [**Statistics & Econometrics**](#Statistics_Econometrics);
-- [**Data Mining** & **Machine Learning**](#DataMining_MachineLearning);
-- [**Quantitative Marketing**](#QuantitativeMarketing); and
+- [**Statistics & Econometrics**](#Statistics_Econometrics)
+- [**Data Mining** & **Machine Learning**](#DataMining_MachineLearning)
+- [**Quantitative Marketing**](#QuantitativeMarketing)
 - [**Quantitative Finance**](#QuantitativeFinance)
 
 
