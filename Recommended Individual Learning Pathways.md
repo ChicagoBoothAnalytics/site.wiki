@@ -2,24 +2,29 @@ Here, we recommend learning paths suitable for different Analytics career orient
 
 The popular Analytics career tracks we cover are:
 
-- [**Marketing Analytics**](#Marketing-Analytics)
-- [**Technology Product Analytics**](#Technology-Product-Analytics)
-- [**Financial Analytics**](#Financial-Analytics)
-- [**Analytics Consulting**](#Analytics-Consulting)
-- [**Hardcore Data Science and Machine Learning**](#Hardcore-Data-Science-and-Machine-Learning)
+- [**Marketing Analytics**](#MarketingAnalytics)
+- [**Technology Product Analytics**](#TechnologyProductAnalytics)
+- [**Financial Analytics**](#FinancialAnalytics)
+- [**Analytics Consulting**](#AnalyticsConsulting)
+- [**Hardcore Data Science & Machine Learning**](#HardcoreDataScienceAndMachineLearning)
 
 
+<a name="MarketingAnalytics"></a>
 # Marketing Analytics
 
 
+<a name="TechnologyProductAnalytics"></a>
 # Technology Product Analytics
 
 
+<a name="FinancialAnalytics"></a>
 # Financial Analytics
 
 
+<a name="AnalyticsConsulting"></a>
 # Analytics Consulting
 
 
+<a name="HardcoreDataScienceAndMachineLearning"></a>
 # Hardcore Data Science and Machine Learning
 
