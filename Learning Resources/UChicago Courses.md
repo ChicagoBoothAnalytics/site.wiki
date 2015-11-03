@@ -1,4 +1,4 @@
-Here, we list the Analytics-related content offered elsewhere in the University of Chicago system, classified into the following categories:
+UChicago being a quant powerhouse &ndash; _yah, we really are!_ &ndash; is evident in the sheer volume of Analytics-related content available through the entire system. We've classified courses into the following categories, and decided to list them alphabetically in each category instead of being overly analytical about the ordering:
 
 - [**Statistics**](#Statistics)
 - [**Economics** & **Econometrics**](#Economics_Econometrics)
@@ -12,9 +12,7 @@ Here, we list the Analytics-related content offered elsewhere in the University 
 - [**Mathematical, Numerical & Optimization Methods**](#Mathematical_Numerical_Optimization_Methods)
 - [**Other Industry-Specific Analytics**](#IndustrySpecificAnalytics)
 
-Because of the sheer number of courses &ndash; remember, our beloved UChicago is a quant powerhouse! _(yah, we really are!)_ &ndash; we've decided to list the courses alphabetically in each category, instead of being overly analytical about the ordering. 
-
-The UChicago departments / institutes to befriend when looking for non-Booth courses related to Analytics are:
+The UChicago departments / institutes you'll want to befriend when looking for Anaytics-related UChi courses are:
 
 - [**Economics** department](https://economics.uchicago.edu) _("**ECON**")_
 - [**Becker Friedman Institute**](https://bfi.uchicago.edu)
