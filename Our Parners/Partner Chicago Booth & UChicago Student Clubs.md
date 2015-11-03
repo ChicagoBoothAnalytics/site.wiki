@@ -1,7 +1,7 @@
 ![](zzz MEDIA/Logo/logo.png)
 
 
-Speaking of student clubs we have a _favorable bias_ for, we love collaborating with the following folks:
+Speaking of student clubs we have a _positive bias_ for, we love collaborating with the following folks:
 
 
 ## [Booth Tech](https://groups.chicagobooth.edu/boothtech)
