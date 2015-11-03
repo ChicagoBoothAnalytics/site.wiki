@@ -22,7 +22,7 @@ Here we list out Analytics courses offered within Chicago Booth's MBA curriculum
 #  Data Mining & Machine Learning
 
 - [_**Big Data**_](http://faculty.chicagobooth.edu/matt.taddy/teaching) _(BUS 41201)_ by [Matt Taddy](http://www.chicagobooth.edu/faculty/directory/t/matt-taddy)
-- [_**Machine Learning**_](http://ChicagoBoothML.GitHub.io/MachineLearning_Fall2015) _(BUS 41204)_ by [Mladen Kolar](http://www.chicagobooth.edu/faculty/directory/k/mladen-kolar) and [Rob McCulloch](http://www.chicagobooth.edu/faculty/directory/m/robert-e-mcculloch)
+- [_**Machine Learning**_](http://ChicagoBoothML.GitHub.io/MachineLearning_Fall2015) _(BUS 41204)_ by [Mladen Kolar](http://www.chicagobooth.edu/faculty/directory/k/mladen-kolar) & [Rob McCulloch](http://www.chicagobooth.edu/faculty/directory/m/robert-e-mcculloch)
 
 
 <a name="QuantitativeMarketing"></a>
@@ -32,7 +32,7 @@ Here we list out Analytics courses offered within Chicago Booth's MBA curriculum
 - _**Pricing Strategies** (BUS 37202)_ by [J-P Dubé](http://chicagobooth.edu/faculty/directory/d/jean-pierre-dube)
 - _**Marketing Research** (BUS 37106)_ by [Oleg Urminski](http://chicagobooth.edu/faculty/directory/u/oleg-urminsky)
 - _**Foundations of Advanced Quantitative Marketing** (BUS 37902, PhD-level)_ by [Pradeep Chintagunta](http://chicagobooth.edu/faculty/directory/c/pradeep-k-chintagunta)
-- _**Advanced Quantitative Marketing** (BUS 37904)_ by [J-P Dubé](http://chicagobooth.edu/faculty/directory/d/jean-pierre-dube) & [Günter Hitsch](http://www.chicagobooth.edu/faculty/directory/h/gunter-j-hitsch)]
+- _**Advanced Quantitative Marketing** (BUS 37904)_ by [J-P Dubé](http://chicagobooth.edu/faculty/directory/d/jean-pierre-dube) & [Günter Hitsch](http://www.chicagobooth.edu/faculty/directory/h/gunter-j-hitsch)
 
 
 <a name="QuantitativeFinance"></a>
