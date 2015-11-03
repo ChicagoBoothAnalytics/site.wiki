@@ -6,9 +6,10 @@
 ## [[Club Officers]]
 
 
-# Our Partners
+# Our Partners & Mentors
 
 ## [[Corporate & Organizational Partners]]
+## [[Mentors]]
 ## [[Partner Chicago Booth & UChicago Student Clubs]]
 
 
