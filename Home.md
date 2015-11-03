@@ -1,5 +1,5 @@
 
-![](zzz MEDIA/Logo/Juan Yrigoyen.jpg)
+
 
 Welcome to **Chicago Booth Analytics Club**, the voice for data-driven business at Chicago Booth.
 
@@ -18,3 +18,5 @@ Check the navigation sidebar for the various informational resources we offer:
 - Latest **Industry News**.
 
 Enjoy your time on our wiki site! :)
+
+![](zzz MEDIA/Logo/Juan Yrigoyen.jpg)
