@@ -7,6 +7,16 @@ Here, we list the Analytics-related content offered elsewhere in the University 
 - [**Data Technologies**](#DataTechnologies)
 - [**Mathematical, Numerical & Optimization Methods**](#Mathematical_Numerical_Optimization_Methods)
 
+The UChicago departments / institutes to befriend when looking for non-Booth courses related to Analytics are:
+
+- [**Economics** department](https://economics.uchicago.edu)
+- [**Becker Friedman Institute**](https://bfi.uchicago.edu)
+- [Graham School of Continuing Studies: **MSc Analytics**](https://grahamschool.uchicago.edu/credit/master-science-analytics/index)
+- [**Computer Science** department](https://www.cs.uchicago.edu)
+- [**Statistics** department](https://galton.uchicago.edu)
+- [**Toyota Technological Institute**](http://www.ttic.edu)
+- [**Harris School** of Public Policy Studies](http://harris.uchicago.edu) & [**Data Science for Social Good**](http://dssg.io)
+
 
 <a name="Economics_Econometrics"></a>
 # Economics & Econometrics
