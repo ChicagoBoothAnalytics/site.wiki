@@ -2,7 +2,7 @@
 
 ## [[Chicago Booth Courses]]
 ## [[Self-Paced Courses]]
-## [[Recommended Individual Learning Pathways]]
+## [[Recommended Individual Learning Paths]]
 
 
 # Career Resources
