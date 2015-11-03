@@ -1,1 +1,26 @@
-﻿UChicago Faculty
+﻿Bumping into world-class quant academics at UChicago is as easy as spotting movie stars shopping around Beverly Hills. Below are UChicago professors having deep expertise in these areas:
+
+- [**Statistics**, **Computer Science**, **Machine Learning**, **Artificial Intelligence** (**A.I.**) & **Robotics**](#Statistics_ComputerScience_MachineLearning_AI_Robotics)
+- [**Economics**, **Econometrics** & **Finance**](#Economics_Econometrics_Finance)
+- [**Data & Computing Technologies**](#DataComputingTechnologies)
+
+
+<a name="Statistics"></a>
+# Statistics, Computer Science, Machine Learning, Artificial Intelligence (A.I.) & Robotics
+
+- [**Yali Amit**](https://galton.uchicago.edu/~amit)
+- [**Kevin Gimpel**](http://ttic.uchicago.edu/~kgimpel)
+- [**John Lafferty**](https://galton.uchicago.edu/~lafferty)
+- [**Greg Shakhnarovich**](http://ttic.uchicago.edu/~gregory)
+- [**Matt Walter**](http://ttic.uchicago.edu/~mwalter)
+
+
+<a name="Economics_Econometrics_Finance"></a>
+# Economics, Econometrics & Finance
+
+
+<a name="DataComputingTechnologies"></a>
+# Data & Computing Technologies
+
+- [**Bob Grossman**](http://rgrossman.com)
+- [**Borja Sotomayor**](http://people.cs.uchicago.edu/~borja)

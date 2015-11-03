@@ -13,4 +13,4 @@ Speaking of student clubs we have a _favorable bias_ for, we love collaborating 
 ## [Booth Consulting Club](https://groups.chicagobooth.edu/consulting/home)
 
 
-## MSc Analytics [**HomebrewR** club](https://uchomebrewr.wordpress.com)
+## MSc Analytics [**HomebrewR** Club](https://uchomebrewr.wordpress.com)
