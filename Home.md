@@ -1,4 +1,4 @@
-![](zzz MEDIA/Logo/logo.png)
+![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Logo/logo.png)
 
 
 Welcome to **Chicago Booth Analytics Club**, the voice for data-driven business at Chicago Booth.
