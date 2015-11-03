@@ -18,6 +18,16 @@
 ## [[Job Postings Sites]]
 
 
+# Competitions
+
+## [[Adobe Analytics Challenge]]
+
+
+# News
+
+## [[News]]
+
+
 # About Us
 
 ## [[Club Officers]]
