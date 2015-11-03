@@ -1,3 +1,6 @@
+![](zzz MEDIA/Logo/logo.png)
+
+
 Here we list out Analytics courses offered within Chicago Booth's MBA curriculum, classified into the following categories:
 
 - [**Statistics & Econometrics**](#Statistics_Econometrics)

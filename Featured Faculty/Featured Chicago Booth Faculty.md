@@ -1,4 +1,7 @@
-﻿Looking for cool Analytics courses at Booth? Needing Faculty mentors in an Analytics competition? Always keep in mind our _crème de la crème_ faculty members who have all the following areas covered:
+﻿![](zzz MEDIA/Logo/logo.png)
+
+
+Looking for cool Analytics courses at Booth? Needing Faculty mentors in an Analytics competition? Always keep in mind our _crème de la crème_ faculty members who have all the following areas covered:
 
 - [**Statistics**, **Econometrics**, **Data Mining**, **Machine Learning** & **Quantitative Finance**](#Statistics_Econometrics_DataMining_MachineLearning_QuantitativeFinance)
 - [**Quantitative Marketing**](#QuantitativeMarketing)

@@ -1,3 +1,6 @@
+![](zzz MEDIA/Logo/logo.png)
+
+
 Below are a list of publicly available data sets for research as well as for practicing your Stats / Data Mining / Machine Learning skills:
  
  

@@ -1,3 +1,6 @@
+![](zzz MEDIA/Logo/logo.png)
+
+
 Here, we recommend learning paths suitable for different Analytics career orientations, in order to help you get the best ROI from your learning.
 
 The popular Analytics career tracks we cover are:

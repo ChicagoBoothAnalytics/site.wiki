@@ -1,5 +1,6 @@
 ![](zzz MEDIA/Logo/logo.png)
 
+
 | Name                                   | LinkedIn                                                       | Email                            |
 |----------------------------------------|----------------------------------------------------------------|----------------------------------|
 | [**Amanda Collins**](#AmandaCollins)   | [_Amanda0Collins_](https://www.linkedin.com/in/amanda0collins) | _AmandaCollins@ChicagoBooth.edu_ |

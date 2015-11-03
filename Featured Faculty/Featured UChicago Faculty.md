@@ -1,4 +1,7 @@
-﻿Bumping into world-class quant academics at UChicago is as easy as spotting movie stars shopping around Beverly Hills. Below are UChicago professors having deep expertise in these areas:
+﻿![](zzz MEDIA/Logo/logo.png)
+
+
+Bumping into world-class quant academics at UChicago is as easy as spotting movie stars shopping around Beverly Hills. Below are UChicago professors having deep expertise in these areas:
 
 - [**Statistics**, **Computer Science**, **Machine Learning**, **Artificial Intelligence** (**A.I.**) & **Robotics**](#Statistics_ComputerScience_MachineLearning_AI_Robotics)
 - [**Economics**, **Econometrics** & **Finance**](#Economics_Econometrics_Finance)
