@@ -1,7 +1,8 @@
 # Learning Resources
 
 ## [[Chicago Booth Courses]]
-## [[Self-Paced Courses]]
+## [[UChicago Courses]]
+## [[Online Courses]]
 ## [[Recommended Individual Learning Paths]]
 
 
