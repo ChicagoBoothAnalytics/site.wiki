@@ -1,4 +1,3 @@
-# Club Officers
 
 | Name                                   | LinkedIn                                                       | Email                            |
 |----------------------------------------|----------------------------------------------------------------|----------------------------------|
@@ -95,7 +94,7 @@ _[LinkedIn](https://www.linkedin.com/in/BahriSahil) me_
 
 Hi, I am an MBA who codes and learns to code stuff all the time.
 
-(Well, technically not all the time because I have two household companions (read: bosses) who make sure I don’t just spend my whole life writing digital nothings for my own sole imaginary satisfaction...)
+_(Well, technically not all the time because I have two household companions (read: bosses) who make sure I don’t just spend my whole life writing digital nothings for my own sole imaginary satisfaction...)_
 
 I have a huge passion for Machine Learning / Artificial Intelligence and their applications in business. For my MBA summer internship, I worked as a Data Scientist-cum-Analytics Product Architect at Uptake, a Chicago-based Industrial Internet-of-Things start-up that uses advanced analytics to automate heavy industrial processes involving mammoth-sized equipment such as mining trucks and locomotives. Pre-MBA, I was Regional Analytics Manager at CapitaMalls Asia,  one of Asia’s largest shopping mall companies with over 100 malls.
 
