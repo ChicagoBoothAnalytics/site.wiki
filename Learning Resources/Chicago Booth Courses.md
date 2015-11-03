@@ -4,6 +4,7 @@ Here we list out Analytics courses offered within Chicago Booth's MBA curriculum
 - [**Data Mining** & **Machine Learning**](#DataMining_MachineLearning)
 - [**Quantitative Marketing**](#QuantitativeMarketing)
 - [**Quantitative Finance**](#QuantitativeFinance)
+- [**Other Industry-Specific Analytics**](#IndustrySpecificAnalytics)
 
 
 <a name="Statistics_Econometrics"></a>
@@ -42,3 +43,8 @@ Here we list out Analytics courses offered within Chicago Booth's MBA curriculum
 - _**Financial Econometrics** (BUS 41203)_ by [Jeffrey Russell](http://chicagobooth.edu/faculty/directory/r/jeffrey-r-russell)
 
 
+<a name="IndustrySpecificAnalytics"><a/>
+# Other Industry-Specific Analytics
+
+- _**Healthcare Analytics** (BUS 40201)_ & _**Healthcare Analytics Lab** (BUS 40721)_ by [Dan Adelman](http://www.chicagobooth.edu/faculty/directory/a/dan-adelman)
+- _**Sports Analytics**_ with [Tobias Moskowitz](http://www.chicagobooth.edu/faculty/directory/m/tobias-j-moskowitz)

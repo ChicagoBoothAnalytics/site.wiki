@@ -6,13 +6,13 @@ Here, we list the Analytics-related content offered elsewhere in the University 
 - [**Finance** & **Stochastic Processes**](#Finance_StochasticProcesses)
 - [**Data Mining** & **Predictive Analytics**](#DataMining_PredictiveAnalytics)
 - [**Machine Learning**, **Artificial Intelligence (A.I.)** & **Robotics**](#MachineLearning_AI_Robotics)
-- [**Computer Science** & **Computer Programming**](#ComputerScience)
+- [**Computer Science** & **Computer Programming**](#ComputerScience_ComputerProgramming)
 - [**Data & Computing Technologies**](#DataComputingTechnologies)
 - [**Data Visualization**](#DataVisualization)
 - [**Mathematical, Numerical & Optimization Methods**](#Mathematical_Numerical_Optimization_Methods)
-- [**Other Industry-specific Analytics**](#IndustrySpecificAnalytics)
+- [**Other Industry-Specific Analytics**](#IndustrySpecificAnalytics)
 
-Because of the sheer number of courses &ndash; remember, our beloved UChicago is a quant powerhouse! (_yah_, we really are) &ndash; we've decided to list the courses alphabetically in each category, instead of being overly analytical about the ordering. 
+Because of the sheer number of courses &ndash; remember, our beloved UChicago is a quant powerhouse! _(yah, we really are!)_ &ndash; we've decided to list the courses alphabetically in each category, instead of being overly analytical about the ordering. 
 
 The UChicago departments / institutes to befriend when looking for non-Booth courses related to Analytics are:
 
@@ -27,7 +27,7 @@ The UChicago departments / institutes to befriend when looking for non-Booth cou
 - [**Harris School** of Public Policy Studies: **Computational Analysis** & **Public Policy**](http://harris.uchicago.edu) _("**CAPP**")_ & [**Data Science for Social Good**](http://dssg.io)
 - [**Urban Center for Computation & Data**](https://urbanccd.org)
 
-You can check all UChicago courses' schedules [here](https://classes.uchicago.edu).
+You can check all UChicago courses' schedules [**here**](https://classes.uchicago.edu).
 
 
 <a name="Statistics"></a>
@@ -80,9 +80,9 @@ You can check all UChicago courses' schedules [here](https://classes.uchicago.ed
 
 - _**Advanced Data Analytics** (MPCS 53112)_
 - _**Advanced Data Mining & Predictive Analytics** (MSCA 31009)_
-- _**Big Data** (CSPP 53013)
+- _**Big Data** (CSPP 53013)_
 - _**Big Data & Text Analytics** (MSCA 32011)_
-- _**Data Mining** (CMSC 33510)
+- _**Data Mining** (CMSC 33510)_
 - _**Data Mining Principles** (MSCA 31008)_
 - _**Real-Time Analytics** (MSCA 32005)_
 
@@ -119,7 +119,7 @@ You can check all UChicago courses' schedules [here](https://classes.uchicago.ed
 
 - _**Algorithms** (CMSC 37000 / TTIC 31010)_
 - _**Algorithms** (MPCS 55001)_
-- _**Applied Parallel Programming** (CSPP 51085)
+- _**Applied Parallel Programming** (CSPP 51085)_
 - _**Computability & Complexity Theory** (CMSC 38500, MATH 30500, TTIC 31060)_
 - _**Information & Coding Theory** (CMSC 37220 / TTIC 31200)_
 - _**Quantum Computing** (CMSC 38410)_
@@ -171,7 +171,7 @@ You can check all UChicago courses' schedules [here](https://classes.uchicago.ed
 
 
 <a name="IndustrySpecificAnalytics"></a>
-# Other Industry-specific Analytics
+# Other Industry-Specific Analytics
 
 - _**Health Analytics** (MSCA 32006)_
 - _**Machine Learning for Public Policy** (CAPP 30254)_
