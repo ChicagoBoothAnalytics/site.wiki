@@ -12,7 +12,7 @@
 <a name="AmandaCollins"></a>
 ## Amanda Collins
 
-![](Media/Officer Profile Photos/Amanda Collins.jpg)
+![](zzz MEDIA/Officer Profile Photos/Amanda Collins.jpg)
 
 
 Hello! My name is Amanda, and my background is in Biotech. Specifically, I’ve spent my career developing cancer drugs. Working for multiple small companies, I’ve been able to wear several hats and work in many different functions, from project management, data analysis, and logistics/operations to business development and R&D. I’ve designed a novel digital data capture system for clinical trials, developed the data management practices for two companies and set the bar for their data visualization and analyses using tools like Tableau and R. 
@@ -27,7 +27,7 @@ _[LinkedIn](https://www.linkedin.com/in/Amanda0Collins) me_
 <a name="JayaKandaswamy"></a>
 ## Jaya Kandaswamy
 
-![](Media/Officer Profile Photos/Jaya Kandaswamy.jpg)
+![](zzz MEDIA/Officer Profile Photos/Jaya Kandaswamy.jpg)
 
 
 I am a technology and analytic management professional with expertise in product and program management. I currently work for a marketing solutions company. Prior to joining Acxiom, I was heads down with research using empirical models to predict insights from large datasets and have published my research. My area of interest is in pragmatic product development, fact based logical leadership. 
@@ -42,7 +42,7 @@ _[LinkedIn](https://www.linkedin.com/in/JKanda) me_
 <a name="JuanYrigoyen"></a>
 ## Juan Yrigoyen
 
-![](Media/Officer Profile Photos/Juan Yrigoyen.jpg)
+![](zzz MEDIA/Officer Profile Photos/Juan Yrigoyen.jpg)
 
 
 Hi everyone,
@@ -57,7 +57,7 @@ _[LinkedIn](https://www.linkedin.com/in/JYrigoyen) me_
 <a name="KevinLam"></a>
 ## Kevin Lam
 
-![](Media/Officer Profile Photos/Kevin Lam.jpg)
+![](zzz MEDIA/Officer Profile Photos/Kevin Lam.jpg)
 
 
 Greetings BAC Nation!  I am a consultant in hibernation.
@@ -74,7 +74,7 @@ _[LinkedIn](https://www.linkedin.com/in/KevinKaeLam) me_
 <a name="SahilBahri"></a>
 ## Sahil Bahri
 
-![](Media/Officer Profile Photos/Sahil Bahri.jpg)
+![](zzz MEDIA/Officer Profile Photos/Sahil Bahri.jpg)
 
 Hello World!!
 
@@ -90,7 +90,7 @@ _[LinkedIn](https://www.linkedin.com/in/BahriSahil) me_
 <a name="VinhLuong"></a>
 ## Vinh Luong
 
-![](Media/Officer Profile Photos/Vinh Luong.jpg)
+![](zzz MEDIA/Officer Profile Photos/Vinh Luong.jpg)
 
 Hi, I am an MBA who codes and learns to code stuff all the time.
 
