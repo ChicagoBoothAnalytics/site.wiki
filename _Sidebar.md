@@ -1,6 +1,20 @@
+# About Us
+
+## [[Club Officers]]
+
+
+# Our Partners
+
+## [[Corporate & Organizational Partners]]
+## [[Partner Chicago Booth & UChicago Student Clubs]]
+## [[Featured Chicago Booth Faculty]]
+## [[Featured UChicago Faculty]]
+
+
 # Events
 
-## [[Events]]
+## [[Upcoming Events]]
+## [[Past Events]]
 
 
 # Learning Resources
@@ -25,9 +39,4 @@
 
 # News
 
-## [[News]]
-
-
-# About Us
-
-## [[Club Officers]]
+## [[Latest News]]
