@@ -3,11 +3,11 @@ Here we list out Analytics courses offered within Chicago Booth's MBA curriculum
 - [**Statistics & Econometrics**](#Statistics_Econometrics);
 - [**Data Mining** & **Machine Learning**](#DataMining_MachineLearning)
 - [**Quantitative Marketing**](#QuantitativeMarketing); and
-- [**Quantitative Finance**](#QuantitativeFinance);
+- [**Quantitative Finance**](#QuantitativeFinance)
 
 
 <a name="Statistics_Econometrics"></a>
-# Statistics / Econometrics,
+# Statistics & Econometrics,
 
 - _**Applied Regression Analysis** (BUS 41100)_
 - _**Applied Multivariate Analysis** (BUS 41912)_ by [Ruey Tsay](http://chicagobooth.edu/faculty/directory/t/ruey-s-tsay)
@@ -28,17 +28,17 @@ Here we list out Analytics courses offered within Chicago Booth's MBA curriculum
 <a name="QuantitativeMarketing"></a>
 # Quantitative Marketing
 
-- **Data-Driven Marketing** _(BUS 37103)_ by [Günter Hitsch](http://www.chicagobooth.edu/faculty/directory/h/gunter-j-hitsch)
-- **Pricing Strategies** _(BUS 37202)_ by [J-P Dubé](http://chicagobooth.edu/faculty/directory/d/jean-pierre-dube)
-- **Marketing Research** _(BUS 37106)_ by [Oleg Urminski](http://chicagobooth.edu/faculty/directory/u/oleg-urminsky)
-- **Foundations of Advanced Quantitative Marketing** _(BUS 37902, **PhD-level**)_ by [Pradeep Chintagunta](http://chicagobooth.edu/faculty/directory/c/pradeep-k-chintagunta)
-- **Advanced Quantitative Marketing** _(BUS 37904)_ by [J-P Dubé](http://chicagobooth.edu/faculty/directory/d/jean-pierre-dube) & [Günter Hitsch](http://www.chicagobooth.edu/faculty/directory/h/gunter-j-hitsch)]
+- _**Data-Driven Marketing** (BUS 37103)_ by [Günter Hitsch](http://www.chicagobooth.edu/faculty/directory/h/gunter-j-hitsch)
+- _**Pricing Strategies** (BUS 37202)_ by [J-P Dubé](http://chicagobooth.edu/faculty/directory/d/jean-pierre-dube)
+- _**Marketing Research** (BUS 37106)_ by [Oleg Urminski](http://chicagobooth.edu/faculty/directory/u/oleg-urminsky)
+- _**Foundations of Advanced Quantitative Marketing** (BUS 37902, **PhD-level**)_ by [Pradeep Chintagunta](http://chicagobooth.edu/faculty/directory/c/pradeep-k-chintagunta)
+- _**Advanced Quantitative Marketing** (BUS 37904)_ by [J-P Dubé](http://chicagobooth.edu/faculty/directory/d/jean-pierre-dube) & [Günter Hitsch](http://www.chicagobooth.edu/faculty/directory/h/gunter-j-hitsch)]
 
 
 <a name="QuantitativeFinance"></a>
 # Quantitative Finance
 
-- **Analysis of Financial Time Series** _(BUS 41202)_ by [Ruey Tsay](http://chicagobooth.edu/faculty/directory/t/ruey-s-tsay)
-- **Financial Econometrics** _(BUS 41203)_ by [Jeffrey Russell](http://chicagobooth.edu/faculty/directory/r/jeffrey-r-russell)
+- _**Analysis of Financial Time Series** (BUS 41202)_ by [Ruey Tsay](http://chicagobooth.edu/faculty/directory/t/ruey-s-tsay)
+- _**Financial Econometrics** (BUS 41203)_ by [Jeffrey Russell](http://chicagobooth.edu/faculty/directory/r/jeffrey-r-russell)
 
 
