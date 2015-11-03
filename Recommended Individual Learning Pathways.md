@@ -9,17 +9,17 @@ The popular Analytics career tracks we cover are:
 - [**Hardcore Data Science and Machine Learning**](#Hardcore-Data-Science-and-Machine-Learning)
 
 
-## Marketing Analytics
+# Marketing Analytics
 
 
-## Technology Product Analytics
+# Technology Product Analytics
 
 
-## Financial Analytics
+# Financial Analytics
 
 
-## Analytics Consulting
+# Analytics Consulting
 
 
-## Hardcore Data Science and Machine Learning
+# Hardcore Data Science and Machine Learning
 
