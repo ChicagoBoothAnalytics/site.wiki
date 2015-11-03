@@ -1,20 +1,21 @@
-# About Us
+# Learning Resources
 
-## [[Club Officers]]
-
-
-# Learning
-
-## [[Booth Courses]]
+## [[Chicago Booth Courses]]
 ## [[Self-Paced Courses]]
+## [[Recommended Individual Learning Pathways]]
 
 
-# Career
+# Career Resources
 
 ## [[Career Opportunities]]
 ## [[Job Postings Sites]]
 
 
-# Networking
+# Events
 
-## [[Contacts Database]]
+## [[Events]]
+
+
+# About Us
+
+## [[Club Officers]]
