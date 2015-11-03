@@ -19,4 +19,4 @@ Check the navigation sidebar for the various informational resources we offer:
 
 Enjoy your time on our wiki site! :)
 
-![](zzz MEDIA/Logo/Juan Yrigoyen.jpg)
+![](https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png)
