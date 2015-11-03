@@ -6,7 +6,7 @@
 # Our Partners
 
 ## [[Corporate & Organizational Partners]]
-## [[Partner Chicago Booth & UChicago Student Clubs]]
+## [[Partner Chicago Booth UChicago Student Clubs]]
 ## [[Featured Chicago Booth Faculty]]
 ## [[Featured UChicago Faculty]]
 
