@@ -3,7 +3,7 @@
 
 | Date       | Format | Event | Co-Host(s) | Venue |
 |------------|--------|-------|------------|-------|
-| 2015-11-29 | Guest Speaker | Talk by **Ted Buell**, **Google's Head of Insights & Analytics** | Booth Tech, Kilts Center | Gleacher Center |
+| 2015-11-29 | Guest Speaker | Talk by **Ted Buell**, **Google's Head of Insights & Analytics** | Booth Tech & Kilts Center for Marketing | Gleacher Center |
 | 2015-11-07 | Technical Workshop | **Data Wrangling in R** | Booth Hacks | Gleacher Center |
 | 2015-11-06 | Technical Workshop | **Data Wrangling in R** | Booth Hacks | Harper Center |
 | 2015-10-15 | Networking | **Qualtrics** Networking Happy Hour | | Off-Campus |
