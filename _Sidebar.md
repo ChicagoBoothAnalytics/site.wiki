@@ -6,8 +6,8 @@
 
 **Our Partners & Mentors**
 * [[Corporate and Organizational Partners (Coming Soon)]]
-* [[Mentors]]
 * [[Partner Chicago Booth & UChicago Student Clubs]]
+* [[Mentors (Coming Soon)]]
 
 **[[Events]]**
 
