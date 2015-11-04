@@ -1,51 +1,35 @@
-### _[[Home]]_
+**[[Home]]**
+
+**About Us**
+* [[Club Officers]]
 
 
-# About Us
+**Our Partners & Mentors**
+* [[Corporate & Organizational Partners]]
+* [[Mentors]]
+* [[Partner Chicago Booth & UChicago Student Clubs]]
 
-## [[Club Officers]]
+**[[Events]]**
 
+**Learning Resources**
+* [[Chicago Booth Courses]]
+* [[UChicago Courses]]
+* [[Online Courses]]
+* [[Recommended Individual Learning Paths]]
+* [[Data Sets]]
 
-# Our Partners & Mentors
+**Career Resources**
+* [[Career Opportunities]]
+* [[Job Postings Sites]]
 
-## [[Corporate & Organizational Partners]]
-## [[Mentors]]
-## [[Partner Chicago Booth & UChicago Student Clubs]]
+**Competitions**
+* [[Adobe Analytics Challenge]]
+* [[Wharton Customer Analytics Initiative (WCAI) competitions]]
+* [[Kaggle competitions]]
 
+**Featured Faculty**
+* [[Featured Chicago Booth Faculty]]
+* [[Featured UChicago Faculty]]
 
-# Events
-
-## [[Events]]
-
-
-# Learning Resources
-
-## [[Chicago Booth Courses]]
-## [[UChicago Courses]]
-## [[Online Courses]]
-## [[Recommended Individual Learning Paths]]
-## [[Data Sets]]
-
-
-# Career Resources
-
-## [[Career Opportunities]]
-## [[Job Postings Sites]]
-
-
-# Competitions
-
-## [[Adobe Analytics Challenge]]
-## [[Wharton Customer Analytics Initiative (WCAI) competitions]]
-## [[Kaggle competitions]]
-
-
-# Featured Faculty
-
-## [[Featured Chicago Booth Faculty]]
-## [[Featured UChicago Faculty]]
-
-
-# News
-
-## [[Regular Readings]]
+**News**
+* [[Regular Readings]]
