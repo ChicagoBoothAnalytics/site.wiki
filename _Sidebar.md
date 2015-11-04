@@ -8,10 +8,10 @@
 
 **[[Events]]**
 
-**Partners and Mentors**
+**Partners and Advisors**
 * [[Corporate and Organizational Partners (Coming Soon)]]
 * [[Partner Student Groups at Chicago Booth and UChicago]]
-* [[Mentors (Coming Soon)]]
+* [[Advisors (Coming Soon)]]
 
 **Learning Resources**
 * [[Chicago Booth Courses]]
