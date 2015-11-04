@@ -19,6 +19,9 @@ Below are a list of publicly available data sets for research as well as for pra
 ## [ML Data](http://www.mldata.org/repository/data)
 
 
+## [Nielsen Data Sets](https://research.chicagobooth.edu/nielsen) exclusive access for Chicago Booth
+
+
 ## [Deep Learning benchmark data sets](http://www.deeplearning.net/datasets)
 
 
