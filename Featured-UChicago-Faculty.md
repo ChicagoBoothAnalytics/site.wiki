@@ -5,7 +5,7 @@ Bumping into world-class quant academics at UChicago is as easy as spotting movi
 
 - [**Statistics, Computer Science, Machine Learning, Artificial Intelligence (A.I.) and Robotics**](#Statistics_ComputerScience_MachineLearning_AI_Robotics)
 - [**Economics, Econometrics and Finance**](#Economics_Econometrics_Finance)
-- [**Data & Computing Technologies**](#DataComputingTechnologies)
+- [**Data and Computing Technologies**](#DataComputingTechnologies)
 
 
 <a name="Statistics"></a>
