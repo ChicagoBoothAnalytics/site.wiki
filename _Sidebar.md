@@ -26,8 +26,8 @@
 
 **Competitions**
 * [[Adobe Analytics Challenge]]
-* [[Wharton Customer Analytics Initiative (WCAI) competitions]]
-* [[Kaggle competitions]]
+* [[Wharton Customer Analytics Initiative (WCAI) competitions (Coming Soon)]]
+* [[Kaggle competitions (Coming Soon)]]
 
 **Featured Faculty**
 * [[Featured Chicago Booth Faculty]]
