@@ -3,13 +3,15 @@
 **About Us**
 * [[Club Officers]]
 
+**News**
+* [[Regular Readings]]
 
-**Our Partners & Mentors**
+**[[Events]]**
+
+**Partners and Mentors**
 * [[Corporate and Organizational Partners (Coming Soon)]]
 * [[Partner Student Groups at Chicago Booth and UChicago]]
 * [[Mentors (Coming Soon)]]
-
-**[[Events]]**
 
 **Learning Resources**
 * [[Chicago Booth Courses]]
@@ -30,6 +32,3 @@
 **Featured Faculty**
 * [[Featured Chicago Booth Faculty]]
 * [[Featured UChicago Faculty]]
-
-**News**
-* [[Regular Readings]]
