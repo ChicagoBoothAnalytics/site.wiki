@@ -1,10 +1,8 @@
 **[[Home]]**
 
-**About Us**
-* [[Club Officers]]
+**[[About Us]]**
 
-**News**
-* [[Regular Readings]]
+**[[News]]**
 
 **[[Events]]**
 
