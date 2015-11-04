@@ -11,7 +11,7 @@
 **Partners and Advisors**
 * [[Corporate and Organizational Partners (Coming Soon)]]
 * [[Partner Student Groups at Chicago Booth and UChicago]]
-* [[Advisors (Coming Soon)]]
+* [[Industry Advisors (Coming Soon)]]
 
 **Learning Resources**
 * [[Chicago Booth Courses]]
