@@ -36,7 +36,6 @@ Online education opens up oceans of great, mostly freely available, Data Analyti
 - [_**Computational Thinking & Data Science \[, Introduction to\]**_](http://courses.edx.org/courses/MITx/6.00.2x/1T2014/courseware/Week_0/edx_introduction) by MIT	
 - [_**Data Science**_](http://cm.dce.harvard.edu/2014/01/14328/publicationListing.shtml) by Joe Blitzstein & Hanspeter Pfister of Harvard University
 - [_**Data Science \[, Introduction to\]**_](http://www.coursera.org/course/datasci) _(Coursera)_ by Bill Howe of University of Washington
-
 - [**Data Science Specialization**](https://www.coursera.org/specializations/jhudatascience) _(Coursera)_ by Brian Caffo, Jeff Leek & Roger Ng of John Hopkins University, consisting of the following courses:
     - [_**Data Scientist's Toolbox**_](http://www.coursera.org/course/datascitoolbox)
     - [_**R Programming**_](http://www.coursera.org/course/rprog)
@@ -48,7 +47,6 @@ Online education opens up oceans of great, mostly freely available, Data Analyti
     - [_**Practical Machine Learning**_](http://www.coursera.org/course/predmachlearn)
     - [_**Developing Data Products**_](http://www.coursera.org/course/devdataprod)
     - [_**Data Science Capstone Project**_](https://www.coursera.org/course/dsscapstone)
-
 - [_**Mining Massive Datasets**_](https://www.coursera.org/course/mmds) by Jure Leskovec, Anand Rajaraman & Jeff Ullman of Stanford University
 - [_**Process Mining: Data Science in Action**_](https://www.coursera.org/course/procmin) _(Coursera)_ by Wil van der Aalst of Eindhoven University of Technology
 - [_**Web Intelligence & Big Data**_](http://www.coursera.org/course/bigdata) _(Coursera)_ by Gautam Shroff of Indian Institute of Technology, Delhi
