@@ -3,15 +3,15 @@
 
 Here we list out Analytics courses offered within Chicago Booth's MBA curriculum, classified into the following categories:
 
-- [**Statistics & Econometrics**](#Statistics_Econometrics)
-- [**Data Mining** & **Machine Learning**](#DataMining_MachineLearning)
+- [**Statistics and Econometrics**](#Statistics_Econometrics)
+- [**Data Mining** and **Machine Learning**](#DataMining_MachineLearning)
 - [**Quantitative Marketing**](#QuantitativeMarketing)
 - [**Quantitative Finance**](#QuantitativeFinance)
 - [**Other Industry-Specific Analytics**](#IndustrySpecificAnalytics)
 
 
 <a name="Statistics_Econometrics"></a>
-# Statistics & Econometrics
+# Statistics and Econometrics
 
 - _**Applied Regression Analysis** (BUS 41100)_
 - _**Applied Multivariate Analysis** (BUS 41912)_ by [Ruey Tsay](http://chicagobooth.edu/faculty/directory/t/ruey-s-tsay)
@@ -23,7 +23,7 @@ Here we list out Analytics courses offered within Chicago Booth's MBA curriculum
 
 
 <a name="DataMining_MachineLearning"></a>
-#  Data Mining & Machine Learning
+#  Data Mining and Machine Learning
 
 - [_**Big Data**_](http://faculty.chicagobooth.edu/matt.taddy/teaching) _(BUS 41201)_ by [Matt Taddy](http://www.chicagobooth.edu/faculty/directory/t/matt-taddy)
 - [_**Machine Learning**_](http://ChicagoBoothML.GitHub.io/MachineLearning_Fall2015) _(BUS 41204)_ by [Mladen Kolar](http://www.chicagobooth.edu/faculty/directory/k/mladen-kolar) & [Rob McCulloch](http://www.chicagobooth.edu/faculty/directory/m/robert-e-mcculloch)
