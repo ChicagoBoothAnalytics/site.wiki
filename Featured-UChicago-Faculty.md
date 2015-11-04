@@ -4,12 +4,12 @@
 Bumping into world-class quant academics at UChicago is as easy as spotting movie stars shopping around Beverly Hills. Below are UChicago professors having deep expertise in these areas:
 
 - [**Statistics**, **Computer Science**, **Machine Learning**, **Artificial Intelligence** (**A.I.**) & **Robotics**](#Statistics_ComputerScience_MachineLearning_AI_Robotics)
-- [**Economics**, **Econometrics** & **Finance**](#Economics_Econometrics_Finance)
+- [**Economics**, **Econometrics** and **Finance**](#Economics_Econometrics_Finance)
 - [**Data & Computing Technologies**](#DataComputingTechnologies)
 
 
 <a name="Statistics"></a>
-# Statistics, Computer Science, Machine Learning, Artificial Intelligence (A.I.) & Robotics
+# Statistics, Computer Science, Machine Learning, Artificial Intelligence (A.I.) and Robotics
 
 - [**Yali Amit**](https://galton.uchicago.edu/~amit)
 - [**Kevin Gimpel**](http://ttic.uchicago.edu/~kgimpel)
@@ -19,11 +19,11 @@ Bumping into world-class quant academics at UChicago is as easy as spotting movi
 
 
 <a name="Economics_Econometrics_Finance"></a>
-# Economics, Econometrics & Finance
+# Economics, Econometrics and Finance
 
 
 <a name="DataComputingTechnologies"></a>
-# Data & Computing Technologies
+# Data and Computing Technologies
 
 - [**Bob Grossman**](http://rgrossman.com)
 - [**Borja Sotomayor**](http://people.cs.uchicago.edu/~borja)
