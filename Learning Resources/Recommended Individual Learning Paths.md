@@ -51,7 +51,7 @@ The popular Analytics career tracks we cover are:
 
 
 <a name="HardcoreDataScienceAndMachineLearning"></a>
-# Hardcore Data Science and Machine Learning
+# Hardcore Data Science & Machine Learning
 
 - SQL programming
 - R programming
