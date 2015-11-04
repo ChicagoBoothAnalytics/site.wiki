@@ -9,7 +9,7 @@ Bumping into world-class quant academics at UChicago is as easy as spotting movi
 
 
 <a name="Statistics"></a>
-# Statistics, Computer Science, Machine Learning, Artificial Intelligence (A.I.) and Robotics
+# Statistics, Computer Science, Machine Learning, Artificial Intelligence (A.I.), and Robotics
 
 - [**Yali Amit**](https://galton.uchicago.edu/~amit)
 - [**Kevin Gimpel**](http://ttic.uchicago.edu/~kgimpel)
