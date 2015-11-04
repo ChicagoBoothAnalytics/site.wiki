@@ -9,12 +9,12 @@ Our mission is to promote the role of Analytics, and the roles of Analytics-mind
 
 Check the navigation sidebar for the various informational resources we offer:
 
-- Exciting **Upcoming Events**,
+- Exciting **Events**,
 - **Learning Resources**,
 - **Career Resources**,
 - **Analytics Competitions**,
 - Our **Partners** & **Mentors**,
 - Featured Chicago Booth & UChicago **Faculty Members**, and 
-- Latest **Industry News**.
+- Handpicked **News Sources**.
 
 Enjoy your time on our wiki site! :)

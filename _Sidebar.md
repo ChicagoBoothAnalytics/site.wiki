@@ -15,8 +15,7 @@
 
 # Events
 
-## [[Upcoming Events]]
-## [[Past Events]]
+## [[Events]]
 
 
 # Learning Resources
@@ -37,6 +36,8 @@
 # Competitions
 
 ## [[Adobe Analytics Challenge]]
+## [[Wharton Customer Analytics Initiative (WCAI) competitions]]
+## [[Kaggle competitions]]
 
 
 # Featured Faculty
@@ -47,4 +48,4 @@
 
 # News
 
-## [[Latest News]]
+## [[Regular Readings]]
