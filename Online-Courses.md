@@ -23,6 +23,8 @@ Online education opens up oceans of great, mostly freely available, Data Analyti
 <a name="Databases_DataAndComputingTechnologies"></a>
 # Databases and Large-Scale Data & Computing Technologies
 
+- [**SQL School** & **Analytics Cases** by **Mode Analytics, Inc.**](http://sqlschool.modeanalytics.com)
+- [**SQLzoo**](http://sqlzoo.net)
 - [_**Databases \[, Introduction to\]**_](https://class.coursera.org/db) _(Coursera)_ by Jennifer Widom of Stanford University
 - [_**Heterogeneous Parallel Programming**_](http://class.coursera.org/hetero-002) _(Coursera)_ by Hwu Wen Mei of University of Illinois at Urbana-Champaign
 - [_**High-Performance Scientific Computing**_](http://www.coursera.org/course/scicomp) _(Coursera)_ by Randall LeVeque of University of Washington
