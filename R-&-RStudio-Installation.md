@@ -20,7 +20,7 @@ Windows users need one extra step to make sure you can run the command __`Rscrip
     
     (note that there should be a semi-colon (__`;`__) separating the existing path and the appended path, and that there must be no space between that semi-colon and the appended path)
 
-- Open the command-line terminal via ___Start Menu___ > ___Run___ > __`cmd`__. Enter the following command and verify that it returns the folder path containing the __`Rscript.exe`__ file:
+- Open the Windows command-line terminal via, enter the following command and verify that it returns the folder path containing the __`Rscript.exe`__ file:
 
     __`where Rscript`__
 
