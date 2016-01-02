@@ -1,32 +1,33 @@
-**[[Home]]**
+__[[Home]]__
 
-**[[About Us]]**
+__[[About Us]]__
 
-**[[News]]**
+__[[News]]__
 
-**[[Events]]**
+__[[Events]]__
 
-**Partners and Advisors**
-* [[Corporate and Organizational Partners (Coming Soon)]]
-* [[Partner Student Groups at Chicago Booth and UChicago]]
-* [[Industry Advisors (Coming Soon)]]
+__Partners and Advisors__
+- [[Corporate and Organizational Partners (Coming Soon)]]
+- [[Partner Student Groups at Chicago Booth and UChicago]]
+- [[Industry Advisors (Coming Soon)]]
 
-**Learning Resources**
-* [[Chicago Booth Courses]]
-* [[UChicago Courses]]
-* [[Online Courses]]
-* [[Recommended Individual Learning Paths]]
-* [[Data Sets]]
+__Learning Resources__
+- [[Chicago Booth Courses]]
+- [[UChicago Courses]]
+- [[Online Courses]]
+- [[Recommended Individual Learning Paths]]
+- [[Data Sets]]
+- [[Software Guides]]
 
-**Career Resources**
-* [[Career Opportunities]]
-* [[Job Postings Sites]]
+__Career Resources__
+- [[Career Opportunities]]
+- [[Job Postings Sites]]
 
-**Competitions**
-* [[Adobe Analytics Challenge]]
-* [[Wharton Customer Analytics Initiative (WCAI) competitions (Coming Soon)]]
-* [[Kaggle Competitions (Coming Soon)]]
+__Competitions__
+- [[Adobe Analytics Challenge]]
+- [[Wharton Customer Analytics Initiative (WCAI) competitions (Coming Soon)]]
+- [[Kaggle Competitions (Coming Soon)]]
 
-**Featured Faculty**
-* [[Featured Chicago Booth Faculty]]
-* [[Featured UChicago Faculty]]
+__Featured Faculty__
+- [[Featured Chicago Booth Faculty]]
+- [[Featured UChicago Faculty]]
