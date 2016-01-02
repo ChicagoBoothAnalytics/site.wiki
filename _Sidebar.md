@@ -17,7 +17,6 @@ __Learning Resources__
 - [[Online Courses]]
 - [[Recommended Individual Learning Paths]]
 - [[Data Sets]]
-- [[Software Guides]]
 
 __Career Resources__
 - [[Career Opportunities]]
@@ -31,3 +30,8 @@ __Competitions__
 __Featured Faculty__
 - [[Featured Chicago Booth Faculty]]
 - [[Featured UChicago Faculty]]
+
+__[[Software Guides]]__
+- [[R Installation]]
+- [[Python Installation]]
+- [[Apache Spark Installation]]
