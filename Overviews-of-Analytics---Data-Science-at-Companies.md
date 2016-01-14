@@ -3,6 +3,7 @@
 <a name="BackToTop"></a>
 - [__Databricks__](#Databricks)
 - [__Facebook__](#Facebook)
+- [__GitHub__](#GitHub)
 - [__Uber__](#Uber)
 
 <a name="Databricks"></a>
@@ -29,6 +30,12 @@ Facebook's Data Science setup involves two main groups:
 - ___Product Analytics / Data Science___: embedded into product management groups, this team is the more day-to-day operational side of Data Science at Facebook; it builds data analytics pipelines to measure various metrics and produce intuitive visualizations of them to help monitor the health of Facebook's various product lines, _e.g._ Messenger, News Feed, Video Sharing, _etc._; this group does not do much predictive Machine Learning, instead "sub-contracting" that work to the PhD team to a large extent.
 
 [_back to top_](#BackToTop)
+
+
+<a name="GitHub"></a>
+# [GitHub](http://github.com)
+
+GitHub's Data Science team is currently compact and focuses on mining and understanding usage patterns to find new growth opportunities.
 
 
 <a name="Uber"></a>
