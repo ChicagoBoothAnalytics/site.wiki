@@ -36,3 +36,4 @@ __Software Installation Guides__
 - [[R & RStudio Installation]]
 - [[Python Installation]]
 - [[Apache Spark Installation]]
+- [[PostgreSQL Installation]]
