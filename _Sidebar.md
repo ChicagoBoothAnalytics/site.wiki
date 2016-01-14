@@ -31,7 +31,7 @@ __Featured Faculty__
 - [[Featured Chicago Booth Faculty]]
 - [[Featured UChicago Faculty]]
 
-__[[Software Guides]]__
+__Software Installation Guides__
 - [[R & RStudio Installation]]
 - [[Python Installation]]
 - [[Apache Spark Installation]]
