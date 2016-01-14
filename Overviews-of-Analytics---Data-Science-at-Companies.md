@@ -1,5 +1,6 @@
 ![](zzz MEDIA/Logo/logo.png)
 
+<a name="BackToTop"></a>
 - [__Databricks__](#Databricks)
 - [__Facebook__](#Facebook)
 - [__Uber__](#Uber)
@@ -15,6 +16,8 @@ Data Science at Databricks comprises of two main teams:
 
 - ___(Product) Data Science___ team, which focuses on mining and understanding patterns in how users use the Databricks server clusters to conduct their own analytics work; this team also acts as the first testers and feedback-providers of the product developed by the first team; this team does more of the traditional Product Analytics work than it does predictive Machine Learning.
 
+[_back to top_](#BackToTop)
+
 
 <a name="Facebook"></a>
 # [Facebook](http://www.facebook.com)
@@ -24,6 +27,8 @@ Facebook's Data Science setup involves two main groups:
 - ___R&D Machine Learning___: this group consists of hardcore PhDs and academic researchers involved in long-term Machine Learning and Data Mining R&D projects, _e.g._ Deep Learning for Computer Vision; it also builds sophisticated predictive models used in the operation of Facebook, one example of which is a an accurate model to estimate a user's age based on the user's interactions with content and other users, even if this user does not declare her/his age or lies about it;
 
 - ___Product Analytics / Data Science___: embedded into product management groups, this team is the more day-to-day operational side of Data Science at Facebook; it builds data analytics pipelines to measure various metrics and produce intuitive visualizations of them to help monitor the health of Facebook's various product lines, _e.g._ Messenger, News Feed, Video Sharing, _etc._; this group does not do much predictive Machine Learning, instead "sub-contracting" that work to the PhD team to a large extent.
+
+[_back to top_](#BackToTop)
 
 
 <a name="Uber"></a>
@@ -43,3 +48,5 @@ Uber's Data Science involves many different specializations, with new areas bein
 - ___Product Analytics___: this teams measures various metrics from the Rider app and the Driver app to improve user engagement and provide inputs to the Product Management team;
 
 - ___Machine Learning Platform___: this team is currently small, due to Uber's business problem being quite clear-cut and lends itself more appropriately to a regression / econometrics approach; however, with fast growth in Uber's scale and complexity, it won't be surprising to see a big ML team emerging at Uber.
+
+[_back to top_](#BackToTop)
