@@ -7,6 +7,8 @@ Below are a list of publicly available data sets for research as well as for pra
 
 ## Data sets curated for [_Big Data course (BUS 41201)_](http://faculty.chicagobooth.edu/matt.taddy/teaching)
 
+## [AirBnB: _InsideAirBnB.com_ Data Sets](http://insideairbnb.com)
+
 ## [City of Chicago Data](https://data.cityofchicago.org)
 	
 ## [Kaggle competitions](http://www.kaggle.com/competitions)
@@ -22,3 +24,5 @@ Below are a list of publicly available data sets for research as well as for pra
 ## [University of California Irvine (UCI) Machine Learning Repository](http://archive.ics.uci.edu/ml/datasets.html)
 
 ## [Yahoo! Labs](http://webscope.sandbox.yahoo.com/catalog.php)
+
+## [Yelp Dataset Challenge](http://www.yelp.com/dataset_challenge)
