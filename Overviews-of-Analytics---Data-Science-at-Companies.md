@@ -38,4 +38,8 @@ Uber's Data Science involves many different specializations, with new areas bein
     
     this team has a strong Econometrics flavor, thanks to its mission being pulling various pricing levers to achieve desirable outcomes.
 
-- ___
+- ___Anomaly Detection / Intelligent Decision Systems___: this team detects anomalies in real-time Uber market data and Uber IT platform data, to drive intelligent and timely responses to such anomalies;
+
+- ___Product Analytics___: this teams measures various metrics from the Rider app and the Driver app to improve user engagement and provide inputs to the Product Management team;
+
+- ___Machine Learning Platform___: this team is currently small, due to Uber's business problem being quite clear-cut and lends itself more appropriately to a regression / econometrics approach; however, with fast growth in Uber's scale and complexity, it won't be surprising to see a big ML team emerging at Uber.
