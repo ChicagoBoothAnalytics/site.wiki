@@ -35,6 +35,7 @@ Uber's Data Science involves many different specializations, with new areas bein
     - setting the right price levels at different localities and different times in order to achieve an optimal market outcome, _e.g._ maximizing the conversion of gross Demand and gross Supply to market-clearing effective Demand and effective Supply;
     - optimal dispatching / routing of Drivers;
     - forecast market demand at various localities and at different times of the day;
+    
     this team has a strong Econometrics flavor, thanks to its mission being pulling various pricing levers to achieve desirable outcomes.
 
 - ___
