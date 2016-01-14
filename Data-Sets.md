@@ -3,7 +3,7 @@
 
 Below are a list of publicly available data sets for research as well as for practicing your Stats / Data Mining / Machine Learning skills:
 
-## Data sets curated for [_Machine Learning course (BUS 41204)_](https://github.com/ChicagoBoothML)
+### Data sets curated for [_Machine Learning course (BUS 41204)_](https://github.com/ChicagoBoothML)
 
 ### Data sets curated for [_Big Data course (BUS 41201)_](http://faculty.chicagobooth.edu/matt.taddy/teaching)
 
@@ -21,6 +21,8 @@ Below are a list of publicly available data sets for research as well as for pra
 ### [Deep Learning benchmark data sets](http://www.deeplearning.net/datasets)
 
 ### [Stanford Network Analysis Project (SNAP)](http://snap.stanford.edu/data/index.html)
+
+### [__Uber NYC Data__](https://github.com/fivethirtyeight/uber-tlc-foil-response) released after Freedom of Information Law request
 
 ### [University of California Irvine (UCI) Machine Learning Repository](http://archive.ics.uci.edu/ml/datasets.html)
 
