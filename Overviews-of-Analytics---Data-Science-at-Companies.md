@@ -23,9 +23,18 @@ Facebook's Data Science setup involves two main groups:
 
 - ___R&D Machine Learning___: this group consists of hardcore PhDs and academic researchers involved in long-term Machine Learning and Data Mining R&D projects, _e.g._ Deep Learning for Computer Vision; it also builds sophisticated predictive models used in the operation of Facebook, one example of which is a an accurate model to estimate a user's age based on the user's interactions with content and other users, even if this user does not declare her/his age or lies about it;
 
-- ___Product Analytics / Data Science___: embedded into product management groups, this team is the more day-to-day operational side of Data Science at Facebook; it builds data analytics pipelines to measure various metrics and produce intuitive visualizations of them to help monitor the health of Facebook's various product lines, _e.g._ Messenger, News Feed, Video Sharing, _etc._
+- ___Product Analytics / Data Science___: embedded into product management groups, this team is the more day-to-day operational side of Data Science at Facebook; it builds data analytics pipelines to measure various metrics and produce intuitive visualizations of them to help monitor the health of Facebook's various product lines, _e.g._ Messenger, News Feed, Video Sharing, _etc._; this group does not do much predictive Machine Learning, instead "sub-contracting" that work to the PhD team to a large extent.
 
 
 <a name="Uber"></a>
 # [Uber](http://www.uber.com)
 
+Uber's Data Science involves many different specializations, with new areas being created frequently to tackle emerging business and operational challenges. Some key teams are:
+
+- ___Economics / Econometrics / Marketplace Optimization / Dynamic Pricing___: this team focuses on the following challenges:
+    - setting the right price levels at different localities and different times in order to achieve an optimal market outcome, _e.g._ maximizing the conversion of gross Demand and gross Supply to market-clearing effective Demand and effective Supply;
+    - optimal dispatching / routing of Drivers;
+    - forecast market demand at various localities and at different times of the day;
+    this team has a strong Econometrics flavor, thanks to its mission being pulling various pricing levers to achieve desirable outcomes.
+
+- ___
