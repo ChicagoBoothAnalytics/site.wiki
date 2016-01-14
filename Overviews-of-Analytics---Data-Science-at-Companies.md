@@ -36,12 +36,10 @@ Facebook's Data Science setup involves two main groups:
 
 Uber's Data Science involves many different specializations, with new areas being created frequently to tackle emerging business and operational challenges. Some key teams are:
 
-- ___Economics / Econometrics / Marketplace Optimization / Dynamic Pricing___: this team focuses on the following challenges:
+- ___Economics / Econometrics / Marketplace Optimization / Dynamic Pricing___: this team has strong Econometrics and Discrete Optimization flavors and focuses on the following challenges:
     - setting the right price levels at different localities and different times in order to achieve an optimal market outcome, _e.g._ maximizing the conversion of gross Demand and gross Supply to market-clearing effective Demand and effective Supply;
     - optimal dispatching / routing of Drivers;
     - forecast market demand at various localities and at different times of the day;
-    
-    this team has a strong Econometrics flavor, thanks to its mission being pulling various pricing levers to achieve desirable outcomes.
 
 - ___Anomaly Detection / Intelligent Decision Systems___: this team detects anomalies in real-time Uber market data and Uber IT platform data, to drive intelligent and timely responses to such anomalies;
 
