@@ -19,8 +19,9 @@ __Learning Resources__
 - [[Data Sets]]
 
 __Career Resources__
-- [[Career Opportunities]]
+- [[Overviews of Analytics / Data Science at Companies]]
 - [[Job Postings Sites]]
+- [[Interview Question Bank]]
 
 __Competitions__
 - [[Adobe Analytics Challenge]]
