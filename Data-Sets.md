@@ -12,7 +12,7 @@ Below are a list of publicly available data sets for research as well as for pra
 ### [City of Chicago Data](https://data.cityofchicago.org)
 	
 ### [Kaggle competitions](http://www.kaggle.com/competitions)
-[__AirBnB Recruiting Competition__, November 2015](https://www.kaggle.com/c/airbnb-recruiting-new-user-bookings)
+- [__AirBnB Recruiting Competition__, November 2015](https://www.kaggle.com/c/airbnb-recruiting-new-user-bookings)
 
 ### [ML Data](http://www.mldata.org/repository/data)
 
