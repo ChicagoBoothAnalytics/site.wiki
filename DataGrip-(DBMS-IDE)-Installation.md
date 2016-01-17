@@ -1,4 +1,4 @@
-__`DataGrip`__, member of [__`JetBrains`__](https://www.jetbrains.com)'s popular family of integrated development environments (IDEs), is an IDE for database management systems (DBMSs).
+__`DataGrip`__, member of [`JetBrains`](https://www.jetbrains.com)'s popular family of integrated development environments (IDEs), is an IDE for database management systems (DBMSs).
 
 Go [__here__](https://www.jetbrains.com/datagrip/download) to download a `DataGrip` installer appropriate for your computer's operating system (Mac / Windows), run it and follow its instructions.
 
