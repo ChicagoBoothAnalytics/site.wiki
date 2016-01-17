@@ -1,13 +1,13 @@
-# __R Installation__
+# __`R` Installation__
 
-Go [__here__](http://cran.r-project.org) to download a graphical installer of the latest R version (__at least v3.2.2__) appropriate for your machine’s
+Go [__here__](http://cran.r-project.org) to download a graphical installer of the latest `R` version (__at least v3.2.2__) appropriate for your machine’s
 
 * processor (32-bit / 64-bit), and
 * operating system (Mac / Windows).
 
 Run the installer and follow its instructions to install the software into a folder you prefer.
 
-It is preferred that the R installation folder path __DO NOT CONTAIN BLANK SPACES__, _e.g._, `/Applications/anaconda` or `C:/Applications/Anaconda2`, because spaces occasionally cause bugs in dependent open-source software packages.
+It is preferred that the `R` installation folder path __DO NOT CONTAIN BLANK SPACES__, _e.g._, `/Applications/anaconda` or `C:/Applications/Anaconda2`, because spaces occasionally cause bugs in dependent open-source software packages.
 
 
 ## _Extra Steps for Windows Users Only_
@@ -25,13 +25,10 @@ Windows users need one extra step to make sure you can run the command __`Rscrip
     __`where Rscript`__
 
 
-# __RStudio Installation__
+# `Rtools` Installation
 
-RStudio is the most popular integrated development environment (IDE) for R.
+`Rtools` comprises a set of supporting software necessary for installing several advanced `R` packages.
 
-Go [__here__](http://www.rstudio.com/products/rstudio/download) to download a graphical installer of RStudio Desktop appropriate for your machine’s
+In the same navigation flow you've gone through the obtain your `R` graphical installer, you would have seen a link to obtain a graphical installer for `Rtools`. Follow that link to download and run a latest `Rtools` installer appropriate for your machine's operating system (Mac / Windows).
 
-* processor (32-bit / 64-bit), and
-* operating system (Mac / Windows).
-
-Run the installer and follow its instructions to install the software into a folder you prefer.
+ 
