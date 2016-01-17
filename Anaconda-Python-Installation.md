@@ -17,3 +17,9 @@ Continuum offers free `Anaconda` advanced computation optimization add-ons for a
 You may obtain an Academic License [__here__](http://store.continuum.io/cshop/academicanaconda) and follow the instructions in the company’s email after you submit your request.
 
 - Among all things, this Academic License gives you a free upgrade of the default BLAS (Basic Linear Algebra Subprograms) libraries of `Anaconda Python` to Intel’s Math Kernel Library (`MKL`), which is among the fastest BLAS’es around. This enables faster math, saving time for you and your machine &ndash; _and, hell yeah, salvaging a precious little bit more of your machine’s resale value!_
+
+
+## List of `Anaconda`-Supported Packages
+
+You may refer to the list of `Python` packages pre-included and/or supported by `Anaconda` [__here__](http://docs.continuum.io/anaconda/pkg-docs).
+ 
