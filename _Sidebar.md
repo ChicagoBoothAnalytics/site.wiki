@@ -37,3 +37,5 @@ __Software Installation Guides__
 - [[Python Installation]]
 - [[Apache Spark Installation]]
 - [[PostgreSQL Installation]]
+- Integrated Development Environments (IDEs):
+    - [[DataGrip (DBMS IDE) Installation]]
