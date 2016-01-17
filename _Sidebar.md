@@ -35,14 +35,15 @@
 ### __Software Installation Guides__
 
 Programming Languages:
-- [[R & Rtools Installation]]
-    - [[Popular R Packages Installation]]
 - [[Anaconda Python Installation]]
     - [[Popular Python Packages Installation]]
+- [[R & Rtools Installation]]
+    - [[Popular R Packages Installation]]
 
 [[Apache Spark Installation]]
 
 [[Java Development Kit (JDK) Installation]]
 
 Integrated Development Environments (IDEs):
-- [[DataGrip (DBMS IDE) Installation]]
+- [[RStudio IDE Installation]]
+- [[JetBrains DataGrip DBMS IDE Installation]]
