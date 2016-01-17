@@ -7,7 +7,7 @@ Go [__here__](http://cran.r-project.org) to download a graphical installer of th
 
 Run the installer and follow its instructions to install the software into a folder you prefer.
 
-It is preferred that the R installation folder path __DO NOT CONTAIN BLANK SPACES__, because spaces occasionally cause bugs in dependent open-source software packages.
+It is preferred that the R installation folder path __DO NOT CONTAIN BLANK SPACES__, _e.g., `/Applications/anaconda` or `C:/Applications/Anaconda2`, because spaces occasionally cause bugs in dependent open-source software packages.
 
 
 ## _Extra Steps for Windows Users Only_
