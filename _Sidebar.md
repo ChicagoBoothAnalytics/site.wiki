@@ -34,6 +34,9 @@
 
 ### __Software Installation Guides__
 
+Basic Infrastructure:
+- [[Cygwin for running Unix shell scripts on Windows]]
+
 Programming Languages:
 - [[Anaconda Python Installation]]
     - [[Popular Python Packages Installation]]
