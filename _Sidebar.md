@@ -33,9 +33,13 @@
 - [[Featured UChicago Faculty]]
 
 ### __Software Installation Guides__
+
+Programming Languages:
 - [[R & RStudio Installation]]
-- [[Python Installation]]
+- [[Anaconda Python Installation]]
+
 - [[Apache Spark Installation]]
 - [[PostgreSQL Installation]]
+
 Integrated Development Environments (IDEs):
 - [[DataGrip (DBMS IDE) Installation]]
