@@ -36,10 +36,11 @@
 
 Programming Languages:
 - [[R & RStudio Installation]]
+    - [[Popular R Packages Installation]]
 - [[Anaconda Python Installation]]
+    - [[Popular Python Packages Installation]]
 
-- [[Apache Spark Installation]]
-- [[PostgreSQL Installation]]
+[[Apache Spark Installation]]
 
 Integrated Development Environments (IDEs):
 - [[DataGrip (DBMS IDE) Installation]]
