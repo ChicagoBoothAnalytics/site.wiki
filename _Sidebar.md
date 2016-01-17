@@ -37,5 +37,6 @@ __Featured Faculty__
 - [[Python Installation]]
 - [[Apache Spark Installation]]
 - [[PostgreSQL Installation]]
-- Integrated Development Environments (IDEs):
-    - [[DataGrip (DBMS IDE) Installation]]
+
+Integrated Development Environments (IDEs):
+- [[DataGrip (DBMS IDE) Installation]]
