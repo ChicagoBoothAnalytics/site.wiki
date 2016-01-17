@@ -35,7 +35,7 @@
 ### __Software Installation Guides__
 
 Programming Languages:
-- [[R & RStudio Installation]]
+- [[R & Rtools Installation]]
     - [[Popular R Packages Installation]]
 - [[Anaconda Python Installation]]
     - [[Popular Python Packages Installation]]
