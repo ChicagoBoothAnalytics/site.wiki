@@ -42,5 +42,7 @@ Programming Languages:
 
 [[Apache Spark Installation]]
 
+[[Java Development Kit (JDK) Installation]]
+
 Integrated Development Environments (IDEs):
 - [[DataGrip (DBMS IDE) Installation]]
