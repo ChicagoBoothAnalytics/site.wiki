@@ -50,7 +50,7 @@ Large-Scale Distributed/Parallel Computing:
 - [[Apache Spark Installation]]
 
 Technical Documents Tools:
-- [[LaTeX Installation]]
+- [[TeX Installation]]
 - [[Pandoc Installation]]
  
 Integrated Development Environments (IDEs):
