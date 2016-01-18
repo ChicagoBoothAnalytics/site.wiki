@@ -50,7 +50,7 @@ Large-Scale Distributed/Parallel Computing:
 - [[Apache Spark Installation]]
 
 Amazon Web Services (AWS):
-- ...
+- [[AWS Command-Line Interface (CLI) Installation]]
 - ...
 
 Technical Documents Tools:
