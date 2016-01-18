@@ -1,6 +1,6 @@
 __`Apache Spark`__ is a leading open-source solution for __large-scale distributed in-memory computing__.
 
-To install `Spark`:
+`Spark` is most effective on large server clusters of several to several dozen machines. If you want to try out `Spark` on your personal computer, install it per the following instructions:
 
 - Go [__here__](http://spark.apache.org/downloads.html);
 - For the "___Choose a Spark release___" option, select the latest version;
