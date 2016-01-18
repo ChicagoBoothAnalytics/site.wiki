@@ -35,7 +35,6 @@
 ### __Software Installation Guides__
 
 Basic Infrastructure:
-- [[Cygwin for running Unix shell scripts on Windows]]
 - [[dos2unix line-ending-editing utility for Windows]]
 - [[TDM-GCC package for GNU C Compiler on Windows]]
 - [[Java Development Kit (JDK) for Windows]]
