@@ -37,6 +37,7 @@
 Basic Infrastructure:
 - [[Cygwin for running Unix shell scripts on Windows]]
 - [[Git & Git-related software for version control]]
+- [[Java Development Kit (JDK) for Windows]]
 
 Programming Languages:
 - [[Anaconda Python Installation]]
@@ -44,9 +45,8 @@ Programming Languages:
 - [[R & Rtools Installation]]
     - [[Popular R Packages Installation]]
 
-[[Apache Spark Installation]]
-
-[[Java Development Kit (JDK) Installation]]
+Large-Scale Distributed/Parallel Computing:
+- [[Apache Spark Installation]]
 
 Integrated Development Environments (IDEs):
 - [[RStudio IDE Installation]]
