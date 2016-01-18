@@ -1,0 +1,1 @@
+For compatibility with many Unix-based programming packages, Windows computers need installation of a GNU C Compiler (GCC) package. Go [__here__](http://tdm-gcc.tdragon.net/download) to download and install the latest version of `TDM-GCC`, a popular GCC package.
