@@ -54,5 +54,6 @@ Technical Documents Tools:
 - [[Pandoc Installation]]
  
 Integrated Development Environments (IDEs):
+- [[JetBrains PyCharm IDE Installation]]
 - [[RStudio IDE Installation]]
 - [[JetBrains DataGrip DBMS IDE Installation]]
