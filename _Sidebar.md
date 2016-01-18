@@ -36,8 +36,9 @@
 
 Basic Infrastructure:
 - [[Cygwin for running Unix shell scripts on Windows]]
-- [[Git & Git-related software for version control]]
+- [[TDM-GCC package for GNU C Compiler on Windows]]
 - [[Java Development Kit (JDK) for Windows]]
+- [[Git & Git-related software for version control]]
 
 Programming Languages:
 - [[Anaconda Python Installation]]
