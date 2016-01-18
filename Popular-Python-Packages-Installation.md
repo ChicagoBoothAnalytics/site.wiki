@@ -1,0 +1,1 @@
+The [__`ChicagoBoothAnalytics/Software`__ GitHub repo](https://github.com/ChicagoBoothAnalytics/Software/tree/master/Python) contains a number of scripts that help you install many popular `Python` packages, assuming you have already installed `Anaconda Python` v2.7.
