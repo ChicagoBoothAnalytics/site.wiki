@@ -36,6 +36,7 @@
 
 Basic Infrastructure:
 - [[Cygwin for running Unix shell scripts on Windows]]
+- [[Git & Git-related software for version control]]
 
 Programming Languages:
 - [[Anaconda Python Installation]]
