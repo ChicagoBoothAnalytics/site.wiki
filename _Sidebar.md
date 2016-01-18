@@ -51,7 +51,7 @@ Large-Scale Distributed/Parallel Computing:
 
 Amazon Web Services (AWS):
 - [[AWS Command-Line Interface (CLI) Installation]]
-- ...
+- [[AWS Elastic MapReduce (EMR) Cluster Setup]]
 
 Technical Documents Tools:
 - [[TeX Installation]]
@@ -61,4 +61,4 @@ Integrated Development Environments (IDEs):
 - [[JetBrains PyCharm IDE Installation]]
 - [[RStudio IDE Installation]]
 - [[JetBrains DataGrip DBMS IDE Installation]]
-- [[Sublime Text IDE Installation]]
+- [[Sublime Text Installation]]
