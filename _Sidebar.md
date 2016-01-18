@@ -49,6 +49,10 @@ Programming Languages:
 Large-Scale Distributed/Parallel Computing:
 - [[Apache Spark Installation]]
 
+Technical Documents Tools:
+- [[LaTeX Installation]]
+- [[Pandoc Installation]]
+ 
 Integrated Development Environments (IDEs):
 - [[RStudio IDE Installation]]
 - [[JetBrains DataGrip DBMS IDE Installation]]
