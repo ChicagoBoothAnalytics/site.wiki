@@ -6,4 +6,5 @@ __`Apache Spark`__ is a leading open-source solution for __large-scale distribut
 - For the "___Choose a Spark release___" option, select the latest version;
 - For the "___Choose a package type___" option, select "___Pre-built for Hadoop 2.6 and later___";
 - For the "___Choose a download type___" option, select "___Direct Download___";
-- Download the `.tgz` zipped file and unpack it; you can move the unpacked folder to another location you prefer.
+- Download the `.tgz` zipped file and unpack it; depending on the software you use, you may need to unpack multiple layers until you reach the true installation folder with sub-folders such as `bin/` and `lib/`;
+- You may move the unpacked folder to another location you prefer.
