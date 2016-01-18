@@ -4,4 +4,4 @@ Go [__here__](http://tdm-gcc.tdragon.net/download) to download and install the l
 
 Be sure to select an installer appropriate for your Windows machine's processor (32-bit / 64-bit).
 
-After installation completes, open a new Windows command-line terminal window, and type the following command: __`where gcc`__. Verify that the result points to a __`gcc.exe`__ file under the `TDM-GCC` installation folder structure.
+After installation completes, open a new Windows command-line terminal window, and type the following command: __`where gcc`__. Verify that the results include to a __`gcc.exe`__ file under the `TDM-GCC` installation folder structure.
