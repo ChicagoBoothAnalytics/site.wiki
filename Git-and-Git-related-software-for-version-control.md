@@ -6,7 +6,7 @@ Go [__here__](http://git-scm.com/downloads) to download a graphical Git installe
 
 Run the installer and follow its instructions to install the software. Usually the default options are all we need for configuring Git.
 
-- For __Windows__, select option _"__Use Git from the Windows Command Prompt__"_ when asked. 
+- For __Windows__, select option "___Use Git from the Windows Command Prompt___" when asked. 
 
 __Important Note for Windows Users__: after Git installation, please open your command-line terminal and run the following code:
 
