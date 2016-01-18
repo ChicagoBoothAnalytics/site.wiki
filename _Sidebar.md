@@ -34,7 +34,7 @@
 
 ### __Software Installation Guides__
 
-Basic Infrastructure:
+Basic Utilities:
 - [[dos2unix line-ending-editing utility for Windows]]
 - [[TDM-GCC package for GNU C Compiler on Windows]]
 - [[Java Development Kit (JDK) for Windows]]
