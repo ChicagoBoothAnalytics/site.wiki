@@ -43,7 +43,7 @@ Basic Utilities:
 Programming Languages:
 - [[Anaconda Python Installation]]
     - [[Popular Python Packages Installation]]
-- [[R & Rtools Installation]]
+- [[R Installation]]
     - [[Popular R Packages Installation]]
 
 Large-Scale Distributed/Parallel Computing:
