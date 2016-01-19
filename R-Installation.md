@@ -1,5 +1,3 @@
-# __`R` Installation__
-
 Go [__here__](http://cran.r-project.org) to download a graphical installer of the latest `R` version (__at least v3.2.2__) appropriate for your machine’s
 
 * processor (32-bit / 64-bit), and
@@ -24,11 +22,5 @@ Windows users need one extra step to make sure you can run the command __`Rscrip
 
     __`where Rscript`__
 
-
-# `Rtools` Installation
-
-`Rtools` comprises a set of supporting software necessary for installing several advanced `R` packages.
-
-In the same navigation flow you've gone through the obtain your `R` graphical installer, you would have seen a link to obtain a graphical installer for `Rtools`. Follow that link to download and run a latest `Rtools` installer appropriate for your machine's operating system (Mac / Windows).
-
-Again, install `Rtools` into a __folder path with NO SPACES__, _e.g._, `/Applications/Rtools` or `C:/Applications/Rtools` to avoid bugs.
+- `Rtools` Installation: `Rtools` comprises a set of supporting software necessary for installing several advanced `R` packages on Windows;
+    - In the same navigation flow you've gone through the obtain your `R` graphical installer, you would have seen a link to obtain a graphical installer for `Rtools`. Follow that link to download and run a latest `Rtools` installer appropriate for your machine's operating system (Mac / Windows). Again, install `Rtools` into a __folder path with NO SPACES__, _e.g._, `/Applications/Rtools` or `C:/Applications/Rtools` to avoid bugs.
