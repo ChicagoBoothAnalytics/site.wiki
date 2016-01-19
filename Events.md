@@ -5,6 +5,8 @@
 |------------|--------|-------|------------|-------|
 | 2016-02-21 | Technical Workshop | Relational Data ___Super Sunday___: from `Python Pandas` to `Apache Spark SQL` | | |
 | 2016-02-13 | Technical Workshop | Telling Visual Data Stories with Tableau | | |
+| 2016-01-31 | Technical Workshop | Intermediate & Advanced SQL Kungfu | | |
+| 2016-01-28, 2016-02-04 | Technical Workshop | Python Workshop Series | | Harper Center |
 | 2015-11-29 | Guest Speaker | Talk by **Ted Buell**, **Google's Head of Insights & Analytics** | Booth Tech & Kilts Center for Marketing | Gleacher Center |
 | 2015-11-07 | Technical Workshop | **Data Wrangling in R** | Booth Hacks | Gleacher Center |
 | 2015-11-06 | Technical Workshop | **Data Wrangling in R** | Booth Hacks | Harper Center |
