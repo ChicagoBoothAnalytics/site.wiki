@@ -3,6 +3,7 @@
 
 | Date       | Format | Event | Co-Host(s) | Venue |
 |------------|--------|-------|------------|-------|
+| 2016-02-21 | Technical Workshop | Relational Data ___Super Sunday___: from `Python Pandas` to `Apache Spark SQL` | | |
 | 2015-11-29 | Guest Speaker | Talk by **Ted Buell**, **Google's Head of Insights & Analytics** | Booth Tech & Kilts Center for Marketing | Gleacher Center |
 | 2015-11-07 | Technical Workshop | **Data Wrangling in R** | Booth Hacks | Gleacher Center |
 | 2015-11-06 | Technical Workshop | **Data Wrangling in R** | Booth Hacks | Harper Center |
