@@ -4,10 +4,13 @@ Git is the _de facto_ go-to solution for version control.
 
 Go [__here__](http://git-scm.com/downloads) to download a graphical Git installer appropriate for your machine’s operating system (Mac / Windows).
 
-Run the installer and follow its instructions to install the software. The default options are all we need for configuring Git on Mac. For __Windows__:
+Run the installer and follow its instructions to install the software. The default options are all we need for configuring Git on Mac.
+
+For __Windows__:
 
 - select option "___Use Git from the Windows Command Prompt___" when asked about _"Adjusting your PATH environment"_;
-- after Git installation, please open your command-line terminal and run the following code: __`git config --system core.longpaths true`__
+- after `Git` installation, please open your command-line terminal and run the following code: __`git config --system core.longpaths true`__;
+- note that `Git` on Windows comes with __`Git Bash`__, a command-line terminal environment that enables you to run Unix-style commands.
 
 
 # `SourceTree`
