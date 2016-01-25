@@ -14,7 +14,8 @@ Then you need to add the path to your `Julia` folder to your system `PATH` so th
     - open the __`.bash_profile`__ file in a text editor
     - add the following line: __`export PATH="<path to your Julia folder>/bin:PATH"`__
     - save the __`.bash_profile`__ file and exit the text editor
-    - launch a new command-line terminal window and verify by running command: __`which julia`__, which should return the path to the `julia` executable file
+    - launch a new command-line terminal window and verify by running command: __`which julia`__, which should return the path to the `julia` executable file.
 
 - __Windows__:
-
+    - Go to ___Control Panel___ > ___System___ > ___Advanced System Settings___ > ___Environment Variables___, look under the ___System Variable___ section for the variable __`Path`__, and append the following path to the existing text: __`;<path to your Julia folder>/bin`__;
+    - launch a new command-line terminal window and verify by running command: __`where julia`__, which should return the path to the `julia.exe` executable file.
