@@ -13,7 +13,7 @@ Then you need to add the path to your `Julia` folder to your system `PATH` so th
     - locate the __`.bash_profile`__ file in your home folder 
     - open the __`.bash_profile`__ file in a text editor
     - add the following line: __`export PATH="<path to your Julia folder>/bin:PATH"`__
-    - save the __`.bash_profile__` file and exit the text editor
+    - save the __`.bash_profile`__ file and exit the text editor
     - launch a new command-line terminal window and verify by running command: __`which julia`__, which should return the path to the `julia` executable file
 
 - __Windows__:
