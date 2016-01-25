@@ -5,3 +5,5 @@ So [__here__](https://github.com/alexarchambault/jupyter-scala) to download a co
 Launch a new command-line terminal window and navigate to the __`<path to Jupyter-Scala installer folder>/bin`__ folder, and run command: __`jupyter-scala`__
 
 - if you encounter the "Permission denied" error, then run command __`chmod 777 jupyter-scala`__, then re-run the above command.
+
+Run the command __`jupyter kernelspec list`__ to verify that the `Scala` kernel is among those listed.
