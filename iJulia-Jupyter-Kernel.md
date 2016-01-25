@@ -7,3 +7,5 @@ __Dependencies__: make sure you have:
 Launch a command-line terminal window and navigate to the __`<path to the cloned Software folder>/Julia`__ folder, then run the command:
 
 - __`julia Install-JupyterIJuliaKernel.jl`__.
+
+Run the command __`jupyter kernelspec list`__ to verify that the `iJulia` kernel is among those listed.
