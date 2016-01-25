@@ -12,6 +12,6 @@ Then you need to add the path to your `Julia` folder to your system `PATH` so th
 - __Mac__:
     - locate the __`.bash_profile`__ file in your home folder 
     - open the __`.bash_profile`__ file in a text editor
-    - add the following line: __`export PATH="[path to your Julia folder]/bin:PATH"__
+    - add the following line: __`export PATH="<path to your Julia folder>/bin:PATH"`__
 
 - __Windows__
