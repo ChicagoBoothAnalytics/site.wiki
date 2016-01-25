@@ -45,6 +45,8 @@ Programming Languages:
     - [[Popular Python Packages Installation]]
 - [[R Installation]]
     - [[Popular R Packages Installation]]
+- [[Julia Installation]]
+- [[Scala Installation]]
 
 Large-Scale Distributed/Parallel Computing:
 - [[Apache Spark Installation]]
