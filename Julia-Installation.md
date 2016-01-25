@@ -7,7 +7,7 @@ Go [__here__](http://julialang.org/downloads) and download a compressed copy of 
 
 Unpack / unzip the downloaded compressed file and move the unpacked / unzipped folder to a location of your choice on your computer. __NOTE: your eventual `Julia` folder path SHOULD NOT CONTAIN SPACES__; that would help avoid bugs.
 
-Then you need to add the path to your `Julia` folder to your system `PATH` so that your computer knows where to find it:
+Then you need to add the path to the folder containing your `Julia` executable files to your system `PATH` so that your computer knows where to find them:
 
 - __Mac__:
     - locate the __`.bash_profile`__ file in your home folder 
