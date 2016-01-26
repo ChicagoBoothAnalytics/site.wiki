@@ -66,6 +66,7 @@ Technical Documents Tools:
  
 Integrated Development Environments (IDEs):
 - [[JetBrains PyCharm IDE Installation]]
+- [[Jupyter Notebook Extensions Installation]]
 - [[RStudio IDE Installation]]
 - [[JetBrains DataGrip DBMS IDE Installation]]
 - [[Sublime Text Installation]]
