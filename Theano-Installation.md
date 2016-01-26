@@ -48,10 +48,7 @@ In the Teaching Assistants’ own experience, the recommended key steps include:
 3. Find and install [**Visual Studio Community 2013**](http://www.visualstudio.com/downloads/download-visual-studio-vs)
     * *do **NOT** install the 2015 version, which is not compatible with the CUDA software below*
 4. Install the [**CUDA graphics driver and toolkit v7**](http://developer.nvidia.com/cuda-downloads) from NDIVIA in order to use the GPU to perform numerical computation
-5. Install the [**Microsoft Visual C++ Compiler for Python v2.7**](http://www.microsoft.com/en-us/download/details.aspx?id=44266)
 6. Install a **GNU C Compiler (GCC)** such as [**this**](http://tdm-gcc.tdragon.net)
-7. Install [**GraphViz**](http://www.graphviz.org/Download.php) into a folder whose path has ***no blank spaces***
-8. Open the **`pydot.py`** file in the ***[Your Anaconda Installation Folder]*/lib/site-packages/** folder. Locate the `_find_graphviz` function, comment its whole content out and replace with the following: **`return _find_executables(‘[YOUR GRAPHVIZ INSTALLATION FOLDER]/bin’)`**
 9. Copy the **`.theanorc`** file under ***[Your Course Repository Folder]*/Computing/Python/Theano/Windows/** folder to **C:/Users/*[Your Windows User Name]*/.theano/** folder, customize the copied file (NOT the original file) according to the comments, and save it
 ￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼
 Verification steps: open your ***CygWin terminal**and:
