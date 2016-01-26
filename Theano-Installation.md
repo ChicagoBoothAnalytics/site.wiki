@@ -1,28 +1,17 @@
-# Theano: Overview
-
-Theano is a Python library that enables using a compatible GPU (Graphical Processing Unit) of the computer for numerical computation, which is far superior in performance terms to computation by the computer’s CPU (Central Processing Unit).
-
-* **Currently, the most, if not only, effectively Theano-supported GPUs are those by NVIDIA**
-
-* Even if your machine do not have an NVIDIA graphics card, Theano is still useful in compiling complex calculations down to highly efficient C / C++ or machine code that can execute very fast
+__`Theano`__ is a `Python` library that enables using a compatible GPU (Graphical Processing Unit) of the computer for numerical computation, which is far superior in performance terms to computation by the computer’s CPU (Central Processing Unit).
+- __Currently, the most, if not only, effectively `Theano`-supported GPUs are those by NVIDIA__;
+- Even if your machine do not have an NVIDIA graphics card, `Theano` is still useful in compiling complex calculations down to highly efficient C / C++ or machine code that can execute very fast.
 ￼￼￼
+Because of its huge performance-boosting benefits, `Theano` is prominent in extremely data-intensive, large-scale Machine Learning applications such as those in cutting-edge Neural Networks-based Deep Learning.
 
-Because of its huge performance-boosting benefits, Theano is prominent in extremely data-intensive, large-scale Machine Learning applications such as those in cutting-edge Neural Networks-based Deep Learning.
+Having said that, `Theano` is still very young (_"young"_ = nice word for _"buggy"_) and its setup, configuration and usage demand a high degree of risk-taking and perseverance. :( _(It helps if you are good with your friends and hence enjoy good karma)_
 
-Having said that, Theano is still very young (*"young"* = nice word for *"buggy"*) and its setup, configuration and usage demand a high degree of risk-taking and perseverance. :( *(It helps if you are good with your friends and hence enjoy good karma)*
 
-We will hence use Theano only on a **limited, experimental basis** for some exercises in Neural Networks, and we will install it in such a way that if your computer does not have an NVIDIA GPU, Theano will fall back to NumPy, which is Python’s default numerical computation library.
+￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼# ￼Theano Installation and Configuration on Mac
 
-In case you are unsuccessful in struggling through the Theano installation, we will use a non-Theano-dependent library for the Neural Networks exercises.
+You may refer to the `Theano` installation and configuration guide for Mac [__here__](http://deeplearning.net/software/theano/install.html#mac-os).
 
-￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼
-#￼Theano Installation and Configuration on Mac
-
-You may refer to the Theano installation and configuration guide for Mac [**here**](http://deeplearning.net/software/theano/install.html#mac-os).
-
-Appropriate steps vary from machine to machine. Consult ***Dr. Google*** and ***Prof. Stack Overflow** whenever you get stuck.
-
-In the Teaching Assistants’ own experience, the recommended key steps include:
+Appropriate steps vary from machine to machine. Consult ___Dr. Google___ and ___Prof. Stack Overflow___ whenever you get stuck. In our own experience, the recommended key steps include:
 
 1. Install the **Anaconda Python v2.7 distribution** *(this should be already done, per instructions in a previous section)
 2. Install the **additional Conda & PyPI packages** per instructions in the previous section
