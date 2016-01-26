@@ -63,7 +63,6 @@ Amazon Web Services (AWS):
 
 Technical Documents Tools:
 - [[TeX Installation]]
-- [[Pandoc Installation]]
  
 Integrated Development Environments (IDEs):
 - [[JetBrains PyCharm IDE Installation]]
