@@ -6,8 +6,7 @@ Because of its huge performance-boosting benefits, `Theano` is prominent in extr
 
 Having said that, `Theano` is still very young (_"young"_ = nice word for _"buggy"_) and its setup, configuration and usage demand a high degree of risk-taking and perseverance. :( _(It helps if you are good with your friends and hence enjoy good karma)_
 
-
-￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼# ￼Theano Installation and Configuration on Mac
+# `Theano` Installation and Configuration on Mac
 
 You may refer to the `Theano` installation and configuration guide for Mac [__here__](http://deeplearning.net/software/theano/install.html#mac-os).
 
