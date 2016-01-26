@@ -11,4 +11,3 @@ Launch a command-line terminal window and navigate to the cloned folder, then ru
 - __`python setup.py install`__
 - __`cd ..`__
 - __`conda build IPython-notebook-extensions`__
-- __`conda install nbextensions`__
