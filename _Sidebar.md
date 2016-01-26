@@ -40,9 +40,10 @@ Basic Utilities:
 - [[Java Development Kit (JDK) for Windows]]
 - [[Git & Git-related version-control software]]
 
-Programming Languages:
+Programming Languages & Libraries / Packages:
 - [[Anaconda Python Installation]]
     - [[Popular Python Packages Installation]]
+    - [[Theano Installation]]
 - [[R Installation]]
     - [[Popular R Packages Installation]]
 - [[Julia Installation]]
