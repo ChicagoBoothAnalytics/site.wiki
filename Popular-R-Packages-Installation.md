@@ -1,0 +1,1 @@
+The [__`ChicagoBoothAnalytics/Software`__ GitHub repo](https://github.com/ChicagoBoothAnalytics/Software/tree/master/R) contains a number of scripts that help you install many popular `R` packages, assuming you have already installed `R` version >= 3.2.3.
