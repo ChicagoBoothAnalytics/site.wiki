@@ -63,7 +63,7 @@ You are now ready to bid for (i.e. request to rent an AWS EMR cluster).
 When the AWS EMR cluster has passed the _"Provisioning"_ and _"Bootstrapping"_ stages and entered the ___"Running"___ or the subsequent ___"Waiting"___ stage, you can connect to the cluster and perform `Python` programming through a `Jupyter` notebook interface.
 
 In the AWS EMR console, copy the "__Master public DNS__" (_e.g._, "ec2-54-183-23-201.us-west-1.compute.amazonaws.com"), and:
-- run the following command in the same __`<path to your cloned Software folder>/AWS/EMR`__ folder: __`sh connect -d <Master-Public-DNS>`__
+- run the following command in the same __`<path to your cloned Software folder>/AWS/EMR`__ folder through either the Mac command-line terminal, or the `Git Bash` command-line terminal on Windows: __`sh connect -d <Master-Public-DNS>`__
 - when asked _"Are you sure you want to continue connecting (yes/no)?"_, accept by entering _"yes"_
 - open a web browser and go to address: __`localhost:8133`__; this will allow you to program through a `Jupyter` notebook environment on the AWS EMR cluster;
 - when you are done &ndash; and have downloaded you script files & notebooks down to your local computer for keeping! &ndash; go to the AWS EMR management console to terminate the cluster.
