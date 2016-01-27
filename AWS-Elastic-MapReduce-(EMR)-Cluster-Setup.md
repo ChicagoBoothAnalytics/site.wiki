@@ -56,3 +56,12 @@ You are now ready to bid for (i.e. request to rent an AWS EMR cluster).
 
 - note that you have to bid sufficiently high prices to get AWS to rent you the servers. If the management console shows your cluster status being "Provisioning" for more than 12 minutes, it is likely that your bid prices are too low. Terminate that cluster request and use the command-line to request for a new cluster at higher prices;
     - based on our experience, in the Northern California AWS region, we can get `M3.xLarge` servers for $0.031 &ndash; $0.052 / server / hour, and `G2.2xLarge` servers for $0.091 &ndash; $0.130 / server / hour.
+
+
+# Connect to, and use, the AWS EMR cluster
+
+When the AWS EMR cluster has passed the "Provisioning" and "Bootstrapping" stages and entered the "Running" or the subsequent "Waiting" stage, you can connect to the cluster and perform `Python` programming through a `Jupyter` notebook interface.
+
+In the AWS EMR console, copy the "__Master public DNS__" (_e.g._, "ec2-54-183-23-201.us-west-1.compute.amazonaws.com"), and run the following command in the same __`<path to your cloned Software folder>/AWS/EMR`__ folder: __`sh connect -d <Master-Public-DNS>`__
+
+
