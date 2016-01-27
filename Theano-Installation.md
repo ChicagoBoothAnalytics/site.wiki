@@ -19,7 +19,7 @@ Appropriate steps vary from machine to machine. Consult ___Dr. Google___ and ___
     - _if you have `Xcode` version >6.2, uninstall / delete it and install v6.2_;
     - copy the app to the __`/Applications`__ folder and rename it "__`Xcode_6.2.app`__";
 
-3. Install the [__CUDA graphics driver and toolkit v7.x__](http://developer.nvidia.com/cuda-downloads) from NDIVIA in order to use the GPU to perform numerical computation;
+3. Install the [__CUDA graphics driver and toolkit v7.5__](http://developer.nvidia.com/cuda-downloads) from NDIVIA in order to use the GPU to perform numerical computation;
     - CUDA Toolkit installation manual [here](http://developer.download.nvidia.com/compute/cuda/7.5/Prod/docs/sidebar/CUDA_Installation_Guide_Mac.pdf);
     - add the following to the __`.bash_profile`__ file in your home folder:
         - __`export PATH=/Developer/NVIDIA/CUDA-7.5/bin:$PATH`__
