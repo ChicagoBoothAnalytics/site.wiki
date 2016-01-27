@@ -30,36 +30,28 @@ Appropriate steps vary from machine to machine. Consult ___Dr. Google___ and ___
 6. Restart your machine for changes to take effect
 
 
-
-
-
 # `Theano` Installation and Configuration on Windows
 
 You may refer to the Theano installation and configuration guide for Windows [__here__](http://deeplearning.net/software/theano/install_windows.html).
 
-Appropriate steps vary from machine to machine. Consult ___Dr. Google___ and ___Prof. Stack Overflow___ whenever you get stuck.
+Appropriate steps vary from machine to machine. Consult ___Dr. Google___ and ___Prof. Stack Overflow___ whenever you get stuck. In our own experience, the recommended key steps include:
 
-In the Teaching Assistants’ own experience, the recommended key steps include:
+1. Install the [__`Anaconda Python` v2.7__ distribution](https://github.com/ChicagoBoothAnalytics/site/wiki/Anaconda-Python-Installation);
 
-1. Install the [__`Anaconda Python` v2.7__distribution](https://github.com/ChicagoBoothAnalytics/site/wiki/Anaconda-Python-Installation);
-2. Install the __`MinGW`__ and __`LibPython`__ `Python` packages by running the following command in a command-line terminal window: __`conda install MinGW LibPython`__;
+2. Install the __`MinGW`__ and __`LibPython`__ `Python` packages by running the following command in a command-line terminal window: __`conda install MinGW LibPython`__
+
 3. Find and install [__Visual Studio Community 2013__](http://www.visualstudio.com/downloads/download-visual-studio-vs);
     _ _do __NOT__ install the 2015 version, which is not compatible with the CUDA software below_;
-4. Install the [__CUDA graphics driver and toolkit v7.5__](http://developer.nvidia.com/cuda-downloads) from NDIVIA in order to use the GPU to perform numerical computation;
-6. Install a __GNU C Compiler (GCC)__ such as [__this__](http://tdm-gcc.tdragon.net)
-9. Copy the __`.theanorc`__ file under ***[Your Course Repository Folder]*/Computing/Python/Theano/Windows/** folder to **C:/Users/*[Your Windows User Name]*/.theano/** folder, customize the copied file (NOT the original file) according to the comments, and save it
-￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼
-Verification steps: open your ***CygWin terminal**and:
 
-* run **`where gcc`** and verify that the path to your GCC installation’s `gcc.exe` file appears
-* run **`where nvcc`** and verify that the path to your CUDA installation’s `nvcc.exe` file appears
-* run the **`TheanoTestScript.py`** file under ***[Your Course Repository Folder]*/Computing/Python/Theano/**, either via your Python IDE or through the terminal, and verify that it completes successfully, giving your a comparison of speeds between NumPy and Theano
+4. Install the [__CUDA graphics driver and toolkit v7.5__](http://developer.nvidia.com/cuda-downloads) from NDIVIA in order to use the GPU to perform numerical computation;
+
+5. Install a __GNU C Compiler (GCC)__ package such as [__TMD-GCC__](http://tdm-gcc.tdragon.net), appropriate for your Windows machine's processor (32-bit / 64-bit);
+
+6. Download this [template __`.theanorc`__ file for Mac](https://raw.githubusercontent.com/ChicagoBoothAnalytics/Software/master/Python/Theano/Windows/.theanorc) to the __`C:/Users/<Your-Username-On-Your-Windows-Machine>/`__ home folder, and customize it where necessary
+￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼
+# Verification step
+ 
+Download this [__`TheanoTestScript.py`__](https://raw.githubusercontent.com/ChicagoBoothAnalytics/Software/master/Python/Theano/TheanoTestScript.py) file to your computer and run it with command __`python TheanoTestScript.py`__ in the corresponding folder. Verify that it completes successfully, giving your a comparison of speeds between NumPy and Theano
     - if your machine does not have a compatible GPU, the two speeds should be similar
     - if your machine does have a compatible GPU, for this small test, the Theano time may be _slower_ than the NumPy time because of data transfer overhead from and to the GPU; Theano saves time for much larger operations
-￼￼
-￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼
-Verification steps:
-
-Run the **`TheanoTestScript.py`** file in the ***[Your Course Repository Folder]*/Computing/Python/Theano/** folder, either via your Python IDE or through the terminal, and verify that it completes successfully, giving your a comparison of speeds between NumPy and Theano
-- if your machine does not have a compatible GPU, the two speeds should be similar
-- if your machine does have a compatible GPU, for this small test, the Theano time may be _slower_ than the NumPy time because of data transfer overhead from and to the GPU; Theano saves time for much larger operations
+￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼
