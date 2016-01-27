@@ -60,7 +60,7 @@ You are now ready to bid for (i.e. request to rent an AWS EMR cluster).
 
 # Connect to, and use, the AWS EMR cluster
 
-When the AWS EMR cluster has passed the _"Provisioning"_ and _"Bootstrapping"_ states and entered the ___"Running"___ or the subsequent ___"Waiting"___ state _(it usually takes at least __30 minutes__ to enter either of these 2 states)_, you can connect to the cluster and perform `Python` programming through a `Jupyter` notebook interface.
+When the AWS EMR cluster has passed the _"Provisioning"_ and _"Bootstrapping"_ states and entered the ___"Running"___ or the subsequent ___"Waiting"___ state &ndash; it usually takes at least __30 minutes__ to enter either of these 2 states &ndash; you can connect to the cluster and perform `Python` programming through a `Jupyter` notebook interface.
 
 In the AWS EMR console, copy the "__Master public DNS__" (_e.g._, "ec2-54-183-23-201.us-west-1.compute.amazonaws.com"), and:
 - run the following command in the same __`<path to your cloned Software folder>/AWS/EMR`__ folder through either the Mac command-line terminal, or the `Git Bash` command-line terminal on Windows: __`sh connect -d <Master-Public-DNS>`__
