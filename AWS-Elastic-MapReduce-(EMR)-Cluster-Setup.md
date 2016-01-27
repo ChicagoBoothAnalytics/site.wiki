@@ -23,7 +23,7 @@ Follow the below instructions to launch your AWS EMR cluster.
 1. __Register an AWS account__: if you have shopped with Amazon before _(if not yet, have you been away from Earth?)_, you are likely to be able to use the same account credentials to register with AWS;
 
 2. __Set up an `S3` storage bucket__: go to the [__AWS Simple Storage Service (AWS S3)__](https://console.aws.amazon.com/s3) console and __create a new storage "bucket" in the Northern California region__;
-    - after your S3 bucket is created, enter it and create a folder named __zzzLogs___
+    - after your S3 bucket is created, enter it and create a folder named __zzzLogs__
 
 3.  
 
