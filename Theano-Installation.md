@@ -25,17 +25,12 @@ Appropriate steps vary from machine to machine. Consult ___Dr. Google___ and ___
         - __`export PATH=/Developer/NVIDIA/CUDA-7.5/bin:$PATH`__
         - __`export DYLD_LIBRARY_PATH=/Developer/NVIDIA/CUDA-7.5/lib:$DYLD_LIBRARY_PATH`__
 
-4. Copy the **`.theanorc`** file in the **_[Your Course Repository Folder]_/Computing/Python/Theano/Mac** folder to the **/*[Your Username]*/** home folder, customize the copied file (NOT the original file) according to the comments, and save it
+4. Download this [template __`.theanorc`__ file for Mac](https://raw.githubusercontent.com/ChicagoBoothAnalytics/Software/master/Python/Theano/Mac/.theanorc) to the __`/Users/<Your-Username-On-Your-Mac-Machine>/`__ home folder, and customize it where necessary
+
 6. Restart your machine for changes to take effect
 
-One common source of error in setting up Theano on Mac concerns the BLAS (Basic Linear Algebra Subprograms) libraries
-* Refer [**here**](http://deeplearning.net/software/theano/install.html#troubleshooting-make-sure-you-have-a-blas-library) for some troubleshooting guidance on this issue
 
-Verification steps:
 
-Run the **`TheanoTestScript.py`** file in the ***[Your Course Repository Folder]*/Computing/Python/Theano/** folder, either via your Python IDE or through the terminal, and verify that it completes successfully, giving your a comparison of speeds between NumPy and Theano
-- if your machine does not have a compatible GPU, the two speeds should be similar
-- if your machine does have a compatible GPU, for this small test, the Theano time may be _slower_ than the NumPy time because of data transfer overhead from and to the GPU; Theano saves time for much larger operations
 
 
 # `Theano` Installation and Configuration on Windows
@@ -63,8 +58,8 @@ Verification steps: open your ***CygWin terminal**and:
     - if your machine does have a compatible GPU, for this small test, the Theano time may be _slower_ than the NumPy time because of data transfer overhead from and to the GPU; Theano saves time for much larger operations
 ￼￼
 ￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼
-#￼Theano Configurations *[for info only]*
+Verification steps:
 
-Theano has a large number of configuration levers, the most common of which are discussed [**here**](http://deeplearning.net/software/theano/library/config.html).
-
-You do not need to pay attention to those for this course.
+Run the **`TheanoTestScript.py`** file in the ***[Your Course Repository Folder]*/Computing/Python/Theano/** folder, either via your Python IDE or through the terminal, and verify that it completes successfully, giving your a comparison of speeds between NumPy and Theano
+- if your machine does not have a compatible GPU, the two speeds should be similar
+- if your machine does have a compatible GPU, for this small test, the Theano time may be _slower_ than the NumPy time because of data transfer overhead from and to the GPU; Theano saves time for much larger operations
