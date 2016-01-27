@@ -7,3 +7,5 @@ Unzip the installation and move the unzipped folder to a location you prefer.
 Go to ___Control Panel___ > ___System___ > ___Advanced System Settings___ > ___Environment Variables___, look under the ___System Variable___ section for the variable __`Path`__, and append the following path to the existing text:
 
 - __`;<Your dos2unix Installation Folder>/bin`__
+
+Verify by launching a new command-line terminal window and run command: __`where dos2unix`__, which should show the path to the relevant executable file.
