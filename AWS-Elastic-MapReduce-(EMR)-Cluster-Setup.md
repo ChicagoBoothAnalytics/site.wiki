@@ -25,7 +25,7 @@ Follow the below instructions to launch your AWS EMR cluster.
 2. __Set up an `S3` storage bucket__: go to the [__AWS Simple Storage Service (AWS S3)__](https://console.aws.amazon.com/s3) console and __create a new storage "bucket" in the Northern California region__;
     - after your S3 bucket is created, enter it and create a folder named __zzzLogs__
 
-3.  
+3. __Set up an `EC2` key pair named "keypair"__: go to the [Northern California region for the Elastic Compute Cloud (EC2) service](https://us-west-1.console.aws.amazon.com/ec2/v2/#KeyPairs) and create a new security key pair named __keypair__;
 
  
 
