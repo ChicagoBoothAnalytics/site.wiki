@@ -48,4 +48,4 @@ You are now ready to bid for (i.e. request to rent an AWS EMR cluster).
 
 - Navigate to the folder __`<path to your cloned Software folder>/AWS/EMR`__ on your machine;
 
-- Run the following command: __`sh create.sh -b <Your-S3-Bucket-Name> -m <Master-Server-Type> -p <Hourly-Bid-Price-For-Master-Server> -n <Number-Of-Worker-Servers> -t <Worker-Server-Type> -q <Hourly-Bid-Price-For-Each-Worker-Server> -r "<any remarks>"
+- Run the following command: __`sh create.sh -b <Your-S3-Bucket-Name> -m <Master-Server-Type> -p <Hourly-Bid-Price-For-Master-Server> -n <Number-Of-Worker-Servers> -t <Worker-Server-Type> -q <Hourly-Bid-Price-For-Each-Worker-Server> -r "<any remarks>"`__
