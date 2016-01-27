@@ -49,8 +49,9 @@ Appropriate steps vary from machine to machine. Consult ___Dr. Google___ and ___
 
 6. Download this [template __`.theanorc`__ file for Mac](https://raw.githubusercontent.com/ChicagoBoothAnalytics/Software/master/Python/Theano/Windows/.theanorc) to the __`C:/Users/<Your-Username-On-Your-Windows-Machine>/`__ home folder, and customize it where necessary
 ￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼
-# Verification step
- 
+
+# Verification Step
+
 Download this [__`TheanoTestScript.py`__](https://raw.githubusercontent.com/ChicagoBoothAnalytics/Software/master/Python/Theano/TheanoTestScript.py) file to your computer and run it with command __`python TheanoTestScript.py`__ in the corresponding folder. Verify that it completes successfully, giving your a comparison of speeds between NumPy and Theano
     - if your machine does not have a compatible GPU, the two speeds should be similar
     - if your machine does have a compatible GPU, for this small test, the Theano time may be _slower_ than the NumPy time because of data transfer overhead from and to the GPU; Theano saves time for much larger operations
