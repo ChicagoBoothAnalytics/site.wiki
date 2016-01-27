@@ -1,2 +1,30 @@
 [__Elastic MapReduce__ (__EMR__)](https://aws.amazon.com/elasticmapreduce) is a large-scale distributed computing product of Amazon Web Services (AWS), built on open-source technologies such as __`Apache Hadoop`__ and __`Apache Spark`__.
 
+If unaided, you'll find launching a cluster of servers with your favorite software installed involves a significant amount of suffering. Fortunately, your devoted Chicago Booth Analytics co-chairs have gone through hellfire to get this done for you, and you can now benefit from the fruits of our labor.
+
+Follow the below instructions to launch your AWS EMR cluster.
+
+
+# Install Supporting Software
+
+1. Install [__`Git`__ and related version-control software](https://github.com/ChicagoBoothAnalytics/site/wiki/Git-%26-Git-related-version-control-software);
+
+2. `Git`-clone Chicago Booth Analytics's [__`Software`__ GitHub repo](https://github.com/ChicagoBoothAnalytics/Software) down to a local folder on your machine;
+
+3. Install [__`Anaconda Python` v2.7__ distribution](https://github.com/ChicagoBoothAnalytics/site/wiki/Anaconda-Python-Installation);
+
+4. Install the [__AWS Command-Line Interface__](https://github.com/ChicagoBoothAnalytics/site/wiki/AWS-Command-Line-Interface-%28CLI%29-Installation);
+
+5. If your machine runs on Windows, install the [__`dos2unix`__ line-ending-editing utility](https://github.com/ChicagoBoothAnalytics/site/wiki/dos2unix-line-ending-editing-utility-for-Windows);
+
+
+# Register AWS Account & Set Up Supporting Infrastructure
+
+1. __Register an AWS account__: if you have shopped with Amazon before _(if not yet, have you been away from Earth?)_, you are likely to be able to use the same account credentials to register with AWS;
+
+2. __Set up an `S3` storage bucket__: go to the [__AWS Simple Storage Service (AWS S3)__](https://console.aws.amazon.com/s3) console and __create a new storage "bucket" in the Northern California region__;
+
+ 
+
+# Bid for your AWS EMR Clus 
+
