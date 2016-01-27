@@ -20,16 +20,26 @@ Follow the below instructions to launch your AWS EMR cluster.
 
 # Register AWS Account & Set Up Supporting Infrastructure
 
+Perform the following steps __one time only__:
+
 1. __Register an AWS account__: if you have shopped with Amazon before _(if not yet, have you been away from Earth?)_, you are likely to be able to use the same account credentials to register with AWS;
 
-2. __Set up an `S3` storage bucket__: go to the [__AWS Simple Storage Service (AWS S3)__](https://console.aws.amazon.com/s3) console and __create a new storage "bucket" in the Northern California region__;
+2. __Create AWS Access Keys__: go here [__https://console.aws.amazon.com/iam/home#security_credential__] to create a new Access Key, which is a pair of "Access Key ID" and "Secret Access Key" strings; you are able to download a text file containing such string pairs for safekeeping;
+
+3. __Configure your AWS command-line access with your access keys__: after you have installed the AWS Command-Line Interface mentioned above, open a new command-line terminal and run command __`aws configure`__; among various things, you'll be asked to specify the following:
+    - __Access Key ID__: use the relevant field from the Access Key you've set up
+    - __Secret Access Key__: use the relevant field from the Access Key you've set up
+    - __Region__: enter __us-west-1__
+    - __Default Output Format__: choose __json__
+
+4. __Set up an `S3` storage bucket__: go to the [__AWS Simple Storage Service (AWS S3)__](https://console.aws.amazon.com/s3) console and __create a new storage "bucket" in the Northern California region__;
     - after your S3 bucket is created, enter it and create a folder named __zzzLogs__
 
-3. __Set up an `EC2` key pair named "keypair"__: go to the [Northern California region for the Elastic Compute Cloud (EC2) service](https://us-west-1.console.aws.amazon.com/ec2/v2/#KeyPairs) and create a new security key pair named __"keypair"__; after the key pair is created, you'll be asked by AWS to download a file __`keypair.pem`__. Download it and keep it in a safe folder of your choice. Then __copy it and paste it into the folder `<path to your cloned Software folder>/AWS/EMR`__
+5. __Set up an `EC2` key pair named "keypair"__: go to the [Northern California region for the Elastic Compute Cloud (EC2) service](https://us-west-1.console.aws.amazon.com/ec2/v2/#KeyPairs) and create a new security key pair named __"keypair"__; after the key pair is created, you'll be asked by AWS to download a file __`keypair.pem`__. Download it and keep it in a safe folder of your choice. Then __copy it and paste it into the folder `<path to your cloned Software folder>/AWS/EMR`__ on your machine;
 
 
+# Bid for your AWS EMR Cluster 
 
- 
+You are now ready to bid for (i.e. request to rent an AWS EMR cluster).
 
-# Bid for your AWS EMR Clus 
-
+Open a shell-script command-line terminal (Mac: the default terminal; Windows: please use the __`Git Bash`__ terminal that ships with `Git`, don't use the Windows terminal), and navigate to the folder `<path to your cloned Software folder>/AWS/EMR`__ on your machine.
