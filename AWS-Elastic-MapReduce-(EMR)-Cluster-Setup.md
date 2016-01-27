@@ -42,4 +42,10 @@ Perform the following steps __one time only__:
 
 You are now ready to bid for (i.e. request to rent an AWS EMR cluster).
 
-Open a shell-script command-line terminal (Mac: the default terminal; Windows: please use the __`Git Bash`__ terminal that ships with `Git`, don't use the Windows terminal), and navigate to the folder `<path to your cloned Software folder>/AWS/EMR`__ on your machine.
+- Open a shell-script command-line terminal
+    - ___Mac___: the default terminal;
+    - ___Windows___: please use the __`Git Bash`__ terminal that ships with `Git`, don't use the Windows terminal);
+
+- Navigate to the folder __`<path to your cloned Software folder>/AWS/EMR`__ on your machine;
+
+- Run the following command: __`sh create.sh -b <Your-S3-Bucket-Name> -m <Master-Server-Type> -p <Hourly-Bid-Price-For-Master-Server> -n <Number-Of-Worker-Servers> -t <Worker-Server-Type> -q <Hourly-Bid-Price-For-Each-Worker-Server> -r "<any remarks>"
