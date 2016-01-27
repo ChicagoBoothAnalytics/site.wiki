@@ -54,4 +54,5 @@ You are now ready to bid for (i.e. request to rent an AWS EMR cluster).
 
 - you can then go to the [Northern California AWS EMR management console](us-west-1.console.aws.amazon.com/elasticmapreduce) to check the status of your cluster;
 
-- note that you have to bid sufficiently high prices to get AWS to rent you the servers. If the management console shows your cluster status being "Provisioning" for more than 12 minutes, it is likely that your bid prices are too low. Terminate that cluster request and use the command-line to request for a new cluster at higher prices. 
+- note that you have to bid sufficiently high prices to get AWS to rent you the servers. If the management console shows your cluster status being "Provisioning" for more than 12 minutes, it is likely that your bid prices are too low. Terminate that cluster request and use the command-line to request for a new cluster at higher prices;
+    - based on our experience, in the Northern California AWS region, we can get `M3.xLarge` servers for $0.031 &ndash; $0.052 / server / hour, and `G2.2xLarge` servers for $0.091 &ndash; $0.130 / server / hour.
