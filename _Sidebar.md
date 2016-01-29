@@ -37,7 +37,7 @@
 Basic Utilities:
 - [[XCode for Mac]]
 - [[MacPorts package manager for Mac]]
-- [[dos2unix line-ending-editing utility]]
+- [[dos2unix line-ending editing utility]]
 - [[TDM-GCC package for GNU C Compiler on Windows]]
 - [[Java Development Kit (JDK) for Windows]]
 - [[Git & Git-related version-control software]]
