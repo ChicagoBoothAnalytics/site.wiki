@@ -35,7 +35,7 @@
 ### __Software Installation Guides__
 
 Basic Utilities:
-- [[XCode for Max]]
+- [[XCode for Mac]]
 - [[MacPorts package manager for Mac]]
 - [[dos2unix line-ending-editing utility]]
 - [[TDM-GCC package for GNU C Compiler on Windows]]
