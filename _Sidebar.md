@@ -35,7 +35,9 @@
 ### __Software Installation Guides__
 
 Basic Utilities:
-- [[dos2unix line-ending-editing utility for Windows]]
+- [[XCode for Max]]
+- [[MacPorts package manager for Mac]]
+- [[dos2unix line-ending-editing utility]]
 - [[TDM-GCC package for GNU C Compiler on Windows]]
 - [[Java Development Kit (JDK) for Windows]]
 - [[Git & Git-related version-control software]]
