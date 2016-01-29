@@ -3,7 +3,7 @@ Several advanced scripts provided by the Chicago Booth Analytics Club need to be
 
 # Mac
 
-Install `dos2unix` on Mac is easy with the [`MacPorts`]() package management system.
+Install `dos2unix` on Mac is easy with the [`MacPorts`](https://github.com/ChicagoBoothAnalytics/site/wiki/MacPorts-package-manager-for-Mac) package management system.
 
 With `MacPorts` installed, you can install `dos2unix` by running command: __`sudo port install dos2unix`__. 
 
