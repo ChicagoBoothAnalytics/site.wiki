@@ -35,16 +35,26 @@
 ### __Software Installation Guides__
 
 Basic Utilities:
-- [[dos2unix line-ending-editing utility for Windows]]
+- [[XCode for Mac]]
+- [[MacPorts package manager for Mac]]
+- [[dos2unix line-ending editing utility]]
 - [[TDM-GCC package for GNU C Compiler on Windows]]
 - [[Java Development Kit (JDK) for Windows]]
-- [[Git & Git-related software for version control]]
+- [[Git & Git-related version-control software]]
 
-Programming Languages:
+Programming Languages & Libraries / Packages:
 - [[Anaconda Python Installation]]
     - [[Popular Python Packages Installation]]
+    - [[Theano Installation]]
 - [[R Installation]]
     - [[Popular R Packages Installation]]
+- [[Julia Installation]]
+- [[Scala Installation]]
+
+Non-`Python` Kernels for `Jupyter` IDE:
+- [[iR Jupyter Kernel]]
+- [[iJulia Jupyter Kernel]]
+- [[Scala Jupyter Kernel]]
 
 Large-Scale Distributed/Parallel Computing:
 - [[Apache Spark Installation]]
@@ -55,10 +65,10 @@ Amazon Web Services (AWS):
 
 Technical Documents Tools:
 - [[TeX Installation]]
-- [[Pandoc Installation]]
  
 Integrated Development Environments (IDEs):
 - [[JetBrains PyCharm IDE Installation]]
+- [[Jupyter Notebook Extensions Installation]]
 - [[RStudio IDE Installation]]
 - [[JetBrains DataGrip DBMS IDE Installation]]
 - [[Sublime Text Installation]]

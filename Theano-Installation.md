@@ -1,0 +1,60 @@
+__`Theano`__ is a `Python` library that enables using a compatible GPU (Graphical Processing Unit) of the computer for numerical computation, which is far superior in performance terms to computation by the computer’s CPU (Central Processing Unit).
+- __Currently, the most, if not only, effectively `Theano`-supported GPUs are those by NVIDIA__;
+- Even if your machine do not have an NVIDIA graphics card, `Theano` is still useful in compiling complex calculations down to highly efficient C / C++ or machine code that can execute very fast.
+￼￼￼
+Because of its huge performance-boosting benefits, `Theano` is prominent in extremely data-intensive, large-scale Machine Learning applications such as those in cutting-edge Neural Networks-based Deep Learning.
+
+Having said that, `Theano` is still very young (_"young"_ = nice word for _"buggy"_) and its setup, configuration and usage demand a high degree of risk-taking and perseverance. :( _(It helps if you are good with your friends and hence enjoy good karma)_
+
+
+# `Theano` Installation and Configuration on Mac
+
+You may refer to the `Theano` installation and configuration guide for Mac [__here__](http://deeplearning.net/software/theano/install.html#mac-os).
+
+Appropriate steps vary from machine to machine. Consult ___Dr. Google___ and ___Prof. Stack Overflow___ whenever you get stuck. In our own experience, the recommended key steps include:
+
+1. Install the [__`Anaconda Python` v2.7__ distribution](https://github.com/ChicagoBoothAnalytics/site/wiki/Anaconda-Python-Installation);
+
+2. Install the __`CLang` compiler__ through installing the __`XCode` app VERSION 6.2__ from the [Apple Developer site](http://developer.apple.com/downloads) and running `XCode` once to install its command-line tools;
+    - _if you have `Xcode` version >6.2, uninstall / delete it and install v6.2_;
+    - copy the app to the __`/Applications`__ folder and rename it "__`Xcode_6.2.app`__";
+
+3. Install the [__CUDA graphics driver and toolkit v7.5__](http://developer.nvidia.com/cuda-downloads) from NDIVIA in order to use the GPU to perform numerical computation;
+    - CUDA Toolkit installation manual [here](http://developer.download.nvidia.com/compute/cuda/7.5/Prod/docs/sidebar/CUDA_Installation_Guide_Mac.pdf);
+    - add the following to the __`.bash_profile`__ file in your home folder:
+        - __`export PATH=/Developer/NVIDIA/CUDA-7.5/bin:$PATH`__
+        - __`export DYLD_LIBRARY_PATH=/Developer/NVIDIA/CUDA-7.5/lib:$DYLD_LIBRARY_PATH`__
+
+4. Download this [template __`.theanorc`__ file for Mac](https://raw.githubusercontent.com/ChicagoBoothAnalytics/Software/master/Python/Theano/Mac/.theanorc) to the __`/Users/<Your-Username-On-Your-Mac-Machine>/`__ home folder, and customize it where necessary
+
+6. Restart your machine for changes to take effect
+
+
+# `Theano` Installation and Configuration on Windows
+
+You may refer to the Theano installation and configuration guide for Windows [__here__](http://deeplearning.net/software/theano/install_windows.html).
+
+Appropriate steps vary from machine to machine. Consult ___Dr. Google___ and ___Prof. Stack Overflow___ whenever you get stuck. In our own experience, the recommended key steps include:
+
+1. Install the [__`Anaconda Python` v2.7__ distribution](https://github.com/ChicagoBoothAnalytics/site/wiki/Anaconda-Python-Installation);
+
+2. Install the __`MinGW`__ and __`LibPython`__ `Python` packages by running the following command in a command-line terminal window: __`conda install MinGW LibPython`__
+
+3. Find and install [__Visual Studio Community 2013__](http://www.visualstudio.com/downloads/download-visual-studio-vs);
+    _ _do __NOT__ install the 2015 version, which is not compatible with the CUDA software below_;
+
+4. Install the [__CUDA graphics driver and toolkit v7.5__](http://developer.nvidia.com/cuda-downloads) from NDIVIA in order to use the GPU to perform numerical computation;
+
+5. Install a __GNU C Compiler (GCC)__ package such as [__TMD-GCC__](http://tdm-gcc.tdragon.net), appropriate for your Windows machine's processor (32-bit / 64-bit);
+
+6. Download this [template __`.theanorc`__ file for Mac](https://raw.githubusercontent.com/ChicagoBoothAnalytics/Software/master/Python/Theano/Windows/.theanorc) to the __`C:/Users/<Your-Username-On-Your-Windows-Machine>/`__ home folder, and customize it where necessary
+￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼
+
+# Verification Step
+
+Download this [__`TheanoTestScript.py`__](https://raw.githubusercontent.com/ChicagoBoothAnalytics/Software/master/Python/Theano/TheanoTestScript.py) file to your computer and run it with command __`python TheanoTestScript.py`__ in the corresponding folder.
+
+Verify that it completes successfully, giving your a comparison of speeds between `NumPy` and `Theano`:
+- if your machine does not have a compatible GPU, the two speeds should be similar
+- if your machine does have a compatible GPU, for this small test, the `Theano` time may be _slower_ than the `NumPy` time because of data transfer overhead from and to the GPU; `Theano` saves time for much larger operations
+￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼
