@@ -37,7 +37,7 @@ Online education opens up oceans of great, mostly freely available, Data Analyti
 <a name="GeneralDataScience"></a>
 # General Data Science / Data Analytics
 
-- [_**Big Data with Apache Spark \[, Introduction to\]**_](https://courses.edx.org/courses/BerkeleyX/CS100.1x/1T2015) _(edX)_ by Ameet Talkawar & Anthony Joseph of University of California-Berkeley & Databricks
+- [_**Big Data with Apache Spark \[, Introduction to\]**_](https://www.edx.org/course/introduction-big-data-apache-spark-uc-berkeleyx-cs100-1x) _(edX)_ by Ameet Talkawar & Anthony Joseph of University of California-Berkeley & Databricks
 - [_**Computational Thinking & Data Science \[, Introduction to\]**_](http://courses.edx.org/courses/MITx/6.00.2x/1T2014/courseware/Week_0/edx_introduction) by MIT	
 - [_**Data Science**_](http://cm.dce.harvard.edu/2014/01/14328/publicationListing.shtml) by Joe Blitzstein & Hanspeter Pfister of Harvard University
 - [_**Data Science \[, Introduction to\]**_](http://www.coursera.org/course/datasci) _(Coursera)_ by Bill Howe of University of Washington
