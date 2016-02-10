@@ -44,7 +44,7 @@ You are now ready to bid for (i.e. request to rent an AWS EMR cluster).
 
 - Open a shell-script command-line terminal
     - ___Mac___: the default terminal;
-    - ___Windows___: please use the __`Git Bash`__ terminal that ships with `Git`, don't use the Windows terminal);
+    - ___Windows___: please use the __`Git Bash`__ terminal that ships with `Git` &ndash; don't use the Windows terminal;
 
 - Navigate to the folder __`<path to your cloned Software folder>/AWS/EMR`__ on your machine;
 
