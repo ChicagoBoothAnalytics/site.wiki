@@ -3,7 +3,7 @@
 
 | Date       | Format | Event | Co-Host(s) | Venue |
 |------------|--------|-------|------------|-------|
-| 2016-02-21 | Technical Workshop | [__Relational Data__ ___Super Sunday___: __`SQL`__ + __`Python Pandas`__ + __`R data.frame`__ + __`R data.table`__ + __`Apache PySpark/SparkR SQL`__](https://github.com/ChicagoBoothAnalytics/RelationalData) | Booth Tech, Booth Hacks | NBC 455 |
+| 2016-02-21 | Technical Workshop | [__Relational Data__ ___Super Sunday___: __`SQL`__ + __`Python Pandas`__ + __`R data.frame`__ + __`R data.table`__ + __`Apache PySpark/SparkR SQL`__](https://github.com/ChicagoBoothAnalytics/RelationalData) | Booth Tech & Booth Hacks | NBC 455 |
 | 2016-02-13 | Technical Workshop | __Telling Visual Data Stories with Tableau__ | | NBC 455 |
 | 2016-01-31 | Technical Workshop | __Intermediate & Advanced SQL Kungfu__ | | NBC 455 |
 | 2016-01-28, 2016-02-04 | Technical Workshop | __`Python` Workshop Series__ | | Harper Center |
