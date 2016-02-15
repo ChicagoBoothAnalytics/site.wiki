@@ -3,7 +3,7 @@
 
 | Date       | Format | Event | Co-Host(s) | Venue |
 |------------|--------|-------|------------|-------|
-| 2016-02-21 | Technical Workshop | __Relational Data _Super Sunday_: from `Python Pandas` to `Apache Spark SQL`__ | | NBC 455 |
+| 2016-02-21 | Technical Workshop | [__Relational Data _Super Sunday_: `SQL` + `Python Pandas` + `R data.frame` + `R data.table` + `Apache PySpark / SparkR / PySpark SQL`__](https://github.com/ChicagoBoothAnalytics/RelationalData) | | NBC 455 |
 | 2016-02-13 | Technical Workshop | __Telling Visual Data Stories with Tableau__ | | NBC 455 |
 | 2016-01-31 | Technical Workshop | __Intermediate & Advanced SQL Kungfu__ | | NBC 455 |
 | 2016-01-28, 2016-02-04 | Technical Workshop | __`Python` Workshop Series__ | | Harper Center |
