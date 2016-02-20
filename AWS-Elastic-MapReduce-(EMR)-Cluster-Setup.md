@@ -37,6 +37,12 @@ Perform the following steps __one time only__:
 
 5. __Set up an `EC2` key pair named "keypair"__: go to the [Northern California region for the Elastic Compute Cloud (EC2) service](https://us-west-1.console.aws.amazon.com/ec2/v2/#KeyPairs) and create a new security key pair named __"keypair"__; after the key pair is created, you'll be asked by AWS to download a file __`keypair.pem`__. Download it and keep it in a safe folder of your choice. Then __copy it and paste it into the folder `<path to your cloned Software folder>/AWS/EMR`__ on your machine;
 
+6. __Create "Default Access Roles" for AWS EMR__:
+    - Open a shell-script command-line terminal
+        - ___Mac___: the default terminal;
+        - ___Windows___: please use the __`Git Bash`__ terminal that ships with `Git` &ndash; don't use the Windows terminal;
+    - Run command: __`aws emr create-default-roles`__
+
 
 # Bid for your AWS EMR Cluster 
 
