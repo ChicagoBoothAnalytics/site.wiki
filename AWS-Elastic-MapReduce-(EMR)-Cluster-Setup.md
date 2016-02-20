@@ -15,7 +15,7 @@ Follow the below instructions to launch your AWS EMR cluster.
 
 4. Install the [__AWS Command-Line Interface__](https://github.com/ChicagoBoothAnalytics/site/wiki/AWS-Command-Line-Interface-%28CLI%29-Installation);
 
-5. Install the [__`dos2unix`__ line-ending-editing utility](https://github.com/ChicagoBoothAnalytics/site/wiki/dos2unix-line-ending-editing-utility-for-Windows).
+5. Install the [__`dos2unix`__ line-ending-editing utility](https://github.com/ChicagoBoothAnalytics/site/wiki/dos2unix-line-ending-editing-utility).
 
 
 # Register AWS Account & Set Up Supporting Infrastructure
