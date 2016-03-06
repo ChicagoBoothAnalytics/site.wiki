@@ -33,6 +33,7 @@ Here we list out Analytics courses offered within Chicago Booth's MBA curriculum
 # Quantitative Marketing
 
 - _**Data-Driven Marketing** (BUS 37103)_ by [Günter Hitsch](http://www.chicagobooth.edu/faculty/directory/h/gunter-j-hitsch)
+- _**Digital & Algorithmic Marketing** (BUS 37304)_ by [Sanjog Misra](http://www.chicagobooth.edu/faculty/directory/m/sanjog-misra)
 - _**Pricing Strategies** (BUS 37202)_ by [J-P Dubé](http://chicagobooth.edu/faculty/directory/d/jean-pierre-dube)
 - _**Marketing Research** (BUS 37106)_ by [Oleg Urminski](http://chicagobooth.edu/faculty/directory/u/oleg-urminsky)
 - _**Foundations of Advanced Quantitative Marketing** (BUS 37902, PhD-level)_ by [Pradeep Chintagunta](http://chicagobooth.edu/faculty/directory/c/pradeep-k-chintagunta)
