@@ -43,6 +43,15 @@ Perform the following steps __one time only__:
         - ___Windows___: please use the __`Git Bash`__ terminal that ships with `Git` &ndash; don't use the Windows terminal;
     - Run command: __`aws emr create-default-roles`__
 
+7. __Create an Inbound Rule to allow accessing the AWS EMR master server through the command-line__:
+    - Visit the [__Northern California region for the Elastic Compute Cloud (EC2) service__ > __Security Groups__](https://us-west-1.console.aws.amazon.com/ec2/v2/home?region=us-west-1#SecurityGroups)
+    - Find and click on the security group __`ElasticMapReduce-master`__
+    - In the __Inbound__ tab underneath, click on __Edit__
+    - Add the following inbound security rule, or make sure one such already exists:
+        - Type: __SSH__
+        - Protocol: __TCP__
+        - Port Range: __22__
+        - Source: __Anywhere__ (__0.0.0.0/0__)
 
 # Bid for your AWS EMR Cluster 
 
