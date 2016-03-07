@@ -63,6 +63,12 @@ Online education opens up oceans of great, mostly freely available, Data Analyti
     - [___Introduction to Big Data Analytics___](https://www.coursera.org/learn/bigdata-analytics)
     - [___Machine Learning with Big Data___](https://www.coursera.org/learn/machinelearningwithbigdata)
     - [___Graph Analytics for Big Data___](https://www.coursera.org/learn/graph-analytics)
+- [___Data Mining Specialization___](https://www.coursera.org/specializations/datamining) by University of Illinois at Urbana-Champaigne (UIUC)
+    - [___Pattern Discovery in Data Mining___]()
+    - [___Text Retrieval and Search Engines___]()
+    - [___Cluster Analysis in Data Mining___]()
+    - [___Text Mining and Analytics___]()
+    - [___Data Visualization___]()
 - [_**Mining Massive Datasets**_](https://www.coursera.org/course/mmds) by Jure Leskovec, Anand Rajaraman & Jeff Ullman of Stanford University
 - [_**Process Mining: Data Science in Action**_](https://www.coursera.org/course/procmin) _(Coursera)_ by Wil van der Aalst of Eindhoven University of Technology
 - [_**Web Intelligence & Big Data**_](http://www.coursera.org/course/bigdata) _(Coursera)_ by Gautam Shroff of Indian Institute of Technology, Delhi
