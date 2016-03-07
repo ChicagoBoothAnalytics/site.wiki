@@ -59,6 +59,10 @@ Online education opens up oceans of great, mostly freely available, Data Analyti
     - [_**Data Science Capstone Project**_](https://www.coursera.org/course/dsscapstone)
 - [___Big Data Specialization___](https://www.coursera.org/specializations/big-data) by University of California-San Diego (UCSD)
     - [___Introduction to Big Data___](https://www.coursera.org/learn/intro-to-big-data)
+    - [___Hadoop Platform & Application Framework___](https://www.coursera.org/learn/hadoop)
+    - [___Introduction to Big Data Analytics___](https://www.coursera.org/learn/bigdata-analytics)
+    - [___Machine Learning with Big Data___](https://www.coursera.org/learn/machinelearningwithbigdata)
+    - [___Graph Analytics for Big Data___](https://www.coursera.org/learn/graph-analytics)
 - [_**Mining Massive Datasets**_](https://www.coursera.org/course/mmds) by Jure Leskovec, Anand Rajaraman & Jeff Ullman of Stanford University
 - [_**Process Mining: Data Science in Action**_](https://www.coursera.org/course/procmin) _(Coursera)_ by Wil van der Aalst of Eindhoven University of Technology
 - [_**Web Intelligence & Big Data**_](http://www.coursera.org/course/bigdata) _(Coursera)_ by Gautam Shroff of Indian Institute of Technology, Delhi
