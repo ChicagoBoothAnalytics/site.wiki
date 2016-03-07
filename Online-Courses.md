@@ -17,12 +17,8 @@ Online education opens up oceans of great, mostly freely available, Data Analyti
 <a name="ComputerProgramming"></a>
 # Computer Programming
 
-## `R` 
 - [___`R` \[, Introduction to\]___](http://www.udemy.com/introduction-to-r) _(Udemy)_ by Jagannath Rajagopal
-
-## `Scala`
 - [___Functional Programming in `Scala`___](https://www.coursera.org/course/progfun) _(Coursera)_ by Martin Odersky
-- [___Reactive Programming in `Scala`___](https://www.coursera.org/course/reactive) _(Coursera)_ by Martin Odersky, _et al._
 
 
 <a name="Databases_DataAndComputingTechnologies"></a>
