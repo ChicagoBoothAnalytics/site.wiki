@@ -66,7 +66,7 @@ Large-Scale Distributed/Parallel Computing:
 - [[Apache Pig Installation]]
 - [[Apache Spark Installation]]
 - [[Apache Sqoop Installation]]
-- [[Apache Zookeeper Installation]]
+- [[Apache ZooKeeper Installation]]
 - [[Hue Installation]]
 - [[Tachyon Installation]]
 - [[Cloudera Stack Installation]]
