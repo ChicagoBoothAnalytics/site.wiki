@@ -69,6 +69,8 @@ Large-Scale Distributed/Parallel Computing:
 - [[Apache Zookeeper Installation]]
 - [[Tachyon Installation]]
 
+- [[Cloudera Stack Installation]]
+
 Amazon Web Services (AWS):
 - [[AWS Command-Line Interface (CLI) Installation]]
 - [[AWS Elastic MapReduce (EMR) Cluster Setup]]
