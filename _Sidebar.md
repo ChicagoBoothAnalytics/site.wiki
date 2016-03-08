@@ -67,6 +67,7 @@ Large-Scale Distributed/Parallel Computing:
 - [[Apache Spark Installation]]
 - [[Apache Sqoop Installation]]
 - [[Apache Zookeeper Installation]]
+- [[Hue Installation]]
 - [[Tachyon Installation]]
 - [[Cloudera Stack Installation]]
 
