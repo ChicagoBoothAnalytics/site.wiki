@@ -58,13 +58,12 @@ Non-`Python` Kernels for `Jupyter` IDE:
 - [[Scala Jupyter Kernel]]
 
 Large-Scale Distributed/Parallel Computing:
-- Apache Hadoop Stack Installation
-    - [[Apache Hadoop Installation]]
-    - [[Apache Cassandra Installation]]
-    - [[Apache HBase Installation]]
-    - [[Apache Hive Installation]]
-    - [[Apache Mesos Installation]]
-    - [[Apache Pig Installation]]
+- [[Apache Hadoop Installation]]
+- [[Apache Cassandra Installation]]
+- [[Apache HBase Installation]]
+- [[Apache Hive Installation]]
+- [[Apache Mesos Installation]]
+- [[Apache Pig Installation]]
 - [[Apache Spark Installation]]
 - [[Tachyon Installation]]
 
