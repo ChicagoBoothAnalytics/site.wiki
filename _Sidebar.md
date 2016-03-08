@@ -66,6 +66,7 @@ Large-Scale Distributed/Parallel Computing:
     - [[Apache Mesos Installation]]
     - [[Apache Pig Installation]]
 - [[Apache Spark Installation]]
+- [[Tachyon Installation]]
 
 Amazon Web Services (AWS):
 - [[AWS Command-Line Interface (CLI) Installation]]
