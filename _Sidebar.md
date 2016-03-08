@@ -62,6 +62,7 @@ Large-Scale Distributed/Parallel Computing:
 - [[Apache Cassandra Installation]]
 - [[Apache HBase Installation]]
 - [[Apache Hive Installation]]
+- [[Apache Kafka Installation]]
 - [[Apache Mahout Installation]]
 - [[Apache Mesos Installation]]
 - [[Apache Pig Installation]]
