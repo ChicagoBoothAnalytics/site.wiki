@@ -68,7 +68,6 @@ Large-Scale Distributed/Parallel Computing:
 - [[Apache Sqoop Installation]]
 - [[Apache Zookeeper Installation]]
 - [[Tachyon Installation]]
-
 - [[Cloudera Stack Installation]]
 
 Amazon Web Services (AWS):
