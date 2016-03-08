@@ -61,6 +61,8 @@ Large-Scale Distributed/Parallel Computing:
 - Apache Hadoop Stack Installation
     - [[Apache Hadoop Installation]]
     - [[Apache Cassandra Installation]]
+    - [[Apache Hive Installation]]
+    - [[Apache Pig Installation]]
 - [[Apache Spark Installation]]
 
 Amazon Web Services (AWS):
