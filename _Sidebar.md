@@ -60,6 +60,7 @@ Non-`Python` Kernels for `Jupyter` IDE:
 Large-Scale Distributed/Parallel Computing:
 - Apache Hadoop Stack Installation
     - [[Apache Hadoop Installation]]
+    - [[Apache Cassandra Installation]]
 - [[Apache Spark Installation]]
 
 Amazon Web Services (AWS):
