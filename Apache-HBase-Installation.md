@@ -3,4 +3,4 @@ Before installing `HBase`, make sure you have got [__`Hadoop`__](https://github.
 
 # Mac
 
-Install `Pig` by [__`HBase`__](https://github.com/ChicagoBoothAnalytics/site/wiki/HomeBrew-package-manager-for-Mac): run command __`sudo port install hbase`__ in the Mac command-line terminal.
+Install `HBase` by [__`Homebrew`__](https://github.com/ChicagoBoothAnalytics/site/wiki/HomeBrew-package-manager-for-Mac): run command __`sudo port install hbase`__ in the Mac command-line terminal.
