@@ -2,5 +2,5 @@
 
 The Booth Analytics Club hosts quarterly training sessions. Currently, those sessions include:
 
-* Introduction to R
-* Introduction to SQL
+* R
+* SQL
