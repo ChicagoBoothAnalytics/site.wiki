@@ -2,10 +2,6 @@
 
 ### __[[About Us]]__
 
-### __[[News]]__
-
-### __[[Events]]__
-
 ### __Learning Resources__
 - [[Chicago Booth Courses]]
 - [[UChicago Courses]]
@@ -18,9 +14,7 @@
 - [[Job Postings Sites]]
 - [[Interview Question Bank]]
 
-### __Featured Faculty__
-- [[Featured Chicago Booth Faculty]]
-- [[Featured UChicago Faculty]]
+### __[[News]]__
 
 ### __Software Installation Guides__
 
