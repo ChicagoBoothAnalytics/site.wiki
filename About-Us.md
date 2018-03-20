@@ -72,4 +72,4 @@ _[LinkedIn](https://www.linkedin.com/in/juan-mejia-a4111326) me_
 
 _[Email](mailto:shailaja@UChicago.edu) me_
 
-_[LinkedIn](www.linkedin.com/in/shailajataparia) me_
+_[LinkedIn](https://www.linkedin.com/in/shailajataparia) me_
