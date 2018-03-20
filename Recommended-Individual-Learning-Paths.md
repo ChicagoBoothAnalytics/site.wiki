@@ -1,4 +1,4 @@
-![](zzz MEDIA/Logo/logo.png)
+![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Logo/logo.png)
 
 
 Here, we recommend learning paths suitable for different Analytics career orientations, in order to help you get the best ROI from your learning.
