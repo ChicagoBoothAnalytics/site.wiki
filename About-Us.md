@@ -3,12 +3,12 @@
 
 | Name                                   | LinkedIn                                                       | Email                            |
 |----------------------------------------|----------------------------------------------------------------|----------------------------------|
-| [**Amanda Collins**](#AmandaCollins)   | [_Amanda0Collins_](https://www.linkedin.com/in/amanda0collins) | _AmandaCollins@ChicagoBooth.edu_ |
-| [**Jaya Kandaswamy**](#JayaKandaswamy) | [_JKanda_](https://www.linkedin.com/in/jkanda)                 | _JKandasw@ChicagoBooth.edu_      |
-| [**Juan Yrigoyen**](#JuanYrigoyen)     | [_JYrigoyen_](https://www.linkedin.com/in/jyrigoyen)           | _JYrigoyen@ChicagoBooth.edu_     |
-| [**Kevin Lam**](#KevinLam)             | [_KevinKaeLam_](https://www.linkedin.com/in/kevinkaelam)       | _KLam@ChicagoBooth.edu_          |
-| [**Sahil Bahri**](#SahilBahri)         | [_BahriSahil_](https://www.linkedin.com/in/bahrisahil)         | _Bahri@ChicagoBooth.edu_         |
-| [**Vinh Luong**](#VinhLuong)           | [_LuongTheVinh_](https://www.linkedin.com/in/luongthevinh)     | _MBALearnsToCode@UChicago.edu_   |
+| [**Derek Bekebrede**](#DerekBekebrede)   | [_dbekebrede_](https://www.linkedin.com/in/dbekebrede) | _dbekebre@chicagobooth.edu_ |
+| [**Matthew Bernstein**](#MatthewBernstein) | [_matthew-bernstein_](https://www.linkedin.com/in/matthew-bernstein)                 | _mbernstein@ChicagoBooth.edu_      |
+| [**Connie Fan**](#ConnieFan)     | [_connie-fan-19a697a8_](https://www.linkedin.com/in/connie-fan-19a697a8)           | _connie.fan@ChicagoBooth.edu_     |
+| [**Jeff McKee**](#JeffMcKee)             | [_jeff-mckee-98a68536_](https://www.linkedin.com/in/jeff-mckee-98a68536)       | _jmckee0@ChicagoBooth.edu_          |
+| [**Juan Mejia**](#JuanMejia)         | [_juan-mejia-a4111326_](https://www.linkedin.com/in/juan-mejia-a4111326)         | _jmejiare@ChicagoBooth.edu_         |
+| [**Shailaja Taparia**](#ShailajaTaparia)           | [_shailajataparia_](https://www.linkedin.com/in/shailajataparia)     | _shailaja@UChicago.edu_   |
 
 
 <a name="AmandaCollins"></a>
