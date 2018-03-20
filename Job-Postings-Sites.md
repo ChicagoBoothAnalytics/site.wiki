@@ -19,4 +19,4 @@ We recommend checking out the following sites for regular Analytics job postings
 ## [LinkedIn Jobs](https://www.linkedin.com/job)
 
 
-## [Google Jobs](https://https://careers.google.com/jobs)
+## [Google Jobs](https://careers.google.com/jobs)
