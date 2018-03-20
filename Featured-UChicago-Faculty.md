@@ -1,4 +1,4 @@
-﻿![](zzz MEDIA/Logo/logo.png)
+![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Logo/logo.png)
 
 
 Bumping into world-class quant academics at UChicago is as easy as spotting movie stars shopping around Beverly Hills. Below are UChicago professors having deep expertise in these areas:
