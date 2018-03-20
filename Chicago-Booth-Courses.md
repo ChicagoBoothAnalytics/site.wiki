@@ -1,4 +1,4 @@
-![](zzz MEDIA/Logo/logo.png)
+![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Logo/logo.png)
 
 
 Here we list out Analytics courses offered within Chicago Booth's MBA curriculum, classified into the following categories:
