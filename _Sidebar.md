@@ -6,7 +6,6 @@
 - [[Chicago Booth Courses]]
 - [[UChicago Courses]]
 - [[Online Courses]]
-- [[Recommended Individual Learning Paths]]
 - [[Data Sets]]
 
 ### __Career Resources__
