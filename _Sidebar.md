@@ -6,11 +6,6 @@
 
 ### __[[Events]]__
 
-### __Partners and Advisors__
-- [[Corporate and Organizational Partners (Coming Soon)]]
-- [[Partner Student Groups at Chicago Booth and UChicago]]
-- [[Industry Advisors (Coming Soon)]]
-
 ### __Learning Resources__
 - [[Chicago Booth Courses]]
 - [[UChicago Courses]]
@@ -22,11 +17,6 @@
 - [[Overviews of Analytics / Data Science at Companies]]
 - [[Job Postings Sites]]
 - [[Interview Question Bank]]
-
-### __Competitions__
-- [[Adobe Analytics Challenge]]
-- [[Wharton Customer Analytics Initiative (WCAI) competitions (Coming Soon)]]
-- [[Kaggle Competitions (Coming Soon)]]
 
 ### __Featured Faculty__
 - [[Featured Chicago Booth Faculty]]
