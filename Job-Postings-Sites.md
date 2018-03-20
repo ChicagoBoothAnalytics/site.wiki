@@ -1,4 +1,4 @@
-﻿![](zzz MEDIA/Logo/logo.png)
+![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Logo/logo.png)
 
 
 We recommend checking out the following sites for regular Analytics job postings:
@@ -17,3 +17,6 @@ We recommend checking out the following sites for regular Analytics job postings
 
 
 ## [LinkedIn Jobs](https://www.linkedin.com/job)
+
+
+## [Google Jobs](https://https://careers.google.com/jobs)
