@@ -4,3 +4,5 @@ The Booth Analytics Club hosts quarterly training sessions. Currently, those ses
 
 * R
 * SQL
+
+If you have suggestions for further topics please get in contact with us at: [mailto:bac-co-chairs@lists.chicagobooth.edu]
