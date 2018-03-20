@@ -13,7 +13,7 @@ Here we list out Analytics courses offered within Chicago Booth's MBA curriculum
 <a name="Statistics_Econometrics"></a>
 # Statistics and Econometrics
 
-- _**Applied Regression Analysis** (BUS 41100)_
+- [_**Applied Regression Analysis**_](http://faculty.chicagobooth.edu/max.farrell/bus41100/) _(BUS 41100)_
 - _**Applied Multivariate Analysis** (BUS 41912)_ by [Ruey Tsay](http://chicagobooth.edu/faculty/directory/t/ruey-s-tsay)
 - _**Probability and Statistics** (BUS 41901, PhD-level)_ by [Nicholas Polson](http://chicagobooth.edu/faculty/directory/p/nicholas-polson)
 - _**Statistical Inference** (BUS 41902, PhD-level)_ by [Dacheng Xiu](http://chicagobooth.edu/faculty/directory/x/dacheng-xiu)
@@ -25,14 +25,17 @@ Here we list out Analytics courses offered within Chicago Booth's MBA curriculum
 <a name="DataMining_MachineLearning"></a>
 #  Data Mining and Machine Learning
 
-- [_**Big Data**_](http://faculty.chicagobooth.edu/matt.taddy/teaching) _(BUS 41201)_ by [Matt Taddy](http://www.chicagobooth.edu/faculty/directory/t/matt-taddy)
-- [_**Machine Learning**_](http://ChicagoBoothML.GitHub.io/MachineLearning_Fall2015) _(BUS 41204)_ by [Mladen Kolar](http://www.chicagobooth.edu/faculty/directory/k/mladen-kolar) & [Rob McCulloch](http://www.chicagobooth.edu/faculty/directory/m/robert-e-mcculloch)
+- [_**Big Data**_](http://faculty.chicagobooth.edu/veronika.rockova/) _(BUS 41201)_ by [Veronika Rockova](http://faculty.chicagobooth.edu/veronika.rockova/)
+- [_**Machine Learning**_](http://ChicagoBoothML.GitHub.io/ML2017) _(BUS 41204)_ by [Mladen Kolar](http://www.chicagobooth.edu/faculty/directory/k/mladen-kolar)
+- _**Business Applications of Natural Language Processing**_ _(BUS 42118)_ by [Dean Alderucci](https://www.chicagobooth.edu/faculty/directory/a/dean-alderucci)
 
 
 <a name="QuantitativeMarketing"></a>
 # Quantitative Marketing
 
+
 - _**Data-Driven Marketing** (BUS 37103)_ by [Günter Hitsch](http://www.chicagobooth.edu/faculty/directory/h/gunter-j-hitsch)
+- _**Data Science for Marketing Decision Making** (BUS 37105)_ by [Günter Hitsch](http://www.chicagobooth.edu/faculty/directory/h/gunter-j-hitsch)
 - _**Digital & Algorithmic Marketing** (BUS 37304)_ by [Sanjog Misra](http://www.chicagobooth.edu/faculty/directory/m/sanjog-misra)
 - _**Pricing Strategies** (BUS 37202)_ by [J-P Dubé](http://chicagobooth.edu/faculty/directory/d/jean-pierre-dube)
 - _**Marketing Research** (BUS 37106)_ by [Oleg Urminski](http://chicagobooth.edu/faculty/directory/u/oleg-urminsky)
