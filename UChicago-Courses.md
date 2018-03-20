@@ -1,5 +1,4 @@
-![](zzz MEDIA/Logo/logo.png)
-
+![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Logo/logo.png)
 
 UChicago being a quant powerhouse &ndash; _yah, we really are!_ &ndash; is evident in the sheer volume of Analytics-related content available through the entire system. We've classified courses into the following categories, and decided to list them alphabetically in each category instead of being overly analytical about the ordering:
 
