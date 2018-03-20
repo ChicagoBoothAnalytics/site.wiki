@@ -29,7 +29,7 @@ Programming Languages & Libraries / Packages:
 - [[Julia Installation]]
 - [[Scala Installation]]
 
-Non-`Python` Kernels for `Jupyter` IDE:
+Non-Python Kernels for Jupyter IDE:
 - [[iR Jupyter Kernel]]
 - [[iJulia Jupyter Kernel]]
 - [[Scala Jupyter Kernel]]
