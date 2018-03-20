@@ -1,0 +1,6 @@
+![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Logo/logo.png)
+
+The Booth Analytics Club hosts quarterly training sessions. Currently, those sessions include:
+
+* Introduction to R
+* Introduction to SQL
