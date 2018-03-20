@@ -4,8 +4,6 @@
 
 ### __Learning Resources__
 - [[BAC Intro Sessions]]
-    - [[Introduction to R]]
-    - [[Introduction to SQL]]
 - [[Chicago Booth Courses]]
 - [[Online Courses]]
 - [[Data Sets]]
