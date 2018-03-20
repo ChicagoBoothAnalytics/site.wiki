@@ -54,4 +54,4 @@ Here we list out Analytics courses offered within Chicago Booth's MBA curriculum
 # Other Industry-Specific Analytics
 
 - _**Healthcare Analytics** (BUS 40201)_ & _**Healthcare Analytics Lab** (BUS 40721)_ by [Dan Adelman](http://www.chicagobooth.edu/faculty/directory/a/dan-adelman)
-- _**Sports Analytics**_ with [John Huizinga](https://www.chicagobooth.edu/faculty/directory/h/john-huizinga) & [Kevin Murphy](https://www.chicagobooth.edu/faculty/directory/m/kevin-m-murphy)
+- _**Sports Analytics**_ by [John Huizinga](https://www.chicagobooth.edu/faculty/directory/h/john-huizinga) & [Kevin Murphy](https://www.chicagobooth.edu/faculty/directory/m/kevin-m-murphy)
