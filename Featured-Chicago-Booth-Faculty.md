@@ -1,4 +1,4 @@
-﻿![](zzz MEDIA/Logo/logo.png)
+![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Logo/logo.png)
 
 
 Looking for cool Analytics courses at Booth? Needing Faculty mentors in an Analytics competition? Always keep in mind our _crème de la crème_ faculty members who have all the following areas covered:
