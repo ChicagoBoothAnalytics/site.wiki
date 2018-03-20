@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Logo/logo.png)
+
 Online education opens up oceans of great, mostly freely available, Data Analytics / Data Science content. Check out the below courses, categorized into:
 
 - [**Computer Programming**](#ComputerProgramming)
