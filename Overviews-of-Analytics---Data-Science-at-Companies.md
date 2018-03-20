@@ -1,4 +1,4 @@
-![](zzz MEDIA/Logo/logo.png)
+![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Logo/logo.png)
 
 <a name="BackToTop"></a>
 - [__Databricks__](#Databricks)
