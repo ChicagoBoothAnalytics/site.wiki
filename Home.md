@@ -16,5 +16,3 @@ Check the navigation sidebar for the various informational resources we offer:
 - Our **Partners** & **Mentors**,
 - Featured Chicago Booth & UChicago **Faculty Members**, and 
 - Handpicked **News Sources**.
-
-Enjoy your time on our wiki site! :)
