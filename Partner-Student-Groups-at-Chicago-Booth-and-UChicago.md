@@ -1,13 +1,9 @@
-![](zzz MEDIA/Logo/logo.png)
-
+![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Logo/logo.png)
 
 Speaking of student clubs we have a _positive bias_ for, we love collaborating with the following folks:
 
 
-## [Booth Tech](https://groups.chicagobooth.edu/boothtech)
-
-
-## [Booth Hacks](https://groups.chicagobooth.edu/student_community?club_id=12326)
+## [Booth Tech](https://groups.chicagobooth.edu/boothtech/about/)
 
 
 ## [Booth Marketing Club](https://groups.chicagobooth.edu/marketing)
