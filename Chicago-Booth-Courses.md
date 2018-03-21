@@ -25,8 +25,8 @@ Here we list out Analytics courses offered within Chicago Booth's MBA curriculum
 <a name="Introduction_to_Programming"></a>
 # Introduction to Programming
 
-- [_**Data Analysis in R**_](http://faculty.chicagobooth.edu/richard.hahn/teaching/41205.html/) _(BUS 41205)_
-- _**Data Analysis in Python**_ _(BUS 36108)_ by [Lingwei Cheng](https://www.chicagobooth.edu/faculty/directory/c/lingwei-cheng)
+- [_**Data Analysis with R**_](http://faculty.chicagobooth.edu/richard.hahn/teaching/41205.html/) _(BUS 41205)_
+- _**Data Analysis with Python**_ _(BUS 36108)_ by [Lingwei Cheng](https://www.chicagobooth.edu/faculty/directory/c/lingwei-cheng)
 
 <a name="DataMining_MachineLearning"></a>
 #  Data Mining and Machine Learning
