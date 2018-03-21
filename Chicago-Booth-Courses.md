@@ -20,14 +20,13 @@ Here we list out Analytics courses offered within Chicago Booth's MBA curriculum
 - _**Statistical Inference** (BUS 41902, PhD-level)_ by [Dacheng Xiu](http://chicagobooth.edu/faculty/directory/x/dacheng-xiu)
 - _**Applied Econometrics** (BUS 41902, PhD-level)_ by [Christian Hansen](http://chicagobooth.edu/faculty/directory/h/christian-b-hansen)
 - _**Time-Series Analysis for Forecasting and Model Building** (BUS 41910, PhD-level)_ by [Jeffrey Russell](http://chicagobooth.edu/faculty/directory/r/jeffrey-r-russell)
-- _**Bayesian Inference** (BUS 41913, PhD-level)_ by [Robert Gramacy]
-(http://www.chicagobooth.edu/faculty/directory/g/robert-brandon-gramacy)
+- _**Bayesian Inference** (BUS 41913, PhD-level)_ by [Robert Gramacy](http://www.chicagobooth.edu/faculty/directory/g/robert-brandon-gramacy)
 
 <a name="Introduction_to_Programming"></a>
 # Introduction to Programming
 
 - [_**Data Analysis in R**_](http://faculty.chicagobooth.edu/richard.hahn/teaching/41205.html/) _(BUS 41205)_
-- _**Data Analysis in Python**_ by [Lingwei Cheng](https://www.chicagobooth.edu/faculty/directory/c/lingwei-cheng) _(BUS 36108)_
+- _**Data Analysis in Python**_ _(BUS 36108)_ by [Lingwei Cheng](https://www.chicagobooth.edu/faculty/directory/c/lingwei-cheng)
 
 <a name="DataMining_MachineLearning"></a>
 #  Data Mining and Machine Learning
