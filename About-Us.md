@@ -46,7 +46,7 @@ _[LinkedIn](https://www.linkedin.com/in/connie-fan-19a697a8) me_
 <a name="JeffMcKee"></a>
 ## Jeff McKee
 
-![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Jeff.jpg)
+<img src="https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Jeff.jpg" width="300" height="400" alt="Jeff McKee">)
 
 Hi everyone! My name's Jeff and I'm a former economic consultant from Boston. I graduated from Boston College in 2013 with a degree in economics and then spent 4 years at Cornerstone Research. This summer, I'm interning at Blizzard Entertainment as part of their Game Analytics team.  
   
