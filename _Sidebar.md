@@ -4,9 +4,10 @@
 
 ### __Learning Resources__
 - [[BAC Intro Sessions]]
-- [[Chicago Booth Courses]]
 - [[Online Courses]]
 - [[Data Sets]]
+
+### [[Chicago Booth Courses]]
 
 ### __Career Resources__
 - [[Overviews of Analytics / Data Science at Companies]]
