@@ -9,6 +9,6 @@ Check the navigation sidebar for the various informational resources we offer:
 
 - **Learning Resources**,
 - **Class Resources**, and
-- **Career Resources**,
+- **Career Resources**
 
 Please feel free to get in contact with us by emailing: _bac-co-chairs@lists.chicagobooth.edu_
