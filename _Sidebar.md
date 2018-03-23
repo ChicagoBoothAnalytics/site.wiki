@@ -10,9 +10,7 @@
 ### [[Chicago Booth Courses]]
 
 ### __Career Resources__
-- [[Overviews of Analytics / Data Science at Companies]]
 - [[Job Postings Sites]]
-- [[Interview Question Bank]]
 
 ### __[[News]]__
 
