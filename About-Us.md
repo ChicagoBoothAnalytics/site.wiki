@@ -14,7 +14,7 @@
 <a name="DerekBekebrede"></a>
 ## Derek Bekebrede
 
-![](zzz MEDIA/Officer Profile Photos/Derek Bekebrede.jpg)
+![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Derek.jpg)
 
 
 _[Email](mailto:dbekebre@chicagobooth.edu) me_
@@ -25,7 +25,7 @@ _[LinkedIn](https://www.linkedin.com/in/dbekebrede) me_
 <a name="MatthewBernstein"></a>
 ## Matthew Bernstein
 
-![](zzz MEDIA/Officer Profile Photos/Matthew Bernstein.jpg)
+![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Matthew.jpg)
 
 _[Email](mailto:mbernstein@ChicagoBooth.edu) me_
 
@@ -35,7 +35,7 @@ _[LinkedIn](https://www.linkedin.com/in/matthew-bernstein) me_
 
 
 
-![](zzz MEDIA/Officer Profile Photos/Connie Fan.jpg)
+![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Connie.jpg)
 
 
 _[Email](mailto:connie.fan@ChicagoBooth.edu) me_
@@ -46,7 +46,7 @@ _[LinkedIn](https://www.linkedin.com/in/connie-fan-19a697a8) me_
 <a name="JeffMcKee"></a>
 ## Jeff McKee
 
-![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer Photos/Jeff.jpg)
+![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Jeff.jpg)
 
 Hi everyone! My name's Jeff and I'm a former economic consultant from Boston. I graduated from Boston College in 2013 with a degree in economics and then spent 4 years at Cornerstone Research. This summer, I'm interning at Blizzard Entertainment as part of their Game Analytics team.  
 While at Booth I've taken Data Analysis in R, Applied Regressions, Data Science in Marketing Decision Making, Machine Learning, and Business Applications for Natural Language Processing. I code primarily in R and SAS but I'm also fairly familiar with SQL and VBA. Feel free to reach out and ask questions about any of the above!  
@@ -60,7 +60,7 @@ _[LinkedIn](https://www.linkedin.com/in/jefflmckee) me_
 <a name="JuanMejia"></a>
 ## Juan Mejia
 
-![](zzz MEDIA/Officer Profile Photos/Juan Mejia.jpg)
+![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Juan.jpg)
 
 
 _[Email](mailto:jmejiare@chicagobooth.edu) me_
@@ -71,7 +71,7 @@ _[LinkedIn](https://www.linkedin.com/in/juan-mejia-a4111326) me_
 <a name="ShailajaTaparia"></a>
 ## Shailaja Taparia
 
-![](zzz MEDIA/Officer Profile Photos/Shailaja Taparia.jpg)
+![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Shailaja.jpg)
 
 
 _[Email](mailto:shailaja@UChicago.edu) me_
