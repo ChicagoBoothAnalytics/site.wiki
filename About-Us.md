@@ -46,7 +46,11 @@ _[LinkedIn](https://www.linkedin.com/in/connie-fan-19a697a8) me_
 <a name="JeffMcKee"></a>
 ## Jeff McKee
 
-![](zzz MEDIA/Officer Profile Photos/Jeff McKee.jpg)
+![](zzz MEDIA/Officer Photos/Jeff.jpg)
+
+Hi everyone! My name's Jeff and I'm a former economic consultant from Boston. I graduated from Boston College in 2013 with a degree in economics and then spent 4 years at Cornerstone Research. This summer, I'm interning at Blizzard Entertainment as part of their Game Analytics team.
+While at Booth I've taken Data Analysis in R, Applied Regressions, Data Science in Marketing Decision Making, Machine Learning, and Business Applications for Natural Language Processing. I code primarily in R and SAS but I'm also fairly familiar with SQL and VBA. Feel free to reach out and ask questions about any of the above!
+Lastly, my interests include long-distance running, video games, and consumer technology.
 
 _[Email](mailto:jmckee0@ChicagoBooth.edu) me_
 
