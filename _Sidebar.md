@@ -1,6 +1,6 @@
 ### __[[Home]]__
 
-### __[[About Us]]__
+### __[[Co Chairs]]__
 
 ### __Learning Resources__
 - [[BAC Intro Sessions]]
