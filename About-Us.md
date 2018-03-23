@@ -14,8 +14,7 @@
 <a name="DerekBekebrede"></a>
 ## Derek Bekebrede
 
-![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Derek.jpg)
-
+<img src="https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Derek.jpg" width="300" height="400" alt="Derek Bekebrede">
 
 _[Email](mailto:dbekebre@chicagobooth.edu) me_
 
@@ -25,7 +24,7 @@ _[LinkedIn](https://www.linkedin.com/in/dbekebrede) me_
 <a name="MatthewBernstein"></a>
 ## Matthew Bernstein
 
-![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Matthew.jpg)
+<img src="https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Matthew.jpg" width="300" height="400" alt="Matthew Bernstein">
 
 _[Email](mailto:mbernstein@ChicagoBooth.edu) me_
 
@@ -35,8 +34,7 @@ _[LinkedIn](https://www.linkedin.com/in/matthew-bernstein) me_
 
 
 
-![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Connie.jpg)
-
+<img src="https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Connie.jpg" width="300" height="400" alt="Connie Fan">
 
 _[Email](mailto:connie.fan@ChicagoBooth.edu) me_
 
@@ -62,8 +60,7 @@ _[LinkedIn](https://www.linkedin.com/in/jefflmckee) me_
 <a name="JuanMejia"></a>
 ## Juan Mejia
 
-![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Juan.jpg)
-
+<img src="https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Juan.jpg" width="300" height="400" alt="Juan Mejia">
 
 _[Email](mailto:jmejiare@chicagobooth.edu) me_
 
@@ -73,8 +70,7 @@ _[LinkedIn](https://www.linkedin.com/in/juan-mejia-a4111326) me_
 <a name="ShailajaTaparia"></a>
 ## Shailaja Taparia
 
-![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Shailaja.jpg)
-
+<img src="https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Shailaja.jpg" width="300" height="400" alt="Shailaja Taparia">
 
 _[Email](mailto:shailaja@UChicago.edu) me_
 
