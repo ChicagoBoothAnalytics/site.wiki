@@ -17,7 +17,7 @@ Finally, we recommend checking out the following sites for regular Analytics job
 ## [Kaggle Data Science Jobs Board](https://www.kaggle.com/jobs)
 
 
-## [LinkedIn Jobs](https://www.linkedin.com/job)
+## [LinkedIn Jobs](https://www.linkedin.com/jobs)
 
 
 ## [Google Jobs](https://careers.google.com/jobs)
