@@ -3,24 +3,24 @@
 
 Below are cool sources of interesting news and blogs on all things Data Science:
 
-# [All Analytics](www.allanalytics.com)
+# [All Analytics](http://www.allanalytics.com)
 
 # [Data Elixir](http://dataelixir.com)
 
-# [Data Science Central](www.datasciencecentral.com)
+# [Data Science Central](http://www.datasciencecentral.com)
 
-# [Datanami](www.datanami.com)
+# [Datanami](http://www.datanami.com)
 
 # [Kaggle: No Free Hunch](http://blog.kaggle.com)
 
-# [R Bloggers](www.r-bloggers.com)
+# [R Bloggers](http://www.r-bloggers.com)
 
-# [R Data Mining](www.rdatamining.com)
+# [R Data Mining](http://www.rdatamining.com)
 
 # [Revolution Analytics blogs](http://blog.revolutionanalytics.com)
 
-# [SAS blogs](blogs.sas.com)
+# [SAS blogs](http://blogs.sas.com)
 
 # [Simply Statistics](http://simplystatistics.org)
 
-# [Stats Blogs](www.statsblogs.com)
+# [Stats Blogs](http://www.statsblogs.com)
