@@ -6,4 +6,4 @@ The BAC also puts on a hands-on training session for members approximately once 
 
 Finally, here are some useful R programming reference materials and cheat sheets:  
 [CRAN R Reference Card](https://cran.r-project.org/doc/contrib/Short-refcard.pdf)  
-[R Cheat Sheets](https://www.rstudio.com/resources/cheatsheets/)
+[Cheat Sheets from RStudio](https://www.rstudio.com/resources/cheatsheets/)
