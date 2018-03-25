@@ -4,7 +4,7 @@
 
 ### [[Chicago Booth Courses]]
 
-### __Learning Resources__
+### __[[Learning Resources]]__
 - [[Online Courses]]
 - [[Data Sets]]
 
