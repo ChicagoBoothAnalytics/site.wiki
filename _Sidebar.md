@@ -6,7 +6,6 @@
 
 ### __[[Learning Resources]]__
 
-### __Career Resources__
-- [[Job Postings Sites]]
+### __[[Career Resources]]__
 
 ### __[[Data Science Websites]]__
