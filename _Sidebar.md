@@ -12,4 +12,4 @@
 ### __Career Resources__
 - [[Job Postings Sites]]
 
-### __[[News]]__
+### __[[Data Science Websites]]__
