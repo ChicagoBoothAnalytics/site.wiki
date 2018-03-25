@@ -1,0 +1,2 @@
+[SQL Basics](https://github.com/ChicagoBoothAnalytics/site/blob/master/zzz%20MEDIA/SQL%20Basics.pptx)  
+[Intermediate SQL](https://github.com/ChicagoBoothAnalytics/site/blob/master/zzz%20MEDIA/Intermediate%20SQL.pptx)
