@@ -1,5 +1,4 @@
-Several Booth professors recommend the following beginner R resource: [CodeSchool](http://tryr.codeschool.com/)  
-Other beginner resources recommended by Booth professors include [Swirl](http://www.swirlstats.com/)
+Several Booth professors recommend the following beginner R resource: [CodeSchool](http://tryr.codeschool.com/) as well as [Swirl](http://www.swirlstats.com/)
 
 The BAC also puts on a hands-on training session for members approximately once a semester. The accompanying slides can be found below:  
 [Introduction to R](https://github.com/ChicagoBoothAnalytics/site/blob/master/zzz%20MEDIA/Introduction%20to%20R.pptx)  
