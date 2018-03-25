@@ -5,5 +5,6 @@ The Booth Analytics Club hosts quarterly training sessions. Currently, those ses
 * [[Introduction to R]]
 * [[Introduction to SQL]]
 
-Additionally, we've compiled a list of useful [[Online Courses]].
+Additionally, we've compiled a list of useful [[Online Courses]] and popular [[Datasets]] to explore.  
+
 If you have suggestions for further topics please get in contact with us at: _bac-co-chairs@lists.chicagobooth.edu_
