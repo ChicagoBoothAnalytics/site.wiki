@@ -1,7 +1,8 @@
 ![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Logo/logo.png)
 
 
-Here is an overview of the analytics courses on offer at Booth. Where possible we have linked to Professors' and Course websites.
+A great general tool to aggregate Booth course data is [BetterBooth](https://betterbooth.herokuapp.com/).  
+For a brief overview of analytics-specific courses on offer at Booth, please view the listings below. Where possible we have linked to Professors' and Course websites.
 
 - [**Statistics and Econometrics**](#Statistics_Econometrics)
 - [**Introduction to Programming**](#Introduction_to_Programming)
