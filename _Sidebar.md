@@ -5,7 +5,6 @@
 ### [[Chicago Booth Courses]]
 
 ### __Learning Resources__
-- [[BAC Intro Sessions]]
 - [[Online Courses]]
 - [[Data Sets]]
 
