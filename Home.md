@@ -12,4 +12,4 @@ Check the navigation sidebar for the various informational resources we offer:
 - **[[Career Resources]]**, and
 - **[[Data Science Websites]]** we find interesting
 
-Please feel free to get in contact with us by emailing: _bac-co-chairs@lists.chicagobooth.edu_
+Of course, this is a wiki so we encourage you to contribute to make changes that you think would benefit the Booth community! As always, feel free to get in contact with us by emailing: _bac-co-chairs@lists.chicagobooth.edu_
