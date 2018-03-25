@@ -7,8 +7,8 @@ Our mission is to promote the role of Analytics, and the roles of Analytics-mind
 
 Check the navigation sidebar for the various informational resources we offer:
 
-- **Learning Resources**,
-- **Class Resources**, and
-- **Career Resources**
+- **Information on [[Chicago Booth Courses]]**,
+- **[[Learning Resources]]**, and
+- **[[Career Resources]]**
 
 Please feel free to get in contact with us by emailing: _bac-co-chairs@lists.chicagobooth.edu_
