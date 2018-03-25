@@ -3,6 +3,6 @@
 The Booth Analytics Club hosts quarterly training sessions. Currently, those sessions include:
 
 * [[Introduction to R]]
-* Introduction to SQL
+* [[Introduction to SQL]]
 
 If you have suggestions for further topics please get in contact with us at: _bac-co-chairs@lists.chicagobooth.edu_
