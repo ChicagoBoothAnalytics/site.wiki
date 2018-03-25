@@ -1,6 +1,7 @@
 ![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Logo/logo.png)
 
 The BAC plans to host an array of analytics career-focused programming including Second Year panels, networking prep, resume review, and assignment-based interview prep. Please consult [Booth Groups](https://groups.chicagobooth.edu/events) to see our upcoming events.  
+  
 Finally, we recommend checking out the following sites for regular Analytics job postings. Note that roles may not have MBA in the job description, thus we recommend also searching for graduate or masters positions:
 
 
