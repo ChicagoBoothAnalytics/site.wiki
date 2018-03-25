@@ -19,4 +19,4 @@ We recommend checking out the following sites for regular Analytics job postings
 ## [LinkedIn Jobs](https://www.linkedin.com/job)
 
 
-## [Google Jobs](https://careers.google.com/jobs)
+## [Google Jobs](https://careers.google.com/jobs) You can set up periodic emails that will alert you to any new job postings matching your search criteria.
