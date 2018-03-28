@@ -4,6 +4,8 @@ The BAC plans to host an array of analytics career-focused programming including
   
 Finally, we recommend checking out the following sites for regular Analytics job postings. Note that roles may not have MBA in the job description, thus we recommend also searching for graduate or masters positions:
 
+## [Google Jobs](https://careers.google.com/jobs)
+You can set up periodic emails that will alert you to any new job postings matching your search criteria.
 
 ## [Analytic Talent](http://analytictalent.com)
 
@@ -19,6 +21,5 @@ Finally, we recommend checking out the following sites for regular Analytics job
 
 ## [LinkedIn Jobs](https://www.linkedin.com/jobs)
 
-
-## [Google Jobs](https://careers.google.com/jobs)
-You can set up periodic emails that will alert you to any new job postings matching your search criteria.
+## [MBA-Exchange](https://www.mba-exchange.com)
+Your login is provided through Booth career services
