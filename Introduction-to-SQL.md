@@ -8,5 +8,5 @@ Other resources we recommend are:
 [w3schools](https://www.w3schools.com/sql/)
   
 Lastly, here are a few cheat sheets you can reference while writing queries:  
-[Keywords Cheat Sheet by Cory Connelly ('18)]()
+[Keywords Cheat Sheet by Cory Connelly ('18)]()  
 [SQL Joins Cheat Sheet](https://www.codeproject.com/KB/database/Visual_SQL_Joins/Visual_SQL_JOINS_orig.jpg)
