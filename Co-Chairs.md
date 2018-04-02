@@ -16,6 +16,12 @@
 
 <img src="https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Derek.jpg" width="300" height="400" alt="Derek Bekebrede">
 
+Hey! I'm Derek, and I'm a former public policy expert from Kentucky. I studied economics at Harvard, and then spent time working in both consulting and corporate responsibility. This summer, I'll be interning with the Operations and Analysis team at Delta Air Lines.
+
+I taught myself R and SQL in the past, and I'm also taking Natural Language Processing here at Booth. Please feel free to reach out if you have questions about any of these, or the diverse (and growing!) opportunities for Booth MBA's with backgrounds in analytics.
+
+Outside of analytics, you can find me trying to take advantage of all of the resources that the University of Chicago has to offer - whether it be lectures on moral philosophy or master courses in literature and theology.
+
 _[Email](mailto:dbekebre@chicagobooth.edu) me_
 
 _[LinkedIn](https://www.linkedin.com/in/dbekebrede) me_
