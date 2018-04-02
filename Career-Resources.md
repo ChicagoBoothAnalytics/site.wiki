@@ -7,6 +7,9 @@ We also recommend checking out the following sites for regular Analytics job pos
 ## [Google Jobs](https://careers.google.com/jobs)
 You can set up periodic emails that will alert you to any new job postings matching your search criteria.
 
+## [MBA-Exchange](https://www.mba-exchange.com)
+Your login is provided through Booth career services
+
 ## [Analytic Talent](http://analytictalent.com)
 
 
@@ -20,8 +23,5 @@ You can set up periodic emails that will alert you to any new job postings match
 
 
 ## [LinkedIn Jobs](https://www.linkedin.com/jobs)
-
-## [MBA-Exchange](https://www.mba-exchange.com)
-Your login is provided through Booth career services
 
 ## [TransparentCareer](https://www.transparentcareer.com/)
