@@ -1,4 +1,6 @@
-Several Booth professors recommend the following beginner R resources: [CodeSchool](http://tryr.codeschool.com/) and [Swirl](http://www.swirlstats.com/)
+R is currently the default programming for the large majority of Booth's analytics-oriented classes and some familiarity is expected for many classes.  
+
+Many Booth professors recommend the following beginner R resources: [CodeSchool](http://tryr.codeschool.com/) and [Swirl](http://www.swirlstats.com/)
 
 The BAC also puts on a hands-on training session for members approximately once a semester. Please check our [Booth Groups](https://groups.chicagobooth.edu/events) calendar to see the next scheduled session, however feel free to work through the accompanying slides:  
 [Introduction to R](https://github.com/ChicagoBoothAnalytics/site/blob/master/zzz%20MEDIA/Introduction%20to%20R.pptx)  
