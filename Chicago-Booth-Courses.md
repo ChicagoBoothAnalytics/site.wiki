@@ -1,7 +1,7 @@
 ![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Logo/logo.png)
 
 
-A great general tool to aggregate Booth course data is [BetterBooth](https://betterbooth.herokuapp.com/) by Phil Greene (MBA '18).  
+A great general tool to aggregate Booth course data is [BetterBooth](https://betterbooth.herokuapp.com/) by Phil Greene ('18).  
   
 For a brief overview of analytics-specific courses on offer at Booth, please view the listings below. Where possible we have linked to Professors' and Course websites.
 
