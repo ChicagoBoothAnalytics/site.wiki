@@ -13,7 +13,9 @@
 
 <a name="DerekBekebrede"></a>
 ## Derek Bekebrede
-![](site/zzz MEDIA/Officer Photos/161 (2).jpg)
+<img
+src="site/zzz MEDIA/Officer Photos/161 (2).jpg"
+width="300" height="400" alt="Derek Bekebrede">
 
 Hey! I'm Derek, and I'm a former public policy expert from Kentucky. I studied economics at Harvard, and then spent time working in both consulting and corporate responsibility. This summer, I'll be interning with the Operations and Analysis team at Delta Air Lines.
 
