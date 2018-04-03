@@ -3,9 +3,9 @@
 
 Welcome to the **Chicago Booth Analytics Club** wiki. Our mission is to promote the role of analytics and analytics-minded MBAs in modern-day business.
 
-Check the navigation sidebar for the various informational resources we offer:
+Check the navigation sidebar for the various informational resources we offer information on:
 
-- **Information on [[Chicago Booth Courses]]**,
+- **[[Chicago Booth Courses]]**,
 - **[[Learning Resources]]**,
 - **[[Career Resources]]**, and
 - **[[Data Science Websites]]** we find interesting
