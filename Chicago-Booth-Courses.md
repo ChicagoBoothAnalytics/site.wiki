@@ -27,6 +27,7 @@ For a brief overview of analytics-specific courses on offer at Booth, please vie
 <a name="Introduction_to_Programming"></a>
 # Introduction to Programming
 
+- **Managerial Decision Modeling** _(BUS 36106)_
 - [_**Data Analysis with R**_](http://faculty.chicagobooth.edu/richard.hahn/teaching/41205.html/) _(BUS 41205)_
 - _**Data Analysis with Python**_ _(BUS 36108)_ by [Lingwei Cheng](https://www.chicagobooth.edu/faculty/directory/c/lingwei-cheng)
 
