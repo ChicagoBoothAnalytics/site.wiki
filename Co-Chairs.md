@@ -15,7 +15,7 @@
 ## Derek Bekebrede
 <img
 src="https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Derek.jpg"
-width="400" height="270" alt="Derek Bekebrede">
+width="450" height="310" alt="Derek Bekebrede">
 
 Hey! I'm Derek, and I'm a former public policy expert from Kentucky. I studied economics at Harvard, and then spent time working in both consulting and corporate responsibility. This summer, I'll be interning with the Operations and Analysis team at Delta Air Lines.
 
@@ -41,7 +41,7 @@ _[LinkedIn](https://www.linkedin.com/in/matthew-bernstein) me_
 
 
 
-<img src="https://github.com/ChicagoBoothAnalytics/site/blob/master/zzz%20MEDIA/Officer%20Photos/Connie.png" width="350" height="350" alt="Connie Fan">
+<img src="https://github.com/ChicagoBoothAnalytics/site/blob/master/zzz%20MEDIA/Officer%20Photos/Connie.png" width="325" height="325" alt="Connie Fan">
 
 Hi! I'm Connie, and I grew up in Buffalo, NY. Prior to Booth, I was a consultant/data scientist in Washington, DC. I studied Mathematics and Economics at the University of Pennsylvania. This summer, I'll be interning at BCG Gamma in their LA office.
 
