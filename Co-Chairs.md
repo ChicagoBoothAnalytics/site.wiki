@@ -3,7 +3,7 @@
 
 | Name                                   | LinkedIn                                                       | Email                            |
 |----------------------------------------|----------------------------------------------------------------|----------------------------------|
-| [**Derek Bekebrede**](#DerekBekebrede)   | [_dbekebrede_](https://www.linkedin.com/in/dbekebrede) | _dbekebre@chicagobooth.edu_ |
+| [**Derek Bekebrede**](#DerekBekebrede)   | [_dbekebrede_](https://www.linkedin.com/in/dbekebrede) | _dbekebre@ChicagoBooth.edu_ |
 | [**Matthew Bernstein**](#MatthewBernstein) | [_matthew-bernstein_](https://www.linkedin.com/in/matthew-bernstein)                 | _mbernstein@ChicagoBooth.edu_      |
 | [**Connie Fan**](#ConnieFan)     | [_connie-fan-19a697a8_](https://www.linkedin.com/in/connie-fan-19a697a8)           | _connie.fan@ChicagoBooth.edu_     |
 | [**Jeff McKee**](#JeffMcKee)             | [_jefflmckee_](https://www.linkedin.com/in/jefflmckee)       | _jmckee0@ChicagoBooth.edu_          |
