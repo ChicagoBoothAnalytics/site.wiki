@@ -41,7 +41,7 @@ _[LinkedIn](https://www.linkedin.com/in/matthew-bernstein) me_
 
 
 
-<img src="https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Connie.jpg" width="300" height="400" alt="Connie Fan">
+<img src="https://github.com/ChicagoBoothAnalytics/site/blob/master/zzz%20MEDIA/Officer%20Photos/Connie.png" width="300" height="400" alt="Connie Fan">
 
 Hi! I'm Connie, and I grew up in Buffalo, NY. Prior to Booth, I was a consultant/data scientist in Washington, DC. I studied Mathematics and Economics at the University of Pennsylvania. This summer, I'll be interning at BCG Gamma in their LA office.
 
