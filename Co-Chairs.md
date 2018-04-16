@@ -90,6 +90,7 @@ I have a BSc in Statistics from the University of Delhi, post which I worked as 
 At Booth, I have taken classes in Applied Regression and done excel training workshops with Training the Street.
 I have done coding in C, C++ and have a working knowledge of R and SPSS. Shoot me any questions you have on using excel for data analytics or any of the above.
 I love writing and have an unpublished manuscript for a novel (rejected by several publishers to date). You can also find me taking advantage of the broader UChicago resources on mindfulness training, and run 8 Pomodoros every day.  
+  
 _[Email](mailto:shailaja@chicagobooth.edu) me_
 
 _[LinkedIn](https://www.linkedin.com/in/shailajataparia) me_
