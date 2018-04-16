@@ -15,7 +15,7 @@
 ## Derek Bekebrede
 <img
 src="https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Derek.jpg"
-width="410" height="274" alt="Derek Bekebrede">
+width="430" height="290" alt="Derek Bekebrede">
 
 Hey! I'm Derek, and I'm a former public policy expert from Kentucky. I studied economics at Harvard, and then spent time working in both consulting and corporate responsibility. This summer, I'll be interning with the Operations and Analysis team at Delta Air Lines.
 
