@@ -43,7 +43,13 @@ _[LinkedIn](https://www.linkedin.com/in/matthew-bernstein) me_
 
 <img src="https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Connie.jpg" width="300" height="400" alt="Connie Fan">
 
-_[Email](mailto:connie.fan@ChicagoBooth.edu) me_
+Hi! I'm Connie, and I grew up in Buffalo, NY. Prior to Booth, I was a consultant/data scientist in Washington, DC. I studied Mathematics and Economics at the University of Pennsylvania. This summer, I'll be interning at BCG Gamma in their LA office.
+
+At Booth, I've taken Applied Regression, Machine Learning, and Business Applications for Natural Language Processing. On the side, I'm taking Andrew Ng's Deep Learning course. I'm particularly interested in applications of advanced analytics to the social sector. Please feel free to reach out if you'd like to chat about any of the above!
+
+
+
+_[Email](mailto:connie.fan@chicagoBooth.edu) me_
 
 _[LinkedIn](https://www.linkedin.com/in/connie-fan-19a697a8) me_
 
@@ -59,7 +65,7 @@ While at Booth I've taken Data Analysis in R, Applied Regressions, Data Science 
   
 Lastly, my interests include long-distance running, video games, and consumer technology.
 
-_[Email](mailto:jmckee0@ChicagoBooth.edu) me_
+_[Email](mailto:jmckee0@chicagoBooth.edu) me_
 
 _[LinkedIn](https://www.linkedin.com/in/jefflmckee) me_
 
@@ -79,6 +85,6 @@ _[LinkedIn](https://www.linkedin.com/in/juan-mejia-a4111326) me_
 
 <img src="https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Shailaja.jpg" width="300" height="400" alt="Shailaja Taparia">
 
-_[Email](mailto:shailaja@UChicago.edu) me_
+_[Email](mailto:shailaja@chicagobooth.edu) me_
 
 _[LinkedIn](https://www.linkedin.com/in/shailajataparia) me_
