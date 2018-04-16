@@ -83,7 +83,7 @@ _[LinkedIn](https://www.linkedin.com/in/juan-mejia-a4111326) me_
 <a name="ShailajaTaparia"></a>
 ## Shailaja Taparia
 
-<img src="https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Shailaja.jpg" width="300" height="400" alt="Shailaja Taparia">
+<img src="https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Shailaja.jpg" width="300" height="400" alt="Shailaja Taparia">  
 Hi, I'm Shailaja (say Shell-JAH). I grew up in a remote part of North-Eastern India famous for its tea, for which I have a secret recipe.
 I have a BSc in Statistics from the University of Delhi, post which I worked as a Management Consultant with McKinsey & Company in Mumbai for 2 years, and later in operations strategy for an eCommerce start-up in Bangalore for another 2 years.
 At Booth, I have taken classes in Applied Regression and done excel training workshops with Training the Street.
