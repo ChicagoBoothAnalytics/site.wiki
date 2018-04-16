@@ -2,7 +2,7 @@
 
 The BAC plans to host an array of analytics career-focused programming including Second Year panels, networking prep, resume review, and assignment-based interview prep. Please consult [Booth Groups](https://groups.chicagobooth.edu/events) to see our upcoming events.  
   
-Through Booth, students also have access to [VMock](https://www.vmock.com/dashboard/resume), a virtual resume review service
+Through Booth, students also have access to [VMock](https://www.vmock.com/dashboard/resume), a virtual resume review service. The Booth intranet has some great information regarding how to prepare resumes and write cover letters.
   
 We also recommend checking out the following sites for regular Analytics job postings. Note that analytics roles may not have MBA in the job description, thus we recommend searching for graduate or masters positions as well:
 
