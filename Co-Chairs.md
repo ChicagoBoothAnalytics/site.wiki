@@ -8,7 +8,7 @@
 | [**Connie Fan**](#ConnieFan)     | [_connie-fan-19a697a8_](https://www.linkedin.com/in/connie-fan-19a697a8)           | _connie.fan@ChicagoBooth.edu_     |
 | [**Jeff McKee**](#JeffMcKee)             | [_jefflmckee_](https://www.linkedin.com/in/jefflmckee)       | _jmckee0@ChicagoBooth.edu_          |
 | [**Juan Mejia**](#JuanMejia)         | [_juan-mejia-a4111326_](https://www.linkedin.com/in/juan-mejia-a4111326)         | _jmejiare@ChicagoBooth.edu_         |
-| [**Shailaja Taparia**](#ShailajaTaparia)           | [_shailajataparia_](https://www.linkedin.com/in/shailajataparia)     | _shailaja@UChicago.edu_   |
+| [**Shailaja Taparia**](#ShailajaTaparia)           | [_shailajataparia_](https://www.linkedin.com/in/shailajataparia)     | _shailaja@ChicagoBooth.edu_   |
 
 
 <a name="DerekBekebrede"></a>
@@ -89,7 +89,7 @@ Hi, I'm Shailaja (say Shell-JAH). I grew up in a remote part of North-Eastern In
 I have a BSc in Statistics from the University of Delhi, post which I worked as a Management Consultant with McKinsey & Company in Mumbai for 2 years, and later in operations strategy for an eCommerce start-up in Bangalore for another 2 years.
 At Booth, I have taken classes in Applied Regression and done excel training workshops with Training the Street.
 I have done coding in C, C++ and have a working knowledge of R and SPSS. Shoot me any questions you have on using excel for data analytics or any of the above.
-I love writing and have an unpublished manuscript for a novel (rejected by several publishers to date). You can also find me taking advantage of the broader UChicago resources on mindfulness training, and run 8 Pomodoros every day.
+I love writing and have an unpublished manuscript for a novel (rejected by several publishers to date). You can also find me taking advantage of the broader UChicago resources on mindfulness training, and run 8 Pomodoros every day.  
 _[Email](mailto:shailaja@chicagobooth.edu) me_
 
 _[LinkedIn](https://www.linkedin.com/in/shailajataparia) me_
