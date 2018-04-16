@@ -58,6 +58,10 @@ For a brief overview of analytics-specific courses on offer at Booth, please vie
 - _**Analysis of Financial Time Series** (BUS 41202)_ by [Ruey Tsay](http://chicagobooth.edu/faculty/directory/t/ruey-s-tsay)
 - _**Financial Econometrics** (BUS 41203)_ by [Jeffrey Russell](http://chicagobooth.edu/faculty/directory/r/jeffrey-r-russell)
 
+<a name="Operations"></a>
+# Operations
+
+- _**Revenue Management** (BUS 40108)_ by [René Caldentey](https://www.chicagobooth.edu/faculty/directory/c/rene-caldentey)
 
 <a name="IndustrySpecificAnalytics"><a/>
 # Other Industry-Specific Analytics
