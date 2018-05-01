@@ -16,6 +16,7 @@ For a brief overview of analytics-specific courses on offer at Booth, please vie
 <a name="Statistics_Econometrics"></a>
 # Statistics and Econometrics
 
+- [_**Business Statistics**_](http://faculty.chicagobooth.edu/jeffrey.russell/teaching/bstats/) _(BUS 41000)_
 - [_**Applied Regression Analysis**_](http://faculty.chicagobooth.edu/max.farrell/bus41100/) _(BUS 41100)_
 - _**Applied Multivariate Analysis** (BUS 41912)_ by [Ruey Tsay](http://chicagobooth.edu/faculty/directory/t/ruey-s-tsay)
 - _**Probability and Statistics** (BUS 41901, PhD-level)_ by [Nicholas Polson](http://chicagobooth.edu/faculty/directory/p/nicholas-polson)
