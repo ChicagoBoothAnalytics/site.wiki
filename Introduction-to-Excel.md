@@ -1,0 +1,7 @@
+The BAC puts on a hands-on excel training session for members approximately once a semester. Please check our [Booth Groups](https://groups.chicagobooth.edu/events) calendar to see the next scheduled session. If you're unsure if the excel session is right for you, please feel free to check the session [outline](https://github.com/ChicagoBoothAnalytics/site/blob/master/zzz%20MEDIA/Basic%20Excel%20Curriculum.docx). We've also prepared a cheat sheet for you here:  
+[Excel Cheat Sheet](https://github.com/ChicagoBoothAnalytics/site/blob/master/zzz%20MEDIA/Excel%20Cheat%20Sheet.xlsx)  
+  
+Other resources we recommended for learning Excel while at Booth include:  
+https://www.gcflearnfree.org/excel2016/  
+www.mrexcel.com  
+Training the Street (periodically offered to students through Booth at a discount)
