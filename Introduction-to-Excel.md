@@ -5,6 +5,6 @@ https://www.gcflearnfree.org/excel2016/
 www.mrexcel.com  
 Training the Street (periodically offered to students through Booth at a discount)  
   
-Please feel free to download and use this excel cheat sheet we've prepared:  
+Otherwise, please feel free to download and use this excel cheat sheet we've prepared:  
 [Excel Cheat Sheet](https://github.com/ChicagoBoothAnalytics/site/blob/master/zzz%20MEDIA/Excel%20Cheat%20Sheet.xlsx)  
   
