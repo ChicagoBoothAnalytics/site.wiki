@@ -3,7 +3,7 @@ The BAC puts on a hands-on excel training session for members approximately once
 Other resources we recommended for learning Excel while at Booth include:  
 https://www.gcflearnfree.org/excel2016/  
 www.mrexcel.com  
-Training the Street (periodically offered to students through Booth at a discount)  
+[Training the Street](https://trainingthestreet.com/) (periodically offered to students through Booth at a discount)  
   
 Otherwise, please feel free to download and use this excel cheat sheet we've prepared:  
 [Excel Cheat Sheet](https://github.com/ChicagoBoothAnalytics/site/blob/master/zzz%20MEDIA/Excel%20Cheat%20Sheet.xlsx)  
