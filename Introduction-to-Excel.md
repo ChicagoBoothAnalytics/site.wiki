@@ -6,5 +6,5 @@ Other resources we recommended for learning Excel while at Booth include:
 -[Training the Street](https://trainingthestreet.com/) (periodically offered to students through Booth at a discount)  
   
 Otherwise, please feel free to download and use this excel cheat sheet we've prepared:  
-[Excel Cheat Sheet](https://github.com/ChicagoBoothAnalytics/site/blob/master/zzz%20MEDIA/Excel%20Cheat%20Sheet.xlsx)  
+[Excel Cheat Sheet](https://github.com/ChicagoBoothAnalytics/site/blob/master/zzz%20MEDIA/Excel%20Cheat%20Sheet.pdf)  
   
