@@ -37,6 +37,7 @@ For a brief overview of analytics-specific courses on offer at Booth, please vie
 
 - [_**Big Data**_](http://faculty.chicagobooth.edu/veronika.rockova/) _(BUS 41201)_ by [Veronika Rockova](http://faculty.chicagobooth.edu/veronika.rockova/)
 - [_**Machine Learning**_](http://ChicagoBoothML.GitHub.io/ML2017) _(BUS 41204)_ by [Mladen Kolar](http://www.chicagobooth.edu/faculty/directory/k/mladen-kolar)
+- [_**Artificial Intelligence**_] _(BUS 32200)_ by [Sendhil Mullainathan](https://www.chicagobooth.edu/faculty/directory/m/sendhil-mullainathan)
 - _**Business Applications of Natural Language Processing**_ _(BUS 42118)_ by [Dean Alderucci](https://www.chicagobooth.edu/faculty/directory/a/dean-alderucci)
 
 
