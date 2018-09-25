@@ -1,6 +1,7 @@
 R is currently the default programming for the large majority of Booth's analytics-oriented classes and some familiarity is expected for many classes.  
 
-Many Booth professors recommend the following beginner R resources: [Swirl](http://www.swirlstats.com/)  
+Many Booth professors recommend the following beginner R resources:  
+[Swirl](http://www.swirlstats.com/)  
 [CodeSchool](http://tryr.codeschool.com/)  
 [Datacamp](http://www.datacamp.com/)  
 
