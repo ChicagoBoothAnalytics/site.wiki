@@ -2,11 +2,12 @@
 
 ### __[[Co Chairs]]__
 
-### [[Chicago Booth Courses]]
-
 ### __[[Learning Resources]]__
 
 ### __[[Career Resources]]__
+## [[Assignment-Based Interview Prep]]
+
+### [[Chicago Booth Courses]]
 
 ### __[[Data Science Websites]]__
 
