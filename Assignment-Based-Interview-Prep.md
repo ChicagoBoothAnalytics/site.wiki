@@ -1,6 +1,6 @@
 We have prepared the following exercises to prepare you for interview assessments that have been increasingly adopted by companies. These slides will cover our general observations regarding these types of assessments, as well as the distinctions between the four exercises below.
 
-* [Basic Excel Test] (https://groups.chicagobooth.edu/click?uid=0cec7050-05f2-11e9-b96d-0ae25bf0cf34&r=https%3a%2f%2fgithub.com%2fChicagoBoothAnalytics%2fsite%2fblob%2fmaster%2fzzz%2520MEDIA%2fBasic%2520Excel%2520Test.xlsx)
-* [Advanced Excel Test] (https://groups.chicagobooth.edu/click?uid=0cec7050-05f2-11e9-b96d-0ae25bf0cf34&r=https%3a%2f%2fgithub.com%2fChicagoBoothAnalytics%2fsite%2fblob%2fmaster%2fzzz%2520MEDIA%2fAdvanced%2520Excel%2520Test%2520Handout.xlsx)
-* [Unstructured Data Test] (https://groups.chicagobooth.edu/click?uid=0cec7050-05f2-11e9-b96d-0ae25bf0cf34&r=https%3a%2f%2fdrive.google.com%2ffile%2fd%2f1VW5WKMTWN17ZuqLAcnV_7da65Lyxigag%2fview%3fusp%3dsharing)
-* [Theoretical Data Test] (https://groups.chicagobooth.edu/click?uid=0cec7050-05f2-11e9-b96d-0ae25bf0cf34&r=https%3a%2f%2fgithub.com%2fChicagoBoothAnalytics%2fsite%2fblob%2fmaster%2fzzz%2520MEDIA%2fTheoretical%2520Data%2520Assignment.docx)
+* [Basic Excel Test](https://groups.chicagobooth.edu/click?uid=0cec7050-05f2-11e9-b96d-0ae25bf0cf34&r=https%3a%2f%2fgithub.com%2fChicagoBoothAnalytics%2fsite%2fblob%2fmaster%2fzzz%2520MEDIA%2fBasic%2520Excel%2520Test.xlsx)
+* [Advanced Excel Test](https://groups.chicagobooth.edu/click?uid=0cec7050-05f2-11e9-b96d-0ae25bf0cf34&r=https%3a%2f%2fgithub.com%2fChicagoBoothAnalytics%2fsite%2fblob%2fmaster%2fzzz%2520MEDIA%2fAdvanced%2520Excel%2520Test%2520Handout.xlsx)
+* [Unstructured Data Test](https://groups.chicagobooth.edu/click?uid=0cec7050-05f2-11e9-b96d-0ae25bf0cf34&r=https%3a%2f%2fdrive.google.com%2ffile%2fd%2f1VW5WKMTWN17ZuqLAcnV_7da65Lyxigag%2fview%3fusp%3dsharing)
+* [Theoretical Data Test](https://groups.chicagobooth.edu/click?uid=0cec7050-05f2-11e9-b96d-0ae25bf0cf34&r=https%3a%2f%2fgithub.com%2fChicagoBoothAnalytics%2fsite%2fblob%2fmaster%2fzzz%2520MEDIA%2fTheoretical%2520Data%2520Assignment.docx)
