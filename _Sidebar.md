@@ -6,7 +6,7 @@
 
 * ### __[[Career Resources]]__
 
-*#### [[Assignment-Based Interview Prep]]
+* #### [[Assignment-Based Interview Prep]]
 
 * ### [[Chicago Booth Courses]]
 
