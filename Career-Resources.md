@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Logo/logo.png)
 
-The BAC plans to host an array of analytics career-focused programming including Second Year panels and [assignment-based interview prep](https://github.com/ChicagoBoothAnalytics/site/blob/master/zzz%20MEDIA/BAC%20Interview%20Kickoff%20Presentation.pptx?raw=true). Please consult [Booth Groups](https://groups.chicagobooth.edu/events) to see our upcoming events.  
+The BAC plans to host an array of analytics career-focused programming including Second Year panels and [assignment-based interview prep](). Please consult [Booth Groups](https://groups.chicagobooth.edu/events) to see our upcoming events.  
   
 The Booth intranet has some great information regarding how to prepare resumes and write cover letters and Booth students also have access to [VMock](https://www.vmock.com/dashboard/resume), a virtual resume review service. 
   
