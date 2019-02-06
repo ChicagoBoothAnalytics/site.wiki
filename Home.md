@@ -1,7 +1,7 @@
 ![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Logo/logo.png)
 
 
-Welcome to the **Chicago Booth Analytics Club** wiki. Our mission is to promote the role of analytics and analytics-minded MBAs in modern-day business.
+Welcome to the **Chicago Booth Analytics Club** resource page. Our mission is to promote the role of analytics and analytics-minded MBAs in modern-day business.
 
 Check the navigation sidebar for the various informational resources we offer information on:
 
