@@ -1,4 +1,5 @@
-R is currently the default programming for the large majority of Booth's analytics-oriented classes and some familiarity is expected for many classes.  
+R is currently the default programming for the large majority of Booth's analytics-oriented classes and some familiarity is expected for many classes.   
+  
 The BAC puts on a hands-on training session for members approximately once a semester. Please check our [Booth Groups](https://groups.chicagobooth.edu/events) calendar to see the next scheduled session, however feel free to work through the accompanying slides:  
 [Introduction to R](https://github.com/ChicagoBoothAnalytics/site/blob/master/zzz%20MEDIA/Training%20Sessions/R/R%20Basics.pptx)  
 [Intermediate R Introductory Slides](https://github.com/ChicagoBoothAnalytics/site/blob/master/zzz%20MEDIA/Training%20Sessions/R/Intermediate%20R.pptx)  
