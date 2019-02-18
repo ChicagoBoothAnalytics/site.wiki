@@ -5,9 +5,8 @@ Welcome to the **Chicago Booth Analytics Club (BAC)** resource page. Our mission
 
 Check the navigation sidebar for the various informational resources we offer information on:
 
-- **[[Chicago Booth Courses]]**,
 - **[[Learning Resources]]**,
-- **[[Career Resources]]**, and
-- **[[Data Science Websites]]** we find interesting
+- **[[Career Resources]]**,
+- **[[Chicago Booth Courses]]**, and
 
 Of course, this is a wiki so we encourage you to contribute to make changes that you think would benefit the Booth community! As always, feel free to get in contact with us by emailing: _bac-co-chairs@lists.chicagobooth.edu_
