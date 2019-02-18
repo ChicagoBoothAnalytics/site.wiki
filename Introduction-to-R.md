@@ -4,7 +4,7 @@ The BAC puts on a hands-on training session for members approximately once a sem
 1. [Introduction to R](https://github.com/ChicagoBoothAnalytics/site/blob/master/zzz%20MEDIA/Training%20Sessions/R/R%20Basics.pptx)  
 2. [Intermediate R Introductory Slides](https://github.com/ChicagoBoothAnalytics/site/blob/master/zzz%20MEDIA/Training%20Sessions/R/Intermediate%20R.pptx)  
 2. [Intermediate R Markdown File](https://github.com/ChicagoBoothAnalytics/site/blob/master/zzz%20MEDIA/Training%20Sessions/R/Intermediate%20R.Rmd)  
-3. [Making Cool Graphs in R using ggplot](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Training%20Sessions/R/Making_cool_graphs_in_R_Workshop.Rmd)
+3. [Making Cool Graphs in R using ggplot](https://github.com/ChicagoBoothAnalytics/site/blob/master/zzz%20MEDIA/Training%20Sessions/R/Making_cool_graphs_in_R_Workshop.Rmd)
   
 Many Booth professors recommend the following beginner R resources:  
 [Swirl](http://www.swirlstats.com/)  
