@@ -25,11 +25,6 @@ For a brief overview of analytics-specific courses on offer at Booth, please vie
 - _**Time-Series Analysis for Forecasting and Model Building** (BUS 41910, PhD-level)_ by [Jeffrey Russell](http://chicagobooth.edu/faculty/directory/r/jeffrey-r-russell)
 - _**Bayesian Inference** (BUS 41913, PhD-level)_ by [Robert Gramacy](http://www.chicagobooth.edu/faculty/directory/g/robert-brandon-gramacy)
 
-<a name="Introduction_to_Programming"></a>
-# Introduction to Programming
-
-- _**Managerial Decision Modeling** (BUS 36106)_
-
 <a name="DataMining_MachineLearning"></a>
 #  Data Mining and Machine Learning
 
@@ -59,6 +54,7 @@ For a brief overview of analytics-specific courses on offer at Booth, please vie
   
 <a name="IndustrySpecificAnalytics"><a/>
 # Other Industry-Specific Analytics
+- _**Managerial Decision Modeling** (BUS 36106)_
 - _**Revenue Management** (BUS 40108)_ by [René Caldentey](https://www.chicagobooth.edu/faculty/directory/c/rene-caldentey)  
 - _**Healthcare Analytics** (BUS 40201)_ & _**Healthcare Analytics Lab** (BUS 40721)_ by [Dan Adelman](http://www.chicagobooth.edu/faculty/directory/a/dan-adelman)
 - _**Sports Analytics**_ by [John Huizinga](https://www.chicagobooth.edu/faculty/directory/h/john-huizinga) & [Kevin Murphy](https://www.chicagobooth.edu/faculty/directory/m/kevin-m-murphy)
