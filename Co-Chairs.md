@@ -12,11 +12,11 @@
 | [**Carolina Manning**](#CarolinaManning)           | [_carolinamanning_](https://www.linkedin.com/in/carolinamanning)     | _cmanning@ChicagoBooth.edu_   |
 
 
-<a name="DerekBekebrede"></a>
-## Derek Bekebrede
+<a name="TessieMcGough"></a>
+## Tessie McGough
 <img
-src="https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Derek.jpg"
-width="430" height="290" alt="Derek Bekebrede">
+src="https://groups.chicagobooth.edu/upload/booth/2020/flyer_image_upload_984313_Tessie_McGough_Professional_Headshotd_41616551.jpg"
+width="430" height="290" alt="Tessie McGough">
 
 Hey! I'm Derek, and I'm a former public policy expert from Kentucky. I studied economics at Harvard, and then spent time working in both consulting and corporate responsibility. This summer, I'll be interning with the Operations and Analysis team at Delta Air Lines.
 
