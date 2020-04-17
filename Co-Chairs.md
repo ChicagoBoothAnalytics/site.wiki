@@ -85,6 +85,8 @@ _[LinkedIn](https://www.linkedin.com/in/anvitas) me_
 <a name="CarolinaManning"></a>
 ## Carolina Manning
 
+Prior to Booth, Carolina worked in private wealth management and focused on maximizing the performance of client investment portfolios. Most recently, she worked at a pharmaceutical company in corporate finance where she produced financial models to help drive company acquisitions. At Booth, Carolina is diving into Business Analytics and Econometrics and Statistics. She is interested in pursuing data science and technical product management. In her free time, she enjoys playing squash and learning new coding languages. Her favorite city is Melbourne, Australia, where she studied for six months and learned to surf.
+
 _[Email](mailto:cmanning@ChicagoBooth.edu) me_
 
 _[LinkedIn](https://www.linkedin.com/in/carolinamanning) me_
