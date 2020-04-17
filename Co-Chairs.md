@@ -3,8 +3,8 @@
 
 | Name                                   | LinkedIn                                                       | Email                            |
 |----------------------------------------|----------------------------------------------------------------|----------------------------------|
-| [**Derek Bekebrede**](#DerekBekebrede)   | [_dbekebrede_](https://www.linkedin.com/in/dbekebrede) | _dbekebre@ChicagoBooth.edu_ |
-| [**Matthew Bernstein**](#MatthewBernstein) | [_matthew-bernstein_](https://www.linkedin.com/in/matthew-bernstein)                 | _mbernstein@ChicagoBooth.edu_      |
+| [**Tessie McGough**](#TessieMcGough)   | [_mtmcgough_](https://www.linkedin.com/in/mtmcgough) | _mmcgough@ChicagoBooth.edu_ |
+| [**Erik Aden**](#ErikAden) | [_matthew-bernstein_](https://www.linkedin.com/in/matthew-bernstein)                 | _eaden@ChicagoBooth.edu_      |
 | [**Connie Fan**](#ConnieFan)     | [_connie-fan-19a697a8_](https://www.linkedin.com/in/connie-fan-19a697a8)           | _connie.fan@ChicagoBooth.edu_     |
 | [**Jeff McKee**](#JeffMcKee)             | [_jefflmckee_](https://www.linkedin.com/in/jefflmckee)       | _jmckee0@ChicagoBooth.edu_          |
 | [**Juan Mejia**](#JuanMejia)         | [_juan-mejia-a4111326_](https://www.linkedin.com/in/juan-mejia-a4111326)         | _jmejiare@ChicagoBooth.edu_         |
