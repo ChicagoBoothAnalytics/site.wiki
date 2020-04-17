@@ -29,65 +29,63 @@ _[LinkedIn](https://www.linkedin.com/in/mtmcgough) me_
 ## Erik Aden
 
 <img src="https://groups.chicagobooth.edu/upload/booth/2020/flyer_image_upload_984313_adenerik_copy_41616154.jpg" width="430" height="430" alt="Erik Aden">
+
 Erik started his career as a structural engineer, before pivoting abruptly into analytics at a fintech startup as well as at Google prior to starting his MBA. He is diving deep into the analytics curriculum at Booth while also taking data science classes at the Graham School of UChicago, with the goal of working in AI product management after graduation. He enjoys skiing and the outdoors and spends countless hours trying to invent career paths to blend his personal and professional pursuits, so far to little avail.
+
 _[Email](mailto:eaden@ChicagoBooth.edu) me_
 
 _[LinkedIn](https://www.linkedin.com/in/eaden) me_
-<a name="ConnieFan"></a>
-## Connie Fan
+<a name="JulieDoherty"></a>
+## Julie Doherty
+
+<img src="https://groups.chicagobooth.edu/upload/booth/2020/flyer_image_upload_984313_jj_416164820.jpg" width="430" height="430" alt="Julie Doherty">
+
+After college, Julie worked in quality assurance at the healthcare software company Epic, and later transitioned into the data analytics field at Wayfair as a business intelligence analyst. She is enrolled in the joint MBA/Masters in Computer Science program at UChicago, through which she hopes to gain the technical skills to work in data science or software engineering after graduation. She enjoys baking and playing tennis outside of the classroom, and loves anything and everything Scotland (having spent a year studying there in college).
+
+_[Email](mailto:jdohert0@chicagoBooth.edu) me_
+
+_[LinkedIn](https://www.linkedin.com/in/juldoherty) me_
 
 
+<a name="GauravDhar"></a>
+## Gaurav Dhar
 
-<img src="https://github.com/ChicagoBoothAnalytics/site/blob/master/zzz%20MEDIA/Officer%20Photos/Connie.png" width="325" height="325" alt="Connie Fan">
+<img src="https://groups.chicagobooth.edu/upload/booth/2020/flyer_image_upload_984313_dhargaurav1_002_416164239.jpg" width="430" height="430" alt="Gaurav Dhar">
 
-Hi! I'm Connie, and I grew up in Buffalo, NY. Prior to Booth, I was a consultant/data scientist in Washington, DC. I studied Mathematics and Economics at the University of Pennsylvania. This summer, I'll be interning at BCG Gamma in their LA office.
+Prior to Booth, Gaurav worked in various engineering roles in the automotive industry, primarily focusing on new product development. At Booth, he is currently pursuing the Business Analytics concentration and hopes to be able to work at the intersection of automation and data analytics. Outside of class, you will likely find Gaurav either running down the lakefront trail or checking out Chicago’s local food and stand up scenes.
 
-At Booth, I've taken Applied Regression, Machine Learning, and Business Applications for Natural Language Processing. On the side, I'm taking Andrew Ng's Deep Learning course. I'm particularly interested in applications of advanced analytics to the social sector. Please feel free to reach out if you'd like to chat about any of the above!
+_[Email](mailto:gdhar@chicagoBooth.edu) me_
+
+_[LinkedIn](https://www.linkedin.com/in/gkdhar) me_
+
+<a name="SiennaKang"></a>
+## Sienna Kang
+
+<img src="https://groups.chicagobooth.edu/upload/booth/2020/flyer_image_upload_984313_sk_41616504.jpg" width="430" height="430" alt="Sienna Kang">
+
+Prior to Booth, Sienna worked on product management and consumer insights for smartphone and smartwatch at Samsung Electronics, growing her passion for bridging cutting-edge technology and people. She designed and conducted quantitative and qualitative consumer studies across the globe, and came to Booth to hone her data analytical skills and to see the big picture. She has traveled over 100 cities in 30 countries, discovering great art museums and coffee. She once lived for a year in Madrid and thinks that she can find the authentic Paella, Chocolate con churros, and Jamón only in Spain.
+
+_[Email](mailto:sienna.kang@chicagobooth.edu) me_
+
+_[LinkedIn](https://www.linkedin.com/in/siennakang) me_
 
 
+<a name="AnvitaSinha"></a>
+## Anvita Sinha
 
-_[Email](mailto:connie.fan@chicagoBooth.edu) me_
-
-_[LinkedIn](https://www.linkedin.com/in/connie-fan-19a697a8) me_
-
-
-<a name="JeffMcKee"></a>
-## Jeff McKee
-
-<img src="https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Jeff.jpg" width="300" height="400" alt="Jeff McKee">
-
-Hi everyone! I'm Jeff and I'm a former economic consultant from Boston. I graduated from Boston College in 2013 with a degree in economics and then spent 4 years at Cornerstone Research. This past summer, I interned in Blizzard Entertainment's Global Insights group.  
+<img src="https://groups.chicagobooth.edu/upload/booth/2020/flyer_image_upload_984313_Anvita_Professional_Headshot_416161110.jpg" width="300" height="450" alt="Anvita Sinha">  
   
-While at Booth I've taken Data Analysis in R, Applied Regressions, Data Science in Marketing Decision Making, Machine Learning, and Business Applications for Natural Language Processing. I code primarily in R and SAS but I'm also fairly familiar with SQL and VBA. Feel free to reach out and ask questions about any of the above!  
+Prior to joining Booth in the Fall of 2019, Anvita worked at JP Morgan in New York City doing business and program management for their Asset Management/Private Bank division. She became interested in product management and strategy roles in technology, and is working on completing a concentration in Business Analytics while at Booth. Anvita also loves cooking and exploring restaurants, teaching and learning dance, and traveling all over the world (her favorite trips have been hot air ballooning in Cappadocia, Turkey and going on a safari through Kenya and Tanzania).
   
-Lastly, my interests include long-distance running, video games, and consumer technology.
+_[Email](mailto:asinha3@ChicagoBooth.edu) me_
 
-_[Email](mailto:jmckee0@chicagoBooth.edu) me_
-
-_[LinkedIn](https://www.linkedin.com/in/jefflmckee) me_
+_[LinkedIn](https://www.linkedin.com/in/anvitas) me_
 
 
-<a name="JuanMejia"></a>
-## Juan Mejia
+<a name="CarolinaManning"></a>
+## Carolina Manning
 
-<img src="https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Juan.jpg" width="300" height="400" alt="Juan Mejia">
+_[Email](mailto:cmanning@ChicagoBooth.edu) me_
 
-_[Email](mailto:jmejiare@chicagobooth.edu) me_
+_[LinkedIn](https://www.linkedin.com/in/carolinamanning) me_
 
-_[LinkedIn](https://www.linkedin.com/in/juan-mejia-a4111326) me_
-
-
-<a name="ShailajaTaparia"></a>
-## Shailaja Taparia
-
-<img src="https://github.com/ChicagoBoothAnalytics/site/blob/master/zzz%20MEDIA/Officer%20Photos/Shailaja.JPG" width="300" height="450" alt="Shailaja Taparia">  
-  
-Hi, I'm Shailaja (say Shell-JAH). I grew up in a remote part of North-Eastern India famous for its tea, for which I have a secret recipe.
-I have a BSc in Statistics from the University of Delhi, post which I worked as a Management Consultant with McKinsey & Company in Mumbai for 2 years, and later in operations strategy for an eCommerce start-up in Bangalore for another 2 years.
-At Booth, I have taken classes in Applied Regression and done excel training workshops with Training the Street.
-I have done coding in C, C++ and have a working knowledge of R and SPSS. Shoot me any questions you have on using excel for data analytics or any of the above.
-I love writing and have an unpublished manuscript for a novel (rejected by several publishers to date). You can also find me taking advantage of the broader UChicago resources on mindfulness training, and run 8 Pomodoros every day.  
-  
-_[Email](mailto:shailaja@chicagobooth.edu) me_
-
-_[LinkedIn](https://www.linkedin.com/in/shailajataparia) me_
