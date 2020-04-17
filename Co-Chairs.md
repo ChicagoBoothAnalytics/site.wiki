@@ -28,7 +28,7 @@ _[LinkedIn](https://www.linkedin.com/in/mtmcgough) me_
 <a name="ErikAden"></a>
 ## Erik Aden
 
-<img src="https://groups.chicagobooth.edu/upload/booth/2020/flyer_image_upload_984313_adenerik_copy_41616154.jpg" width="300" height="400" alt="Erik Aden">
+<img src="https://groups.chicagobooth.edu/upload/booth/2020/flyer_image_upload_984313_adenerik_copy_41616154.jpg" width="430" height="430" alt="Erik Aden">
 Erik started his career as a structural engineer, before pivoting abruptly into analytics at a fintech startup as well as at Google prior to starting his MBA. He is diving deep into the analytics curriculum at Booth while also taking data science classes at the Graham School of UChicago, with the goal of working in AI product management after graduation. He enjoys skiing and the outdoors and spends countless hours trying to invent career paths to blend his personal and professional pursuits, so far to little avail.
 _[Email](mailto:eaden@ChicagoBooth.edu) me_
 
