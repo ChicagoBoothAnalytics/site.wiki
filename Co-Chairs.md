@@ -4,11 +4,12 @@
 | Name                                   | LinkedIn                                                       | Email                            |
 |----------------------------------------|----------------------------------------------------------------|----------------------------------|
 | [**Tessie McGough**](#TessieMcGough)   | [_mtmcgough_](https://www.linkedin.com/in/mtmcgough) | _mmcgough@ChicagoBooth.edu_ |
-| [**Erik Aden**](#ErikAden) | [_matthew-bernstein_](https://www.linkedin.com/in/matthew-bernstein)                 | _eaden@ChicagoBooth.edu_      |
-| [**Connie Fan**](#ConnieFan)     | [_connie-fan-19a697a8_](https://www.linkedin.com/in/connie-fan-19a697a8)           | _connie.fan@ChicagoBooth.edu_     |
-| [**Jeff McKee**](#JeffMcKee)             | [_jefflmckee_](https://www.linkedin.com/in/jefflmckee)       | _jmckee0@ChicagoBooth.edu_          |
-| [**Juan Mejia**](#JuanMejia)         | [_juan-mejia-a4111326_](https://www.linkedin.com/in/juan-mejia-a4111326)         | _jmejiare@ChicagoBooth.edu_         |
-| [**Shailaja Taparia**](#ShailajaTaparia)           | [_shailajataparia_](https://www.linkedin.com/in/shailajataparia)     | _shailaja@ChicagoBooth.edu_   |
+| [**Erik Aden**](#ErikAden) | [_eaden_](https://www.linkedin.com/in/eaden)                 | _eaden@ChicagoBooth.edu_      |
+| [**Julie Doherty**](#JulieDoherty)     | [_juldoherty_](https://www.linkedin.com/in/juldoherty)           | _jdohert0@ChicagoBooth.edu_     |
+| [**Gaurav Dhar**](#GauravDhar)             | [_gkdhar_](https://www.linkedin.com/in/gkdhar)       | _gdhar@ChicagoBooth.edu_          |
+| [**Sienna Kang**](#SiennaKang)         | [_siennakang_](https://www.linkedin.com/in/siennakang)         | _sienna.kang@ChicagoBooth.edu_         |
+| [**Anvita Sinha**](#AnvitaSinha)           | [_anvitas_](https://www.linkedin.com/in/anvitas)     | _asinha3@ChicagoBooth.edu_   |
+| [**Carolina Manning**](#CarolinaManning)           | [_carolinamanning_](https://www.linkedin.com/in/carolinamanning)     | _cmanning@ChicagoBooth.edu_   |
 
 
 <a name="DerekBekebrede"></a>
