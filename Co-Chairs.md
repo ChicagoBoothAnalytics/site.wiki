@@ -18,25 +18,21 @@
 src="https://groups.chicagobooth.edu/upload/booth/2020/flyer_image_upload_984313_Tessie_McGough_Professional_Headshotd_41616551.jpg"
 width="430" height="430" alt="Tessie McGough">
 
-Hey! I'm Derek, and I'm a former public policy expert from Kentucky. I studied economics at Harvard, and then spent time working in both consulting and corporate responsibility. This summer, I'll be interning with the Operations and Analysis team at Delta Air Lines.
+Before Booth, Tessie worked at The Brattle Group, an economic consulting firm, in Boston where she specialized in supporting clients’ big data needs on high-profile litigation. At Brattle, Tessie fell in love with analytics and programming, and developed skills in Python, R, SQL, Stata, VBA, and so on. She came to Booth to get formal analytics instruction and to round out her education with business fundamentals. She enjoys solo travel, puzzles, and a good meme. In her spare time, Tessie thinks about the ways that technology could be used to improve criminal justice processes – inspired by her experience on a grand jury.
 
-I taught myself R and SQL in the past, and I'm also taking Natural Language Processing here at Booth. Please feel free to reach out if you have questions about any of these, or the diverse (and growing!) opportunities for Booth MBA's with backgrounds in analytics.
+_[Email](mailto:mmcgough@chicagobooth.edu) me_
 
-Outside of analytics, you can find me trying to take advantage of all of the resources that the University of Chicago has to offer - whether it be lectures on moral philosophy or master courses in literature and theology.
-
-_[Email](mailto:dbekebre@chicagobooth.edu) me_
-
-_[LinkedIn](https://www.linkedin.com/in/dbekebrede) me_
+_[LinkedIn](https://www.linkedin.com/in/mtmcgough) me_
 
 
-<a name="MatthewBernstein"></a>
-## Matthew Bernstein
+<a name="ErikAden"></a>
+## Erik Aden
 
-<img src="https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Officer%20Photos/Matthew.jpg" width="300" height="400" alt="Matthew Bernstein">
+<img src="https://groups.chicagobooth.edu/upload/booth/2020/flyer_image_upload_984313_adenerik_copy_41616154.jpg" width="300" height="400" alt="Erik Aden">
+Erik started his career as a structural engineer, before pivoting abruptly into analytics at a fintech startup as well as at Google prior to starting his MBA. He is diving deep into the analytics curriculum at Booth while also taking data science classes at the Graham School of UChicago, with the goal of working in AI product management after graduation. He enjoys skiing and the outdoors and spends countless hours trying to invent career paths to blend his personal and professional pursuits, so far to little avail.
+_[Email](mailto:eaden@ChicagoBooth.edu) me_
 
-_[Email](mailto:mbernstein@ChicagoBooth.edu) me_
-
-_[LinkedIn](https://www.linkedin.com/in/matthew-bernstein) me_
+_[LinkedIn](https://www.linkedin.com/in/eaden) me_
 <a name="ConnieFan"></a>
 ## Connie Fan
 
