@@ -73,7 +73,7 @@ _[LinkedIn](https://www.linkedin.com/in/siennakang) me_
 <a name="AnvitaSinha"></a>
 ## Anvita Sinha
 
-<img src="https://groups.chicagobooth.edu/upload/booth/2020/flyer_image_upload_984313_Anvita_Professional_Headshot_416161110.jpg" width="300" height="450" alt="Anvita Sinha">  
+<img src="https://groups.chicagobooth.edu/upload/booth/2020/flyer_image_upload_984313_Anvita_Professional_Headshot_416161110.jpg" width="430" height="430" alt="Anvita Sinha">  
   
 Prior to joining Booth in the Fall of 2019, Anvita worked at JP Morgan in New York City doing business and program management for their Asset Management/Private Bank division. She became interested in product management and strategy roles in technology, and is working on completing a concentration in Business Analytics while at Booth. Anvita also loves cooking and exploring restaurants, teaching and learning dance, and traveling all over the world (her favorite trips have been hot air ballooning in Cappadocia, Turkey and going on a safari through Kenya and Tanzania).
   
