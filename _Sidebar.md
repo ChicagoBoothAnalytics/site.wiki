@@ -1,6 +1,6 @@
 * ### __[[Home]]__
 
-* ### __[[Co Chairs]]__
+* ### __[[Officers]]__
 
 * ### __[[Learning Resources]]__
 
