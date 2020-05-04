@@ -19,6 +19,7 @@ Online education opens up oceans of great, mostly freely available, Data Analyti
 <a name="ComputerProgramming"></a>
 # Computer Programming
 
+- [___CS50 (Free)___](https://cs50.harvard.edu/x/2020/) _(Harvard)_ by David J. Malan
 - [___`R` \[, Introduction to\]___](http://www.udemy.com/introduction-to-r) _(Udemy)_ by Jagannath Rajagopal
 - [___Functional Programming in `Scala`___](https://www.coursera.org/course/progfun) _(Coursera)_ by Martin Odersky
 
@@ -31,18 +32,12 @@ Online education opens up oceans of great, mostly freely available, Data Analyti
 - [**SQLcourse**](http://www.sqlcourse.com)
 - [**SQLcourse2**](http://www.sqlcourse2.com)
 - [**SQL** training by **W3 Schools**](http://www.w3schools.com/sql)
-- [_**Databases \[, Introduction to\]**_](https://class.coursera.org/db) _(Coursera)_ by Jennifer Widom of Stanford University
-- [_**Heterogeneous Parallel Programming**_](http://class.coursera.org/hetero-002) _(Coursera)_ by Hwu Wen Mei of University of Illinois at Urbana-Champaign
-- [_**High-Performance Scientific Computing**_](http://www.coursera.org/course/scicomp) _(Coursera)_ by Randall LeVeque of University of Washington
-- [_**Scientific Computing**_](http://www.coursera.org/course/scientificcomp) _(Coursera)_ by Nathan Kutz of University of Washington
 
 
 <a name="GeneralDataScience"></a>
 # General Data Science / Data Analytics
 
-- [_**Big Data with Apache Spark \[, Introduction to\]**_](https://www.edx.org/course/introduction-big-data-apache-spark-uc-berkeleyx-cs100-1x) _(edX)_ by Ameet Talkawar & Anthony Joseph of University of California-Berkeley & Databricks
 - [_**Computational Thinking & Data Science \[, Introduction to\]**_](http://courses.edx.org/courses/MITx/6.00.2x/1T2014/courseware/Week_0/edx_introduction) by MIT	
-- [_**Data Science**_](http://cm.dce.harvard.edu/2014/01/14328/publicationListing.shtml) by Joe Blitzstein & Hanspeter Pfister of Harvard University
 - [_**Data Science \[, Introduction to\]**_](http://www.coursera.org/course/datasci) _(Coursera)_ by Bill Howe of University of Washington
 - [**Data Science Specialization**](https://www.coursera.org/specializations/jhudatascience) _(Coursera)_ by Brian Caffo, Jeff Leek & Roger Ng of John Hopkins University, consisting of the following courses:
     - [_**Data Scientist's Toolbox**_](http://www.coursera.org/course/datascitoolbox)
@@ -67,7 +62,6 @@ Online education opens up oceans of great, mostly freely available, Data Analyti
     - [___Cluster Analysis in Data Mining___]()
     - [___Text Mining and Analytics___]()
     - [___Data Visualization___]()
-- [_**Mining Massive Datasets**_](https://www.coursera.org/course/mmds) by Jure Leskovec, Anand Rajaraman & Jeff Ullman of Stanford University
 - [_**Process Mining: Data Science in Action**_](https://www.coursera.org/course/procmin) _(Coursera)_ by Wil van der Aalst of Eindhoven University of Technology
 - [_**Web Intelligence & Big Data**_](http://www.coursera.org/course/bigdata) _(Coursera)_ by Gautam Shroff of Indian Institute of Technology, Delhi
 
