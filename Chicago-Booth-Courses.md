@@ -1,8 +1,5 @@
 ![](https://raw.githubusercontent.com/ChicagoBoothAnalytics/site/master/zzz%20MEDIA/Logo/logo.png)
 
-
-A great general tool to aggregate Booth course data is [BetterBooth](https://betterbooth.herokuapp.com/) by Phil Greene ('18).  
- 
 Below are some of the analytics classes offered during the 2019-2020 academic year. Check back for updates. To see more classes, check out Booth's course search [here](https://intranet.chicagobooth.edu/secure/Full%20Time/CourseSearch/CourseSearch).
 
 - [**Statistics and Econometrics**](#Statistics_Econometrics)
